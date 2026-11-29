@@ -1,0 +1,21 @@
+{
+  "_id": "BaDBLBA4fHfNjWWB",
+  "_key": "!items!BaDBLBA4fHfNjWWB",
+  "name": "Olvas a pusztából",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Ahol más csak hajladozó füvet lát, te már tudod, merre készül a baj.</em></p><p>Nyílt füves vagy szikes pusztán Menetnaponként egyszer újradobhatod egy Pusztaismeret-, Nyomolvasás- vagy Tájékozódáspróbád Sorskockáját, ha a táj természetes jeleiből következtetsz. Az új eredményt kell megtartanod. Ez lehet közeledő zivatar felismerése, vízlelőhely keresése vagy annak megállapítása, merre hajtottak el egy gulyát. Egyszerű, rendszeresen használható fortély.</p>",
+    "kind": "szarmazas",
+    "source": "Pusztai",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "c11btIvBzJYNFEVx",
+  "_key": "!items!c11btIvBzJYNFEVx",
+  "name": "Tőr",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A tőr már nem elsősorban munkaeszköz. Keskeny, szúrásra alkalmas pengéjét kifejezetten arra tervezték, hogy mély sebet ejtsen.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver:</strong> nagyobb közelharci fegyver ellen a kés −2 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li></ul><p><em>Kifejezetten ember elleni fegyver. Egy tőr viselését jóval nehezebb ártatlanul megmagyarázni, mint egy hétköznapi kést.</em></p>",
+    "visibility": "0",
+    "skill": "kesharc",
+    "gearDice": 1,
+    "attribute": "",
+    "overflow": 0,
+    "hands": "egykezes",
+    "range": "rovid",
+    "mounted": "nem"
+  },
+  "folder": "RwfgK29WKTYsAFD9",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

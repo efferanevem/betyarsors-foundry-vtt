@@ -1,0 +1,12 @@
+{
+  "_id": "sMMuG56tdF9a1GRu",
+  "_key": "!folders!sMMuG56tdF9a1GRu",
+  "name": "Orvosi felszerelés",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 700000,
+  "color": null,
+  "description": "A seb gyógyulását sokszor nem az dönti el, hogy milyen mély, hanem hogy mivel és milyen gyorsan tudják ellátni. Egy tiszta kötés, megfelelő sín vagy használható műszer nem gyógyít önmagában, de nagy különbséget jelenthet aközött, hogy a sérült rendesen lábadozik-e, vagy napokkal később kezd romlani az állapota. Az orvosi felszerelések ezért elsősorban a Gyógyításpróbákat segítik. A fogyóeszközök használat közben elfogynak, a komolyabb műszerek pedig csak akkor érnek valamit, ha valaki tudja is használni őket.",
+  "flags": {}
+}

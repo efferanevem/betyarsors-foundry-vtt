@@ -1,0 +1,12 @@
+{
+  "_id": "HblXGfhBStcso6Q8",
+  "_key": "!folders!HblXGfhBStcso6Q8",
+  "name": "Szerszámok",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 600000,
+  "color": null,
+  "description": "Egy jó szerszám sokszor nem egyszerűen megkönnyíti a munkát, hanem egyáltalán lehetővé teszi. Egy ládát fel lehet törni puszta kézzel is, de feszítővassal egészen más a helyzet. Ugyanez igaz egy szétszakadt nyeregre, beragadt zárra vagy fagyott földre. A szerszámok többsége akkor ad Felszereléskockát, amikor pont arra a munkára használják őket, amelyre valók.",
+  "flags": {}
+}

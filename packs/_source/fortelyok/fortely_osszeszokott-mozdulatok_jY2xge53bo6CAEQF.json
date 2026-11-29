@@ -1,0 +1,21 @@
+{
+  "_id": "jY2xge53bo6CAEQF",
+  "_key": "!items!jY2xge53bo6CAEQF",
+  "name": "Összeszokott mozdulatok",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Egy pillantásból tudja, melyik oldalról kerülöd.</em></p><p>Válassz egy társat, akivel legalább egy órán át gyakoroltok, és egyeztetitek a jelzéseiteket. Jelenetenként egyszer, amikor sikeres akció után közvetlenül neki adod át a Tekintetet, ő Előnyt kap a következő akciójának első próbájára, ha az közvetlenül a te akciódat folytatja vagy használja ki. Egyszerre egy ilyen társad lehet. A bónusz nem Felszereléskocka, és ugyanarra a próbára több karakter e fortélyából sem halmozódik.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 700000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

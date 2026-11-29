@@ -1,0 +1,271 @@
+{
+  "_id": "54yKrOGxQgUUlgbf",
+  "_key": "!actors!54yKrOGxQgUUlgbf",
+  "name": "Bika",
+  "type": "Npc",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Hatalmas teste mozdulatlanul áll a gulya szélén, tekintete az idegent követi. Ha lehajtja a fejét és kaparni kezdi a földet, a pásztor is jobbnak látja megadni neki a helyet. Megvadulva kerítést törhet, embert öklelhet fel, és a körülötte támadó riadalom az egész gulyát megindíthatja.</em></p><p><strong>Morál:</strong> 3; sarokba szorítva 4.</p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 20,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 6,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 10,
+        "wounded": false
+      },
+      "esz": {
+        "die": 6,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 3,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 1,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 4,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 5
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 3
+      },
+      "halalos": {
+        "value": 0,
+        "max": 2
+      }
+    },
+    "morale": {
+      "value": 3,
+      "max": 3
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Bika",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "antKGOT4vcZCE7Oq",
+      "_key": "!actors.items!54yKrOGxQgUUlgbf.antKGOT4vcZCE7Oq",
+      "name": "Lehajtott fejjel",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha legalább 5 métert egyenesen haladhat célpontja felé, Előnnyel dobja Öklelés-támadását. Találat esetén a célpont Dulakodáspróbát tesz a bika támadási eredménye ellen; kudarc esetén a sebzésen felül földre kerül.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "9kNftirlgCqZhthy",
+      "_key": "!actors.items!54yKrOGxQgUUlgbf.9kNftirlgCqZhthy",
+      "name": "Elsöprő tömeg",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Erőt, amikor karámot, kaput vagy más könnyű akadályt próbál áttörni. A földön fekvő célpontok ellen Taposás-támadását Előnnyel dobja.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "z6b9eAqAaC85TdpO",
+      "_key": "!actors.items!54yKrOGxQgUUlgbf.z6b9eAqAaC85TdpO",
+      "name": "Öklelés",
+      "type": "Fegyver",
+      "img": "icons/svg/pawprint.svg",
+      "system": {
+        "description": "",
+        "visibility": "",
+        "skill": "sajat",
+        "attackDice": 3,
+        "gearDice": 0,
+        "attribute": "ero",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "nem"
+      },
+      "sort": 10000000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "F1Y3hGkG75uw2fDk",
+      "_key": "!actors.items!54yKrOGxQgUUlgbf.F1Y3hGkG75uw2fDk",
+      "name": "Taposás",
+      "type": "Fegyver",
+      "img": "icons/svg/pawprint.svg",
+      "system": {
+        "description": "",
+        "visibility": "",
+        "skill": "sajat",
+        "attackDice": 2,
+        "gearDice": 0,
+        "attribute": "ero",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "nem"
+      },
+      "sort": 10100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "LV18pbcR9s53Lw7T",
+  "sort": 300000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

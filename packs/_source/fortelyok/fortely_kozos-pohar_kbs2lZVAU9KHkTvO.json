@@ -1,0 +1,21 @@
+{
+  "_id": "kbs2lZVAU9KHkTvO",
+  "_key": "!items!kbs2lZVAU9KHkTvO",
+  "name": "Közös pohár",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A második pohárnál már nem egészen idegenek vagytok.</em></p><p>Ha megosztod valakivel az ételt, italt vagy dohányt, és ő ezt önként elfogadja, egy ráérős beszélgetés után megszűnik az a társadalmi Hátrány, amely kizárólag az idegenségedből ered. Ez a beszélgetés végéig tart. Rossz híredet, korábbi sérelmeit vagy az érdekeitek ellentétét nem semlegesíti. A vendéglátás szokásos Felszereléskockája ettől függetlenül érvényesülhet.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "WGDpAFg1dZGCmTyN",
+  "_key": "!items!WGDpAFg1dZGCmTyN",
+  "name": "Kétkezes",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Mindegy, melyik kezedben maradt a kés.</em></p><p>Nem kapsz Hátrányt pusztán azért, mert a nem domináns kezeddel végzel egy cselekvést. Ez a fegyverek különleges akcióira, valamint a kézügyességet igénylő hétköznapi feladatokra is vonatkozik. A fortély nem ad további támadást, és önmagában nem engedi meg, hogy lóháton mindkét kezedet fegyverhasználatra fordítsd.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

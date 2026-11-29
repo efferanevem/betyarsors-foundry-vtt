@@ -1,0 +1,47 @@
+{
+  "_id": "3fkXTJRLrAY3f70g",
+  "_key": "!items!3fkXTJRLrAY3f70g",
+  "name": "Gyapjúpokróc",
+  "type": "Targy",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>+1d6 Kitartásra éjszakai hideg ellen, ha betakarózol vele.</p><p>Subával nem adódik automatikusan össze.</p>",
+    "visibility": "0",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 1,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "6wigQMyAjslo8lMh",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

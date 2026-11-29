@@ -1,0 +1,21 @@
+{
+  "_id": "aamlMGEHKEGkzo5e",
+  "_key": "!items!aamlMGEHKEGkzo5e",
+  "name": "Értelmes jószág",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Egy pillantás, egy intés. Más észre sem veszi, hogy parancsot adtál.</em></p><p>Egy hozzád szokott kutyának az alábbi három különleges trükköt taníthatod meg. Minden trükk megtanítása egy hét rendszeres, napi foglalkozást igényel, külön próba nélkül. Ugyanaz a kutya mindhárom trükköt elsajátíthatja.</p><ul><li><strong>Csendes jelzés:</strong> A kutya ugatás helyett érintéssel vagy halk nyüszítéssel figyelmeztet az észlelt idegenre vagy veszélyre. Ehhez vissza kell tudnia jutni hozzád. Az észleléshez adott szokásos bónuszai megmaradnak, de a jelzés önmagában nem árulja el hangosan a helyeteket.</li><li><strong>Hozd ide!:</strong> A kutya parancsra elhoz egy általad megmutatott vagy vele előzetesen megismertetett, szájában biztonságosan hordozható tárgyat. Így visszahozhat egy elejtett fegyvert, odavihet egy kötszercsomagot a társadhoz, vagy áthúzhat egy könnyű kötelet egy szűk nyíláson. Más kezéből nem ragadja ki a tárgyat.</li><li><strong>Keress segítséget!:</strong> A kutya felkeres egy megnevezett, általa jól ismert személyt a közelben vagy egy ismert helyen, majd ugatással, bökdöséssel és vissza-visszafordulással megpróbálja hozzád vezetni. Akkor is teljesíti a korábban kiadott parancsot, ha közben harcképtelenné válsz.</li></ul><p>A megtanult trükk végrehajtásához hétköznapi körülmények között nem kell próba. Veszélyben vagy zavaró körülmények között Állatkezeléspróbát tehetsz a sikerért. A kutyának érzékelnie kell a parancsodat, és fizikailag képesnek kell lennie a feladat teljesítésére.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

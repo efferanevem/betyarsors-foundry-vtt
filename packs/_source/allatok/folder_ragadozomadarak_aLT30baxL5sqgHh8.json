@@ -1,0 +1,12 @@
+{
+  "_id": "aLT30baxL5sqgHh8",
+  "_key": "!folders!aLT30baxL5sqgHh8",
+  "name": "Ragadozómadarak",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "<p>A betanított ragadozó madár különleges és értékes vadászsegéd. Tartása azonban hozzáértést, rendszeres foglalkozást és megfelelő felszerelést kíván. Egy ilyen állat megvásárlása önmagában még nem jelenti azt, hogy a karakter tudja is, hogyan kell vele vadászni. A vadászmadár bónuszát csak solymászatban jártas karakter használhatja. Ezt megfelelő induló előtörténet vagy játék közben megszerzett kiképzés alapozhatja meg.</p><p>A vadászmadár nem felderítő, és csak azokra a feladatokra használható megbízhatóan, amelyekre ténylegesen betanították. Nem képes elmondani, mit látott a magasból; név szerint megkeresni egy embert; tetszőleges személyt vagy helyet felkutatni; vagy tetszőleges címzetthez üzenetet szállítani. A röptetést a körülmények is korlátozhatják: erős szél, rossz idő, alkalmatlan terep vagy a madár rossz állapota megakadályozhatja, hogy egyáltalán vadászni lehessen vele.</p><p>Egy sikeres vadászat nem jelent automatikusan elegendő élelmet az egész társaságnak. A zsákmány mennyisége továbbra is attól függ, milyen vadat sikerült elejteni, mennyi időt fordítottak a vadászatra, és hány embert kell ellátni.</p>",
+  "flags": {}
+}

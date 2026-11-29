@@ -1,0 +1,21 @@
+{
+  "_id": "CqGKRwXxYeVIKZPD",
+  "_key": "!items!CqGKRwXxYeVIKZPD",
+  "name": "Ami kéznél akad",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Dróttal, ronggyal, madzaggal — de reggelig kitart.</em></p><p>Naponta egyszer, kisebb javítás vagy sebellátás során a megfelelő szerszámot vagy kötszert helyben talált, alkalmas anyagokkal helyettesítheted. Ezek +1d6 Felszereléskockát adnak a Mesterség- vagy Gyógyításpróbádhoz, a szokásos felszereléskorláton belül. El kell mondanod, mit mire használsz: például vesszőt és vászoncsíkot sínnek, bőrszíjat egy meglazult kötés megerősítésére. A rögtönzés egyszerű feladatokra alkalmas; komoly műhelymunkához vagy műtéthez továbbra is megfelelő eszközök kellenek.</p>",
+    "kind": "szarmazas",
+    "source": "Tanyasi",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

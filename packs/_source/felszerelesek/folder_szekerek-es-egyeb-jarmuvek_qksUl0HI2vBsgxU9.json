@@ -1,0 +1,12 @@
+{
+  "_id": "qksUl0HI2vBsgxU9",
+  "_key": "!folders!qksUl0HI2vBsgxU9",
+  "name": "Szekerek és egyéb járművek",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 500000,
+  "color": null,
+  "description": "Aki sok felszerelést, árut vagy zsákmányt akar magával vinni, előbb-utóbb kénytelen valamilyen járműre támaszkodni. A szekér nagy terhet elbír, a könnyű kocsi gyorsabb menekülésre is alkalmas lehet, a csónak pedig olyan útvonalakat nyit meg, amelyeket lóval vagy gyalog nehéz volna követni. A járművek azonban nem csak előnyt jelentenek. Nyomot hagynak, helyet igényelnek, nehezebben rejthetők el, és rossz terepen könnyen teherré válhatnak.",
+  "flags": {}
+}

@@ -5,9 +5,12 @@
   "scripts": {
     "dev": "vite build --watch",
     "build": "vite build",
-    "link": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/link.ps1"
+    "link": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/link.ps1",
+    "packs": "node scripts/build-packs.mjs",
+    "packs:unpack": "node scripts/build-packs.mjs --unpack"
   },
   "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5",
     "vite": "^5.0.0"
   }
 }

@@ -1,0 +1,373 @@
+{
+  "_id": "g7oTxWZL5sFPYC2J",
+  "_key": "!actors!g7oTxWZL5sFPYC2J",
+  "name": "Vándorkereskedő",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Poros utakon jár faluról falura, vásárról vásárra. Portékája mellett híreket, pletykákat és másutt tett ígéreteket is magával hord. Messziről dicséri az áruját, de a vevő erszényét legalább olyan figyelmesen méri fel, mint annak igényeit. Ha veszélyt szimatol, inkább veszni hagy egy üzletet, mint a bőrét.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 6,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 8,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 10,
+        "wounded": false
+      },
+      "esz": {
+        "die": 10,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 2,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 2,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 2,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 0,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 3,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 1,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 4,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 1,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 1,
+      "max": 1
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Vándorkereskedő",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "C0oOwE6s8xdo3jJb",
+      "_key": "!actors.items!g7oTxWZL5sFPYC2J.C0oOwE6s8xdo3jJb",
+      "name": "Pásztorbot",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A pásztorbot egyszerű, hosszú és jól használható távolságtartásra. Kevésbé veszélyes, mint a nehezebb botok, cserébe könnyű vele kívül tartani a rövidebb fegyvereket.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Kevésbé feltűnő:</strong> egy botot sok olyan helyre is magaddal vihetsz, ahová baltával vagy puskával már nehezebb volna besétálni.</li><li><strong>Tömegirányító:</strong> a bot különösen jól használható csoportos verekedésben. Ha többen vagytok, mint az ellenfelek, +1d6 Felszereléskockát kaphatsz a Botharc-próbáidra.</li><li>Két kézzel támadva +1d6 Felszereléskockát ad.</li><li>Kések és Hasítók elleni védekezéskor +1d6 Felszereléskockát ad.</li></ul>",
+        "visibility": "0",
+        "skill": "botharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": -2,
+        "hands": "egyvagyketkezes",
+        "range": "hosszu",
+        "mounted": "hatrany"
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.C0oOwE6s8xdo3jJb"
+      }
+    },
+    {
+      "_id": "vKV7NW5ozXuDqgAu",
+      "_key": "!actors.items!g7oTxWZL5sFPYC2J.vKV7NW5ozXuDqgAu",
+      "name": "Pásztorkés",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A pásztorkés egyszerre munkaeszköz és veszélyes közelharci fegyver. Elég nagy és erős ahhoz, hogy komoly munkát végezzenek vele, de még mindig hétköznapi tárgyként viselhető.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver:</strong> nagyobb közelharci fegyver ellen a kés −2 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li><li>Ha késsel vagy bottal harcoló ellenféllel kerül szembe, nem kap külön büntetést a Túlütésre rövidsége miatt.</li></ul><p><em>Nagy erejű, kétkezi munkaeszköz. Könnyű hozzájutni, és viselése önmagában nem különösebben feltűnő.</em></p>",
+        "visibility": "0",
+        "skill": "kesharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "igen"
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.vKV7NW5ozXuDqgAu"
+      }
+    },
+    {
+      "_id": "tkpEufpYpWxh8pM3",
+      "name": "Pénzes erszény",
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!g7oTxWZL5sFPYC2J.tkpEufpYpWxh8pM3",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Bőr- vagy vászonerszény a pénz hordására.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.tkpEufpYpWxh8pM3"
+      }
+    },
+    {
+      "_id": "NkKf2644FJMPjPCE",
+      "_key": "!actors.items!g7oTxWZL5sFPYC2J.NkKf2644FJMPjPCE",
+      "name": "Erős vászonponyva",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 Táborverésre rögtönzött szélfogó vagy esővédő készítésekor.</p><p>Csomagok letakarására is használható; nem teljesen vízhatlan.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 1,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 400000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.NkKf2644FJMPjPCE"
+      }
+    },
+    {
+      "_id": "VC5TEFwfmqYrGSrj",
+      "_key": "!actors.items!g7oTxWZL5sFPYC2J.VC5TEFwfmqYrGSrj",
+      "name": "Érti a vevőjét",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha beszélgetés közben megtudja, mire van igazán szüksége a másiknak, Előnnyel dob Szépbeszédet, amikor az erre kínált portékája vagy szolgáltatása áráról alkudozik.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "gu2F10vbMXl2JWK2",
+      "_key": "!actors.items!g7oTxWZL5sFPYC2J.gu2F10vbMXl2JWK2",
+      "name": "Portéka",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Dobj az alábbi táblázaton D12-vel. Egy batyus kereskedőnél 1, málhás állattal járónál 2, szekeresnél 3 dobás javasolt. Minden eredmény egy kisebb árukészletet jelent. Ismétlődés esetén az adott portékából nagyobb választékot vagy mennyiséget szállít.</p><table><thead><tr><th>D12</th><th>Árukészlet</th><th>Példák</th></tr></thead><tbody><tr><td>1</td><td>Varró- és ruházati apróságok</td><td>Tű, cérna, gomb, szalag, ruhakapocs.</td></tr><tr><td>2</td><td>Vászon és kendők</td><td>Vászondarabok, fejkendők, zsebkendők, egyszerű övek.</td></tr><tr><td>3</td><td>Háztartási holmik</td><td>Gyertya, szappan, fésű, kefe, kisebb tükör.</td></tr><tr><td>4</td><td>Kések és vasszerszámok</td><td>Bicska, munkakés, ár, reszelő, kisebb kalapács.</td></tr><tr><td>5</td><td>Javításhoz való kellékek</td><td>Szög, csat, bőrszíj, zsineg, kötél.</td></tr><tr><td>6</td><td>Dohány és pipák</td><td>Pipadohány, egyszerű agyag- vagy fapipa, dohányzacskó.</td></tr><tr><td>7</td><td>Tartós élelmiszer</td><td>Só, száraz hüvelyesek, aszalt gyümölcs, dió.</td></tr><tr><td>8</td><td>Fűszerek és csemegék</td><td>Paprika, bors, méz, kisebb mennyiségű cukor.</td></tr><tr><td>9</td><td>Edények és ivóalkalmatosságok</td><td>Bögre, tál, korsó, fakanál, kisebb fazék.</td></tr><tr><td>10</td><td>Írott és nyomtatott holmik</td><td>Kalendárium, imakönyv, ponyvafüzet, papír, írótoll.</td></tr><tr><td>11</td><td>Csecsebecsék és kegytárgyak</td><td>Gyöngysor, rézgyűrű, kereszt, rózsafüzér, medál.</td></tr><tr><td>12</td><td>Vegyes használt holmik</td><td>Kopott ruhadarab, javított szerszám, hiányos készlet vagy egy szokatlan, jobb darab.</td></tr></tbody></table><p>Az árukészletből a Mesélő választja ki a konkrét tárgyakat és azok állapotát; a dobás a kínálat jellegét határozza meg.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "Slw5WNFXI353uB3B",
+  "sort": 200000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

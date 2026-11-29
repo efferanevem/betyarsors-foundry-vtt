@@ -1,0 +1,25 @@
+{
+  "_id": "6rjurWakBzeXLbOT",
+  "_key": "!items!6rjurWakBzeXLbOT",
+  "name": "Kampósbot",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A kampósbot kevésbé brutális, mint a nehéz botok, cserébe sokkal több lehetőséget ad arra, hogy az ellenfelet kibillentsd vagy irányítsd.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Kevésbé feltűnő:</strong> egy botot sok olyan helyre is magaddal vihetsz, ahová baltával vagy puskával már nehezebb volna besétálni.</li><li><strong>Tömegirányító:</strong> a bot különösen jól használható csoportos verekedésben. Ha többen vagytok, mint az ellenfelek, +1d6 Felszereléskockát kaphatsz a Botharc-próbáidra.</li><li>Két kézzel támadva +1d6 Felszereléskockát ad.</li><li>Különösen jól használható cselezésre és gáncsolásra.</li></ul><p><em>A Botharc technikás fegyvere.</em></p>",
+    "visibility": "0",
+    "skill": "botharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": -1,
+    "hands": "egyvagyketkezes",
+    "range": "hosszu",
+    "mounted": "hatrany"
+  },
+  "folder": "Syx8UlPDd1pPP3mn",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

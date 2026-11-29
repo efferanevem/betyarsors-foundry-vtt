@@ -1,0 +1,21 @@
+{
+  "_id": "Tih8u7Gf3L9coCj3",
+  "_key": "!items!Tih8u7Gf3L9coCj3",
+  "name": "Fordítsd meg a harcot!",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Egy elhibázott vágás még nem vereség. „Most! Menj rá!”</em></p><p>Jelenetenként egyszer, amikor te vagy egy téged halló társad elront egy harci akciót, és emiatt a Tekintet az ellenfélhez kerülne, dönthetsz úgy, hogy az a játékosoknál marad. Ehhez cselekvőképesnek kell lenned.</p><p>Válassz egy másik cselekvőképes játékoskaraktert, mint aki az akciót elrontotta. Ő kapja a Tekintetet, és Előnyt kap az ekkor végrehajtott akciójának első próbájára, ha azonnal cselekszik az útmutatásod alapján. Az elrontott akció továbbra is kudarc, és annak egyéb következményei bekövetkeznek. A fortély a harc lendületét tartja meg; a Mesélő Végzetért történő Tekintet-elragadását nem akadályozza meg.</p>",
+    "kind": "hivatas",
+    "source": "Katonaviselt",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Katonaviselt-fortély"
+  },
+  "folder": "LbJUwUJwVWnHcCZO",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

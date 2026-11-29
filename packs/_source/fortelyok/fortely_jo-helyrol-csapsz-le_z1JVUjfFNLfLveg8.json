@@ -1,0 +1,21 @@
+{
+  "_id": "z1JVUjfFNLfLveg8",
+  "_key": "!items!z1JVUjfFNLfLveg8",
+  "name": "Jó helyről csapsz le",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Te már akkor kiválasztottad azt az árkot, amikor ő még a csárdában ivott.</em></p><p>Ha előzetesen felderítesz egy helyszínt, és észrevétlenül felkészülsz a rajtaütésre (akár a csapatoddal együtt), a váratlan támadással kezdődő összecsapásban te kapod először a Tekintetet. A csapatod összes tagja az első támadáspróbáját Előnnyel dobja olyan célpontok ellen, akik a támadás megkezdéséig nem vették észre a leshelyeteket, és nem számítottak rád. A fortély nem rejti el automatikusan az előkészületeidet. Ha azok lelepleződnek, vagy az ellenfél megelőz benneteket, a hatása nem érvényesül.</p>",
+    "kind": "hivatas",
+    "source": "Betyár",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "gVIgaCHLR8j7eP5i",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

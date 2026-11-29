@@ -1,0 +1,25 @@
+{
+  "_id": "WQvtee9cL8MsUbgR",
+  "_key": "!items!WQvtee9cL8MsUbgR",
+  "name": "Furkósbot",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A furkósbot a pásztorbot nehezebb, ütésre alkalmasabb változata. Még mindig jól tartja távol az ellenfelet, de megfelelő erővel sújtva már komoly sérülést képes okozni.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Kevésbé feltűnő:</strong> egy botot sok olyan helyre is magaddal vihetsz, ahová baltával vagy puskával már nehezebb volna besétálni.</li><li><strong>Tömegirányító:</strong> a bot különösen jól használható csoportos verekedésben. Ha többen vagytok, mint az ellenfelek, +1d6 Felszereléskockát kaphatsz a Botharc-próbáidra.</li><li>Kések és Hasítók elleni védekezéskor +1d6 Felszereléskockát ad.</li><li>Két kézzel támadva +1d6 Felszereléskockát ad.</li><li>Fejre mért találatnál +1 jár a Túlütéshez.</li></ul><p><em>Klasszikus nehéz pásztorbot. Egyszerű, olcsó, és szinte bárhol előfordulhat.</em></p>",
+    "visibility": "0",
+    "skill": "botharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 0,
+    "hands": "egyvagyketkezes",
+    "range": "hosszu",
+    "mounted": "hatrany"
+  },
+  "folder": "Syx8UlPDd1pPP3mn",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "gPqpt0B3SO39dA06",
+  "_key": "!items!gPqpt0B3SO39dA06",
+  "name": "Előbb körülnézek",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A szekerek még a domb mögött várnak. Te már láttad, kik állnak a révnél.</em></p><p>Ha a társaság előtt haladva sikeres Lopakodáspróbával észrevétlenül felderítesz egy veszélyes útszakaszt, átkelőt vagy pihenőhelyet, visszatérve felkészítheted társaidat egy ott megfigyelt veszélyre. Mondjátok el, hogyan alkalmazkodtok hozzá. A társaság minden tagja Előnyt kap az első olyan próbájára, amellyel ezt az egy veszélyt elkerüli vagy leküzdi, amennyiben követi a megbeszélt tervet. Ez segíthet például egy őrzött átkelő melletti elosonásban vagy egy ingoványos szakasz biztonságos megkerülésében. A bónusz az adott helyszínre és veszélyre szól; egy ott kezdődő harc támadásaira nem jár.</p>",
+    "kind": "hivatas",
+    "source": "Útonjáró",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "fF3KoKGJ4sM8rzTp",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

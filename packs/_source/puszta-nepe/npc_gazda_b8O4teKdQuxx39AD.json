@@ -1,0 +1,305 @@
+{
+  "_id": "b8O4teKdQuxx39AD",
+  "_key": "!actors!b8O4teKdQuxx39AD",
+  "name": "Gazda",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>A földből és a jószágból élő, kemény munkához szokott ember. Az idegent előbb végigméri, aztán kérdezi, mi járatban van. Egy tisztességes szóval szállást és kenyeret is lehet tőle kapni, de aki a családját vagy a megélhetését fenyegeti, az hamar a vasvillája rosszabbik végén találja magát.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 10,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 6,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 8,
+        "wounded": false
+      },
+      "esz": {
+        "die": 8,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 1,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 3,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 0,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 3,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 1,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 2,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 2,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 2,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Gazda",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "b5hd6jNOgHAa9RRF",
+      "_key": "!actors.items!b8O4teKdQuxx39AD.b5hd6jNOgHAa9RRF",
+      "name": "Vasvilla",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A vasvilla mindenekelőtt falusi munkaeszköz, de hosszú nyele és többágú feje miatt meglepően jól használható arra is, hogy valakit távol tartsanak vele.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Hosszú:</strong> rövid vagy közepes távú fegyver ellen az első összecsapás során sikeres találat esetén +3 jár a Túlütéshez. Ha azonban az ellenfél sikeresen bejut a fegyver hegye mögé, a helyzet megfordul: a Szálfegyverharcos rövid vagy közepes távú fegyverrel harcoló ellenfél elleni támadásai Hátrányosak.</li><li><strong>Lovas ellen:</strong> lovas vagy ló ellen +1d6 Felszereléskockát ad.</li><li><strong>Beltérben nehézkes:</strong> szűk belső térben a Szálfegyverharccal végzett támadások és védekezések egyaránt Hátrányosak.</li><li>Több ága miatt különösen jól akadályozza a közeledést: Előnyt ad a „Távol tartom” különleges akcióra.</li><li>Szúrás mellett ruhát és felszerelést is meg lehet vele akasztani. Ha eltalálsz valakit, aki bundát vagy más nagy, bő ruhadarabot visel, a villa beleakadhat.</li><li>Amíg az ellenfél nem szabadul ki, mindenki Előnnyel támadhat rá.</li><li>A beszorult karakter egy 8-as nehézségű Dulakodáspróbával szabadíthatja ki magát, vagy egyszerűen leveheti az érintett ruhadarabot.</li></ul><p><em>Falusi munkaeszköz. Vidéken önmagában egyáltalán nem feltűnő.</em></p>",
+        "visibility": "0",
+        "skill": "szalfegyverharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": 0,
+        "hands": "ketkezes",
+        "range": "hosszu",
+        "mounted": "nem"
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.b5hd6jNOgHAa9RRF"
+      }
+    },
+    {
+      "_id": "vKV7NW5ozXuDqgAu",
+      "_key": "!actors.items!b8O4teKdQuxx39AD.vKV7NW5ozXuDqgAu",
+      "name": "Pásztorkés",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A pásztorkés egyszerre munkaeszköz és veszélyes közelharci fegyver. Elég nagy és erős ahhoz, hogy komoly munkát végezzenek vele, de még mindig hétköznapi tárgyként viselhető.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver:</strong> nagyobb közelharci fegyver ellen a kés −2 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li><li>Ha késsel vagy bottal harcoló ellenféllel kerül szembe, nem kap külön büntetést a Túlütésre rövidsége miatt.</li></ul><p><em>Nagy erejű, kétkezi munkaeszköz. Könnyű hozzájutni, és viselése önmagában nem különösebben feltűnő.</em></p>",
+        "visibility": "0",
+        "skill": "kesharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "igen"
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.vKV7NW5ozXuDqgAu"
+      }
+    },
+    {
+      "_id": "4H45sRmOtAfeO8dQ",
+      "_key": "!actors.items!b8O4teKdQuxx39AD.4H45sRmOtAfeO8dQ",
+      "name": "Egyszerű munkaruha",
+      "type": "Ruha",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Férfi- vagy női hétköznapi viselet.</p><p>+1d6 Hazugságra, ha napszámosnak, béresnek vagy cselédnek adod ki magad, és a megjelenés számít.</p>",
+        "visibility": "0",
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 1,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        },
+        "overflow": 0,
+        "overflowCondition": ""
+      },
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.4H45sRmOtAfeO8dQ"
+      }
+    },
+    {
+      "_id": "vJ5n8M9uhSjmyoNb",
+      "_key": "!actors.items!b8O4teKdQuxx39AD.vJ5n8M9uhSjmyoNb",
+      "name": "A magam portáján",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Amíg saját otthonát vagy közvetlenül veszélyeztetett családját védi, Morálja 4-re emelkedik, és Előnnyel dob a megfélemlítéssel szembeni ellenállásra.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "kdQTUofN1KBBPiR8",
+  "sort": 100000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "GotcaE6UEp7xnCv3",
+  "_key": "!items!GotcaE6UEp7xnCv3",
+  "name": "Evezős csónak",
+  "type": "Targy",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Néhány ember és könnyű poggyászuk vízi szállítására alkalmas.</p><p>Mélyebb vízen új útvonalat nyit; nádassal takart parton elrejthető.</p>",
+    "visibility": "0",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "qksUl0HI2vBsgxU9",
+  "sort": 600000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

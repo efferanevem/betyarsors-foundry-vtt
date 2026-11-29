@@ -1,0 +1,21 @@
+{
+  "_id": "W0EJ9pFWLIvW8mQZ",
+  "_key": "!items!W0EJ9pFWLIvW8mQZ",
+  "name": "Engem nem versz át",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>„Szép ló. Most mutassa meg a másik oldalát is.”</em></p><p>Előnnyel dobod a Rejtés/Kereséspróbát, amikor eladásra kínált áru eltakart hibáját, hamisítását vagy gyanús eredetre utaló jelét keresed. Ehhez legyen időd és lehetőséged megvizsgálni a portékát. Siker esetén a felismert probléma árra gyakorolt jelentőségét is meg tudod becsülni, külön Kenyérkereset-próba nélkül. A Mesélő megmondja, mennyit érhet így az áru a jelenlegi piacon. A fortély nem árulja el egy lopott tárgy gazdájának kilétét, ha arra semmilyen jel nem utal, és nem helyettesíti a különleges szaktudást igénylő műszaki vagy orvosi vizsgálatot.</p>",
+    "kind": "hivatas",
+    "source": "Kupec",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "i0ADIvlwn0dFBUgc",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "vJxp4BSw6d4kOy9M",
+  "_key": "!items!vJxp4BSw6d4kOy9M",
+  "name": "Megtalálom az összefüggést",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A vallomás, a dátum és az a jelentéktelennek tűnő részlet végre összeáll.</em></p><p>Játékalkalmanként egyszer, legalább egyórás vizsgálódás után 1 Sorspontért biztos választ kaphatsz egy konkrét, a tanult szakmádhoz kapcsolódó kérdésre, ha a rendelkezésedre álló bizonyítékokból vagy forrásokból az megállapítható. Ehhez nem kell próba. Kiderítheted például, melyik irat mond ellent a nyilvántartásnak, milyen közös körülmény köti össze a megbetegedéseket, vagy miben tér el egy fenyegető levél szövege a hivatkozott egyházi tanítástól.</p><p>Ha a válaszhoz nincs elegendő adat, a Mesélő ezt a Sorspont elköltése előtt jelzi, és megnevez egy konkrét hiányzó bizonyítékot vagy elérhető következő vizsgálati irányt. A felismerés biztos, de a szükséges cselekvést nem végzi el helyettetek: az azonosított betegséget még kezelni, a bizonyítékot még felhasználni kell.</p>",
+    "kind": "hivatas",
+    "source": "Tanult ember",
+    "hasPrerequisite": true,
+    "prerequisite": "Tanult szem"
+  },
+  "folder": "uCm7N2HstkTbKfPf",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

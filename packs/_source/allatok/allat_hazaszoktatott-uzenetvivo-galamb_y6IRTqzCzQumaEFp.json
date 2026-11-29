@@ -1,0 +1,47 @@
+{
+  "_id": "y6IRTqzCzQumaEFp",
+  "_key": "!items!y6IRTqzCzQumaEFp",
+  "name": "Hazaszoktatott üzenetvivő galamb",
+  "type": "Targy",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "description": "<p>Ritka és előkészítést igénylő kapcsolattartási lehetőség. Leginkább akkor használható, ha a társaságnak állandó rejtekhelye, tanyája vagy megbízható szövetségese van, ahová a madarat előzőleg hazaszoktatták.</p><p><strong>Képesség:</strong> a magával vitt galamb szabadon engedve visszatérhet a megszokott dúcába, és magával vihet egy apró üzenetet. A galamb nem tetszőleges címzetthez repül: mindig a saját otthonába tér vissza. Ha válaszra is szükség van, ahhoz külön, a másik helyre hazaszoktatott madarat kell előre biztosítani.</p><p>A kézbesítés nem feltétlenül biztos. Rossz idő, ragadozók, kimerültség vagy eltévedés miatt az üzenet elveszhet vagy jelentősen késhet.</p>",
+    "visibility": "",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "zuuOb772DWjCPky4",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

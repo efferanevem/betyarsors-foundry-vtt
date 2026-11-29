@@ -1,0 +1,21 @@
+{
+  "_id": "EGQFjLVYjIV23zFW",
+  "_key": "!items!EGQFjLVYjIV23zFW",
+  "name": "Hadd magyarázzam el",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>„Nem kell mindent tudnod róla. Csak figyelj, és ebben a sorrendben csináld.”</em></p><p>Ha legalább néhány percben felkészítesz egy társadat egy konkrét, nem harci feladatra, amelyhez a tanult szakmád használható tudást ad, Előnyt biztosíthatsz a feladat végrehajtására tett első próbájára. El kell mondanod, mire készíted fel: például hogyan lásson el egy egyszerű sérülést, miként viselkedjen egy szertartáson, vagy milyen iratot kérjen a hivatalban. Egyszerre egy társadnak lehet egy ilyen előkészített próbája. A lehetőség a feladat elvégzéséig vagy a körülmények lényeges megváltozásáig marad meg.</p><p>A fortély nem helyettesít nélkülözhetetlen képzettséget, felszerelést vagy jogosultságot. Rövid magyarázattal senkit sem taníthatsz meg műtétet végezni vagy ismeretlen nyelven olvasni.</p>",
+    "kind": "hivatas",
+    "source": "Tanult ember",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "uCm7N2HstkTbKfPf",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

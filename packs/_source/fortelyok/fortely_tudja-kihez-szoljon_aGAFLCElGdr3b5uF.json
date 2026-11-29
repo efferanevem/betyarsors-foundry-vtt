@@ -1,0 +1,21 @@
+{
+  "_id": "aGAFLCElGdr3b5uF",
+  "_key": "!items!aGAFLCElGdr3b5uF",
+  "name": "Tudja, kihez szóljon",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A bíró beszél, de mindenki az öregasszonyt figyeli az asztal végén.</em></p><p>Ha egy falusi közösség tagjait beszélgetés vagy közös munka közben megfigyeled, sikeres Emberismeretpróbával megtudhatod, kinek a szava számít leginkább az adott ügyben, és milyen látható kapcsolat vagy ellentét befolyásolja a döntését. Ha ezt felhasználva fordulsz hozzá, az első kapcsolódó Szépbeszéd- vagy Hazugságpróbád Előnyt kap. Megfigyelhető jelekből dolgozik; titkos rokonságot vagy ismeretlen múltbeli eseményt nem fed fel automatikusan.</p>",
+    "kind": "szarmazas",
+    "source": "Falusi",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

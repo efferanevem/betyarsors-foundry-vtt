@@ -1,0 +1,21 @@
+{
+  "_id": "kX7F6KNhSjFYzprP",
+  "_key": "!items!kX7F6KNhSjFYzprP",
+  "name": "Bivaly",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Rád több ütést kell pazarolni.</em></p><p>Eggyel több Sebet viselhetsz el: a sebhelyeid száma 3 Seb, 2 Súlyos Seb és 1 Halálos Seb. Csak a negyedik egyidejű Seb lép tovább Súlyos Sebbé a megtelt sebhelyek miatt. A sérülések Hátrányai és a közvetlenül Súlyos vagy Halálos Sebet okozó találatok változatlanul érvényesek.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

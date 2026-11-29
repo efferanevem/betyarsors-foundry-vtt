@@ -1,0 +1,21 @@
+{
+  "_id": "c3F7o5i8pPF9PdE0",
+  "_key": "!items!c3F7o5i8pPF9PdE0",
+  "name": "Egérút",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A kerítés neked ajtó, a hátsó udvar utca.</em></p><p>Üldözésenként egyszer, településen, ha egy takarást nyújtó sikátoron, udvaron, épületen vagy tömegen keresztül menekülsz, Lopakodással dobhatod az üldözési próbádat. Siker esetén a szokásos módon egy Távolságsávval növeled a távolságot. Kell hozzá valódi lehetőség arra, hogy szem elől téveszthessenek; egy üres, egyenes utcán nem használható.</p>",
+    "kind": "szarmazas",
+    "source": "Szegénynegyedi",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 600000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

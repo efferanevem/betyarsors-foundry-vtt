@@ -1,0 +1,21 @@
+{
+  "_id": "8udNQrJIXh4mAcsl",
+  "_key": "!items!8udNQrJIXh4mAcsl",
+  "name": "Felkaplak!",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>„A kezedet! Most!”</em></p><p>Saját akcióddal egy együttműködő, közvetlenül melletted lévő személyt felhúzhatsz magad mögé a lovadra. Nyugodt körülmények között ehhez nem kell próba; mozgásban vagy veszélyben 12-es nehézségű Lovagláspróbát teszel. Siker esetén ugyanennek az akciónak a részeként tovább is lovagolhattok a közvetlen veszélyből, ha van szabad út. Az utasnak nem kell külön akciót fordítania a felszállásra. A ló teherbírása és a két lovas miatti nehézségek továbbra is számítanak. Magatehetetlen embert ezzel a fogással nem emelhetsz fel.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

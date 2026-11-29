@@ -1,0 +1,25 @@
+{
+  "_id": "NGKjQFdMJNLZ8Xr3",
+  "_key": "!items!NGKjQFdMJNLZ8Xr3",
+  "name": "Kovás pisztoly",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A kovás pisztoly rövid hatótávolságú, de közelről rendkívül veszélyes fegyver. Kabátban, övben vagy nyeregnél is könnyen hordható, ezért különösen jól használható olyan helyzetekben, ahol gyorsan kell fegyvert rántani.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Egylövetű:</strong> lövés után a fegyvert újra kell tölteni. Egy akció alatt egy fegyver tölthető újra.</li><li><strong>Fekete lőpor:</strong> minden lövés füstöt kelt. Több lövés után egy szoba, csárda vagy szűk udvar hamar sűrű, ködös füsttel telhet meg.</li><li><strong>Hangos:</strong> egy puskalövés messziről hallható. A lövés könnyen felhívhatja magára olyanok figyelmét is, akiknek semmi közük nem volt az eredeti összecsapáshoz.</li><li><strong>Nedvesség:</strong> eső, vízbe esés vagy rosszul tárolt lőpor könnyen megbízhatatlanná teheti a fegyvert. Ilyen körülmények között a lövés Hátrányos, és a próbához nem használhatók Felszereléskockák.</li><li>Puskaport és golyót igényel. <strong>Lövedék és puskapor ára:</strong> 20 kr.</li><li>Közvetlen közelről különösen veszélyes: ha a célpont hosszú közelharci fegyver távján belül van, a pisztoly összesen +4 Túlütést kap a szokásos +2 helyett.</li></ul><p><em>Kabátban vagy övben hordható. Rövidebb hatótávú, de közelről veszedelmes.</em></p>",
+    "visibility": "0",
+    "skill": "lofegyverharc",
+    "gearDice": 1,
+    "attribute": "",
+    "overflow": 2,
+    "hands": "egykezes",
+    "range": "lotav",
+    "mounted": "igen"
+  },
+  "folder": "7fYfiq15VUwrF2KR",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

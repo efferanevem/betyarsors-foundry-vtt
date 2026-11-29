@@ -1,0 +1,12 @@
+{
+  "_id": "EQ1QCqKH0l7Va8hP",
+  "_key": "!folders!EQ1QCqKH0l7Va8hP",
+  "name": "Lovak",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": null,
+  "description": "<p>A származás mellett minden ló rendelkezik egy Lótípussal is. Ez mutatja meg, mire alkalmas ténylegesen az adott állat. Ugyanabból a származásból egészen különböző lovak kerülhetnek ki. A típusok bónuszai nem adódnak össze.</p><p>A származás önmagában nem ad Felszereléskockát. A játékbeli bónuszt a ló Lótípusa adja. A kivételes származás azonban növelheti az árát, a társadalmi értékét, a Feltűnését, és azt, hogy mennyire nehéz hozzájutni.</p>",
+  "flags": {}
+}

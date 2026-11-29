@@ -1,0 +1,21 @@
+{
+  "_id": "8CNlxegmqixfwKQD",
+  "_key": "!items!8CNlxegmqixfwKQD",
+  "name": "Szájról olvasó",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A csárda túlsó végében beszélnek. Neked nem kell közelebb menned.</em></p><p>Ha tisztán látod egy ember száját, és ismered a beszélt nyelvet, sikeres Rejtés/Kereséspróbával hang nélkül is megértheted egy rövid mondat vagy beszédrészlet lényegét. Rossz rálátás, bajusz, takarás vagy gyors beszéd nehezítheti a próbát. A siker a lényeget adja meg; neveket, számokat és minden egyes szót nem feltétlenül tudsz pontosan leolvasni.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

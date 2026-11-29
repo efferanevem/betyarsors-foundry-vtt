@@ -1,0 +1,12 @@
+{
+  "_id": "uneg9fBLsH7y8J5N",
+  "_key": "!folders!uneg9fBLsH7y8J5N",
+  "name": "Mesterségek szerszámkészletei",
+  "type": "Item",
+  "folder": "HblXGfhBStcso6Q8",
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "Egy teljes szerszámkészlet nem azt jelenti, hogy minden egyes darabja külön Felszereléskockát ad. A készlet együtt biztosítja mindazokat az alapvető eszközöket, amelyek az adott mesterséghez szükségesek.",
+  "flags": {}
+}

@@ -1,0 +1,298 @@
+{
+  "_id": "B3Ots8mXcXzBOOja",
+  "_key": "!actors!B3Ots8mXcXzBOOja",
+  "name": "Vásári zsebtolvaj",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Ott ólálkodik, ahol nagy a tolongás, hangos az alkudozás, és minden szem a mutatványosra szegeződik. Egy véletlen lökés, egy mentegetőző mosoly, és már könnyebb is az erszény. Ha rajtakapják, kiabál, másra mutogat, majd az első résen át beveti magát a sokadalomba.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 6,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 12,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 8,
+        "wounded": false
+      },
+      "esz": {
+        "die": 10,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 1,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 3,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 4,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 0,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 2,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 1,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 1,
+      "max": 1
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Vásári zsebtolvaj",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "b7eMYgTc5UqTgJE7",
+      "_key": "!actors.items!B3Ots8mXcXzBOOja.b7eMYgTc5UqTgJE7",
+      "name": "Bicska",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A bicska hétköznapi eszköz, amely szinte bárkinél előfordulhat. Éppen ezért könnyű észrevétlenül magadnál tartani, de nyílt összecsapásban messze nem olyan hatékony, mint egy komolyabb kés.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Különösen könnyen elrejthető:</strong> még átkutatáskor is Hátránnyal keresik.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver, nyílt harcban gyenge:</strong> nagyobb közelharci fegyver ellen a bicska −3 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li></ul><p><em>Tipikus kocsmai, pásztori és betyárfegyver.</em></p>",
+        "visibility": "0",
+        "skill": "kesharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "igen"
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.b7eMYgTc5UqTgJE7"
+      }
+    },
+    {
+      "_id": "4H45sRmOtAfeO8dQ",
+      "_key": "!actors.items!B3Ots8mXcXzBOOja.4H45sRmOtAfeO8dQ",
+      "name": "Egyszerű munkaruha",
+      "type": "Ruha",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Férfi- vagy női hétköznapi viselet.</p><p>+1d6 Hazugságra, ha napszámosnak, béresnek vagy cselédnek adod ki magad, és a megjelenés számít.</p>",
+        "visibility": "0",
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 1,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        },
+        "overflow": 0,
+        "overflowCondition": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.4H45sRmOtAfeO8dQ"
+      }
+    },
+    {
+      "_id": "KI1pRmCIguxK4iF6",
+      "_key": "!actors.items!B3Ots8mXcXzBOOja.KI1pRmCIguxK4iF6",
+      "name": "Könnyű ujjak",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Rejtés / Keresést, amikor egy másra figyelő ember hozzáférhető erszényét vagy kisebb tárgyát próbálja észrevétlenül elemelni.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "uCqH4DRmlyMKtSLM",
+      "_key": "!actors.items!B3Ots8mXcXzBOOja.uCqH4DRmlyMKtSLM",
+      "name": "Elnyelte a vásár",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha megszakítja üldözőivel a szemkontaktust, Előnnyel dob Lopakodást, hogy elvegyüljön a sűrű tömegben.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "Slw5WNFXI353uB3B",
+  "sort": 300000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

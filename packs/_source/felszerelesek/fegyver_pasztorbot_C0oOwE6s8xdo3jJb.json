@@ -1,0 +1,25 @@
+{
+  "_id": "C0oOwE6s8xdo3jJb",
+  "_key": "!items!C0oOwE6s8xdo3jJb",
+  "name": "Pásztorbot",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A pásztorbot egyszerű, hosszú és jól használható távolságtartásra. Kevésbé veszélyes, mint a nehezebb botok, cserébe könnyű vele kívül tartani a rövidebb fegyvereket.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Kevésbé feltűnő:</strong> egy botot sok olyan helyre is magaddal vihetsz, ahová baltával vagy puskával már nehezebb volna besétálni.</li><li><strong>Tömegirányító:</strong> a bot különösen jól használható csoportos verekedésben. Ha többen vagytok, mint az ellenfelek, +1d6 Felszereléskockát kaphatsz a Botharc-próbáidra.</li><li>Két kézzel támadva +1d6 Felszereléskockát ad.</li><li>Kések és Hasítók elleni védekezéskor +1d6 Felszereléskockát ad.</li></ul>",
+    "visibility": "0",
+    "skill": "botharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": -2,
+    "hands": "egyvagyketkezes",
+    "range": "hosszu",
+    "mounted": "hatrany"
+  },
+  "folder": "Syx8UlPDd1pPP3mn",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

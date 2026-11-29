@@ -1,0 +1,472 @@
+{
+  "_id": "dNtylLmfBpzHFpnH",
+  "_key": "!actors!dNtylLmfBpzHFpnH",
+  "name": "Szökött katona",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Megkopott egyenruháját civil gúnyára cserélte, de a tartása és a fegyverfogása még elárulja. Kerüli a járőröket, a hangos kérdezősködést és azokat, akik túl sokáig nézik az arcát. Tud őrséget állni, menetelni és parancsra tüzelni; most először magának kell eldöntenie, ki mellett marad, és mikor menekül tovább.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 10,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 8,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 10,
+        "wounded": false
+      },
+      "esz": {
+        "die": 8,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 3,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 2,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 1,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 2,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 4,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 1,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 3,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 2,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 3,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 3,
+      "max": 3
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Szökött katona",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "51oOVIoe3qLYHDoS",
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.51oOVIoe3qLYHDoS",
+      "name": "Kovás puska",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A hosszú kovás puska nyílt terepen érzi igazán otthon magát. Távolabbról pontos és veszélyes, közelharcban viszont hosszúsága már nehézkessé teheti.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Egylövetű:</strong> lövés után a fegyvert újra kell tölteni. Egy akció alatt egy fegyver tölthető újra.</li><li><strong>Fekete lőpor:</strong> minden lövés füstöt kelt. Több lövés után egy szoba, csárda vagy szűk udvar hamar sűrű, ködös füsttel telhet meg.</li><li><strong>Hangos:</strong> egy puskalövés messziről hallható. A lövés könnyen felhívhatja magára olyanok figyelmét is, akiknek semmi közük nem volt az eredeti összecsapáshoz.</li><li><strong>Nedvesség:</strong> eső, vízbe esés vagy rosszul tárolt lőpor könnyen megbízhatatlanná teheti a fegyvert. Ilyen körülmények között a lövés Hátrányos, és a próbához nem használhatók Felszereléskockák.</li><li>Puskaport és golyót igényel. <strong>Lövedék és puskapor ára:</strong> 20 kr.</li><li>Nyílt terepen támadáskor +2d6 Felszereléskockát ad.</li><li>Közelharcban szükség esetén bunkósbotként is használható. Ilyenkor Botharcpróbával, a Botharc szabályai szerint használják.</li></ul><p><em>Hosszú és nehézkes. Nyílt terepen különösen hatékony.</em></p>",
+        "visibility": "0",
+        "skill": "lofegyverharc",
+        "gearDice": 2,
+        "attribute": "",
+        "overflow": 2,
+        "hands": "ketkezes",
+        "range": "lotav",
+        "mounted": "nem"
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.51oOVIoe3qLYHDoS"
+      }
+    },
+    {
+      "_id": "ToF1jAQ1sqrTNpy2",
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.ToF1jAQ1sqrTNpy2",
+      "name": "Katonai szablya",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A katonai szablya a Hasítóharc gyorsabb, technikásabb és párbajra alkalmasabb fegyvere. Kevésbé brutális, mint egy bárd vagy favágóbalta, de sokkal jobban használható védekezésre és lóháton.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Masszív:</strong> szűk helyen ezekkel a fegyverekkel nehéz rendesen lendíteni, ezért használatuk Hátrányos.</li><li><strong>Félelmetes:</strong> az összecsapás első, Hasítóharccal okozott Súlyos sebe 2 Morált vesz el minden olyan ellenféltől, aki szemtanúja a sérülésnek.</li><li><strong>Lovon kiváló:</strong> lovas harcban Előnyt kap mind gyalogosok, mind más lovasok elleni támadásokra.</li><li><strong>Védekezőfegyver:</strong> amikor bottal vagy más hasítófegyverrel — de nem szablyával — végrehajtott támadás ellen védekezel vele, +1d6 Felszereléskockát kapsz.</li><li><strong>Nem nehéz hasítófegyver:</strong> nem kapja meg automatikusan a balták Csonkoló tulajdonságát és különleges akcióit. A szablya inkább hosszú, mély vágásokat okoz.</li><li><strong>Feltűnő:</strong> katonai fegyver. Aki szablyával jár, arról könnyen feltételezik, hogy katona, volt katona, pandúr, nemes — vagy valakitől szerezte a fegyvert.</li></ul>",
+        "visibility": "0",
+        "skill": "hasitoharc",
+        "gearDice": 0,
+        "attribute": "ugyesseg",
+        "overflow": 1,
+        "hands": "egyvagyketkezes",
+        "range": "kozepes",
+        "mounted": "igen"
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.ToF1jAQ1sqrTNpy2"
+      }
+    },
+    {
+      "_id": "ZB2lz7bmXPN8c1FK",
+      "name": "Lőpor és lövedék",
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.ZB2lz7bmXPN8c1FK",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Puskapor és golyó egy lövéshez. A darabszám a lövések számát jelenti.</p><p>Lövedék és puskapor ára lövésenként: 20 kr.</p>",
+        "visibility": "0",
+        "quantity": 3,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.ZB2lz7bmXPN8c1FK"
+      }
+    },
+    {
+      "_id": "jIXdtLNPJc8KAiU9",
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.jIXdtLNPJc8KAiU9",
+      "name": "Kulacs, csutora",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Mérettől függően 1–2 liter ital szállítására alkalmas.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 400000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.jIXdtLNPJc8KAiU9"
+      }
+    },
+    {
+      "_id": "3fkXTJRLrAY3f70g",
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.3fkXTJRLrAY3f70g",
+      "name": "Gyapjúpokróc",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 Kitartásra éjszakai hideg ellen, ha betakarózol vele.</p><p>Subával nem adódik automatikusan össze.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 1,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 500000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.3fkXTJRLrAY3f70g"
+      }
+    },
+    {
+      "_id": "4H45sRmOtAfeO8dQ",
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.4H45sRmOtAfeO8dQ",
+      "name": "Egyszerű munkaruha",
+      "type": "Ruha",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Férfi- vagy női hétköznapi viselet.</p><p>+1d6 Hazugságra, ha napszámosnak, béresnek vagy cselédnek adod ki magad, és a megjelenés számít.</p>",
+        "visibility": "0",
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 1,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        },
+        "overflow": 0,
+        "overflowCondition": ""
+      },
+      "sort": 600000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.4H45sRmOtAfeO8dQ"
+      }
+    },
+    {
+      "_id": "frwGUNgEvqNrKy91",
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.frwGUNgEvqNrKy91",
+      "name": "Menethez szokott",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Kitartást, amikor hosszú gyalogmenet, nehéz málha vagy erőltetett haladás okozta kimerülésnek áll ellen.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "9KoAJpzUgJqJVdsy",
+      "_key": "!actors.items!dNtylLmfBpzHFpnH.9KoAJpzUgJqJVdsy",
+      "name": "Ismeri a szolgálatot",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha megfigyelhet egy katonai őrhelyet vagy járőrt, Előnnyel dob Rejtés / Keresést, hogy felismerje az őrségváltás, a járőrözés vagy a megszokott ellenőrzések kihasználható réseit.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "2oQyO6pDBWWf1jmw",
+  "sort": 400000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

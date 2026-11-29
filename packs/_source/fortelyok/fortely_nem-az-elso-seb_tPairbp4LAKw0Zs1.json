@@ -1,0 +1,21 @@
+{
+  "_id": "tPairbp4LAKw0Zs1",
+  "_key": "!items!tPairbp4LAKw0Zs1",
+  "name": "Nem az első seb",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A fájdalmat már ismered. Azt is, hogyan maradj talpon mellette.</em></p><p>Előnnyel dobod a Súlyos Seb elszenvedésekor szükséges Kitartáspróbát a talpon maradáshoz. Ezenfelül jelenetenként egyszer, egy saját próbád erejéig figyelmen kívül hagyhatod a sérüléseidből eredő Hátrányt. Ezt a dobás előtt kell bejelentened; támadásra, védekezésre vagy más próbára is használhatod. A fortély nem gyógyítja meg a sérüléseidet, és nem tesz cselekvőképessé, ha már harcképtelenné váltál. Halálos Seb esetén a szokásos szabályok érvényesek.</p>",
+    "kind": "hivatas",
+    "source": "Katonaviselt",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "LbJUwUJwVWnHcCZO",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

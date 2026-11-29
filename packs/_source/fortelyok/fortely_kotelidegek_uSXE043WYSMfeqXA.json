@@ -1,0 +1,21 @@
+{
+  "_id": "uSXE043WYSMfeqXA",
+  "_key": "!items!uSXE043WYSMfeqXA",
+  "name": "Kötélidegek",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Láttál már olyat, amitől másnak elakad a szava.</em></p><p>A maximális Morálod 1 ponttal magasabb, mint amit a Lélek tulajdonságod meghatároz. A fortély felvételekor az aktuális Morálod is nő 1 ponttal. A későbbi Morálvesztés és megtörés szabályai változatlanok.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1000000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

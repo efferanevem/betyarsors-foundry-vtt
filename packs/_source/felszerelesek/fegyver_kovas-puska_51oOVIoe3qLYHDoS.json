@@ -1,0 +1,25 @@
+{
+  "_id": "51oOVIoe3qLYHDoS",
+  "_key": "!items!51oOVIoe3qLYHDoS",
+  "name": "Kovás puska",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A hosszú kovás puska nyílt terepen érzi igazán otthon magát. Távolabbról pontos és veszélyes, közelharcban viszont hosszúsága már nehézkessé teheti.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Egylövetű:</strong> lövés után a fegyvert újra kell tölteni. Egy akció alatt egy fegyver tölthető újra.</li><li><strong>Fekete lőpor:</strong> minden lövés füstöt kelt. Több lövés után egy szoba, csárda vagy szűk udvar hamar sűrű, ködös füsttel telhet meg.</li><li><strong>Hangos:</strong> egy puskalövés messziről hallható. A lövés könnyen felhívhatja magára olyanok figyelmét is, akiknek semmi közük nem volt az eredeti összecsapáshoz.</li><li><strong>Nedvesség:</strong> eső, vízbe esés vagy rosszul tárolt lőpor könnyen megbízhatatlanná teheti a fegyvert. Ilyen körülmények között a lövés Hátrányos, és a próbához nem használhatók Felszereléskockák.</li><li>Puskaport és golyót igényel. <strong>Lövedék és puskapor ára:</strong> 20 kr.</li><li>Nyílt terepen támadáskor +2d6 Felszereléskockát ad.</li><li>Közelharcban szükség esetén bunkósbotként is használható. Ilyenkor Botharcpróbával, a Botharc szabályai szerint használják.</li></ul><p><em>Hosszú és nehézkes. Nyílt terepen különösen hatékony.</em></p>",
+    "visibility": "0",
+    "skill": "lofegyverharc",
+    "gearDice": 2,
+    "attribute": "",
+    "overflow": 2,
+    "hands": "ketkezes",
+    "range": "lotav",
+    "mounted": "nem"
+  },
+  "folder": "7fYfiq15VUwrF2KR",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

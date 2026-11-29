@@ -1,0 +1,21 @@
+{
+  "_id": "DsxRdRBqRTlrDXkV",
+  "_key": "!items!DsxRdRBqRTlrDXkV",
+  "name": "Pénzt vagy életet!",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A pisztolynak néha elég csak látszania.</em></p><p>Előnnyel dobod a Megfélemlítéspróbát, amikor közvetlen, hihető erőfölényből követelsz megadást, fegyverletételt vagy értékek átadását. Ilyen helyzet lehet, ha fegyvert fogsz egy védtelen utazóra, körülvettétek a szekerét, vagy már lefogtátok a társát. Jelenetenként egyszer egy ilyen sikeres próbával 1 Morál elvesztését is okozhatod a megfenyegetett személynek.</p><p>Közösen kezelt Morállal rendelkező NJK-csoport esetén a csoport veszít 1 Morált, amennyiben a fenyegetés mindegyikükre kiterjed. A fortély nem tesz minden követelést teljesíthetővé. A megtörés következményét a Morál szabályai és a helyzet határozzák meg.</p>",
+    "kind": "hivatas",
+    "source": "Betyár",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "gVIgaCHLR8j7eP5i",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

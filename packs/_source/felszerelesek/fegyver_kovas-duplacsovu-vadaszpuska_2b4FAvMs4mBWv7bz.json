@@ -1,0 +1,25 @@
+{
+  "_id": "2b4FAvMs4mBWv7bz",
+  "_key": "!items!2b4FAvMs4mBWv7bz",
+  "name": "Kovás duplacsövű vadászpuska",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A duplacsövű vadászpuska legnagyobb előnye egyszerű: nem kell minden lövés után azonnal újratölteni.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Fekete lőpor:</strong> minden lövés füstöt kelt. Több lövés után egy szoba, csárda vagy szűk udvar hamar sűrű, ködös füsttel telhet meg.</li><li><strong>Hangos:</strong> egy puskalövés messziről hallható. A lövés könnyen felhívhatja magára olyanok figyelmét is, akiknek semmi közük nem volt az eredeti összecsapáshoz.</li><li><strong>Nedvesség:</strong> eső, vízbe esés vagy rosszul tárolt lőpor könnyen megbízhatatlanná teheti a fegyvert. Ilyen körülmények között a lövés Hátrányos, és a próbához nem használhatók Felszereléskockák.</li><li>Puskaport és golyót igényel. <strong>Lövedék és puskapor ára:</strong> 20 kr.</li><li>Két lövést lehet leadni vele újratöltés nélkül. A két cső miatt a teljes újratöltése kétszer annyi időt vesz igénybe.</li><li>Ha azonban a célpont már hosszú közelharci fegyver távján belül van, a támadás Hátrányos.</li><li>Közelharcban szükség esetén bunkósbotként is használható. Ilyenkor Botharcpróbával, a Botharc szabályai szerint használják.</li></ul><p><em>Ritka és drága fegyver.</em></p>",
+    "visibility": "0",
+    "skill": "lofegyverharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 2,
+    "hands": "ketkezes",
+    "range": "lotav",
+    "mounted": "nem"
+  },
+  "folder": "7fYfiq15VUwrF2KR",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

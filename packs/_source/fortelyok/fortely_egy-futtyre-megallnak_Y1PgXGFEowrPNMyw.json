@@ -1,0 +1,21 @@
+{
+  "_id": "Y1PgXGFEowrPNMyw",
+  "_key": "!items!Y1PgXGFEowrPNMyw",
+  "name": "Egy füttyre megállnak",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Már fordulna a gulya, amikor felhangzik a füttyöd.</em></p><p>Jelenetenként egyszer, 1 Sorspontért azonnal megpróbálhatod megfékezni a felügyeleted alatt álló háziállatok pánikját, még mielőtt annak közvetlen következménye bekövetkezne. 12-es nehézségű Állatkezeléspróbát teszel: siker esetén megakadályozod például a szétszéledést, a ló elragadását vagy azt, hogy a riadt jószág áttörje a karámot. Harcban ezt akkor is megteheted, ha nincs nálad a Tekintet. Ez kizárólag az állatok megfékezésére jogosít; utána a Tekintet annál marad, akinél előtte volt. A veszélyforrás továbbra is jelen lehet, ezért a nyert időt ki kell használnotok.</p>",
+    "kind": "hivatas",
+    "source": "Pásztor",
+    "hasPrerequisite": true,
+    "prerequisite": "Ismeri a gazda hangját"
+  },
+  "folder": "6cYhFiBXFmUCz38E",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

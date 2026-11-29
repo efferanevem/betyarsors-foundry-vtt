@@ -1,0 +1,21 @@
+{
+  "_id": "5BxAnKD4SKJQGzFj",
+  "_key": "!items!5BxAnKD4SKJQGzFj",
+  "name": "Apai juss",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A föld kevés, a tető ereszt, de a kapun még a családod neve áll.</em></p><p>Egy kisebb birtokot örököltél, rajta szerény lakóházzal, gazdasági épülettel és némi megművelhető földdel. A birtokon egy bérescsalád él; két felnőtt tagja gondoskodik a gazdaság mindennapi működéséről. A birtok neked és társaidnak egyszerű szállást, pihenőhelyet és szokásos létszámú lovaitoknak elhelyezést biztosít.</p><p>Amíg rendben működik, a termése fedezi a fenntartását és az ott élők szerény megélhetését, de rendszeres, szabadon elkölthető jövedelmet nem ad. Nagyobb társaság vagy hosszabb vendégeskedés ellátásáról külön kell gondoskodnotok. A béresek elvégzik a megszokott ház körüli és gazdasági munkákat, valamint hírt adnak a környék fontosabb eseményeiről.</p><p>Veszélyes feladatra, harcra vagy törvényszegésre külön kell megnyerned őket. Karakteralkotáskor a Mesélővel közösen jelöljétek ki a birtok helyét, és nevezzétek meg az ott élőket.</p><p>A birtok ismert módon a családodhoz tartozik: ha köröznek, az üldözőid itt is kereshetnek.</p>",
+    "kind": "szarmazas",
+    "source": "Kisnemesi",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 1000000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

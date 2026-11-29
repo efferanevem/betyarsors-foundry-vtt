@@ -1,0 +1,12 @@
+{
+  "_id": "0BLZHWC67HsOKja7",
+  "_key": "!folders!0BLZHWC67HsOKja7",
+  "name": "Lovas felszerelés",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 400000,
+  "color": null,
+  "description": "A ló önmagában még nem tesz valakit jó lovassá. Egy megfelelő nyereg, jól beállított kantár vagy rendesen rögzített málha hosszú úton és veszélyes helyzetben is sokat számíthat. A lovas felszerelések egy része közvetlenül a Lovaglást vagy Állatkezelést segíti, más darabok pedig egyszerűen lehetővé teszik, hogy a ló hosszabb ideig, biztonságosabban és kevesebb kellemetlenséggel szolgáljon.",
+  "flags": {}
+}

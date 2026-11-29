@@ -1,0 +1,47 @@
+{
+  "_id": "LrZvMlSShdZh4x2G",
+  "_key": "!items!LrZvMlSShdZh4x2G",
+  "name": "Harciló, katonai hátas",
+  "type": "Targy",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "description": "<p>+1d6 harc közbeni lovas manőverhez és megfékezéséhez veszélyhelyzetben.</p><p>Megszokott csatazaj miatt önmagában nem kell próbát tenni.</p><p>A katonai hátas nem külön lófajta, hanem kiválasztott és kiképzett ló. Hozzászoktatták más lovak közelségéhez, kiabáláshoz, fegyverekhez, lövésekhez, hirtelen mozdulatokhoz, és ahhoz, hogy veszélyben is engedelmeskedjen lovasának.</p><p>A katonai ló bónusza a ló irányítását segíti. Nem növeli automatikusan a lovas támadását vagy Túlütését. Még a legjobban kiképzett ló is megijedhet tűztől, súlyos sérüléstől, összeomló épülettől vagy más szokatlan veszélytől.</p>",
+    "visibility": "",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 1,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "EQ1QCqKH0l7Va8hP",
+  "sort": 700000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

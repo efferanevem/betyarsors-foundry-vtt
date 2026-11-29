@@ -1,0 +1,47 @@
+{
+  "_id": "iMwTpjsSglMBcEQA",
+  "_key": "!items!iMwTpjsSglMBcEQA",
+  "name": "Tűzszerszám: acél, kova, tapló",
+  "type": "Targy",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Száraz gyújtóssal rendes körülmények között tüzet gyújthatsz.</p><p>Nehéz körülmények között +1d6 Táborverésre a tűzgyújtáshoz, ha a tapló száraz.</p>",
+    "visibility": "0",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 1,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "E9qmBtfLcHmG0YLj",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "MW1B90lOgGrjNljo",
+  "_key": "!items!MW1B90lOgGrjNljo",
+  "name": "Fejben tartom",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A pecsétre nem emlékszik senki. Te arra is, melyik sarka volt letörve.</em></p><p>Játékalkalmanként egyszer pontosan felidézhetsz egy korábban tudatosan megfigyelt rövid szöveget, arcot, útvonalrészletet vagy jelképet. A Mesélő újra ismerteti veled a megfigyelhető részleteket, akkor is, ha játékosként nem jegyezted fel őket. Ez nem fed fel olyasmit, amit a karaktered eredetileg nem láthatott, és nem értelmez helyetted ismeretlen írást vagy jelképet.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1600000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

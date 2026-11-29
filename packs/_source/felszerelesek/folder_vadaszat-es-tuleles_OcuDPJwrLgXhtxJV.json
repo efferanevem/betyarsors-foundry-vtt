@@ -1,0 +1,12 @@
+{
+  "_id": "OcuDPJwrLgXhtxJV",
+  "_key": "!folders!OcuDPJwrLgXhtxJV",
+  "name": "Vadászat és túlélés",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 800000,
+  "color": null,
+  "description": "A vadászat és halászat nem automatikusan jelent élelmet. A megfelelő felszerelés javítja az esélyeket, lehetővé tesz olyan módszereket, amelyek puszta kézzel nem működnének, és hosszabb táborozásnál akár rendszeres ellátást is biztosíthat. A legtöbb ilyen eszköz azonban időt igényel: ki kell helyezni, ellenőrizni kell, vissza kell térni érte, a zsákmányt pedig fel is kell dolgozni, mielőtt valóban hasznára válna a társaságnak.",
+  "flags": {}
+}

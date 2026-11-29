@@ -1,0 +1,25 @@
+{
+  "_id": "B5NKu3wFKI2UGzeR",
+  "_key": "!items!B5NKu3wFKI2UGzeR",
+  "name": "Karikás ostor",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A karikás ostor gyorsabb és könnyebben kezelhető változat. Megfelelő térben akár lóhátról is hatékonyan használható, de zárt helyen a hosszú ostorszíj hamar akadállyá válik.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Félelmetes csapások:</strong> minden sikeres találat csökkenti a célpont Morálját.</li><li><strong>Hangos:</strong> az ostor csattanása messziről hallható, így használata könnyen felhívhatja mások figyelmét.</li><li>Zárt helyiségben az ostor használata nehézkes, ezért a támadások Hátrányosak.</li></ul><p><em>A klasszikus változat. Hatékony használata komoly gyakorlatot igényel.</em></p>",
+    "visibility": "0",
+    "skill": "ostorharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": -4,
+    "hands": "egykezes",
+    "range": "hosszu",
+    "mounted": "igen"
+  },
+  "folder": "yK3uNFCbZrKk7lUA",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "72i3l6T7J3DVFyJZ",
+  "_key": "!items!72i3l6T7J3DVFyJZ",
+  "name": "Mire észbe kapnak",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Az első még a fegyveréért nyúl. Te már a második előtt állsz.</em></p><p>Amikor a Jó helyről csapsz le fortéllyal kezdett rajtaütés első támadása sikeres, 1 Sorspontért azonnal végrehajthatsz még egy akciót, mielőtt továbbadnád a Tekintetet. Ez lehet újabb támadás, megfélemlítés, egy elérhető tárgy felkapása vagy visszahúzódás a fedezékbe. A két akció között a Mesélő nem ragadhatja el Végzettel a Tekintetet, de a megtámadottak a szokásos módon védekezhetnek.</p><p>A második akcióra már nem jár automatikusan a rajtaütés első támadásának Előnye. A fegyverek korlátozásai is érvényesek: a kilőtt pisztollyal újratöltés nélkül nem lőhetsz ismét. A második akció után annak eredménye dönti el, hová kerül a Tekintet. A fortély rajtaütésenként egyszer használható.</p>",
+    "kind": "hivatas",
+    "source": "Betyár",
+    "hasPrerequisite": true,
+    "prerequisite": "Jó helyről csapsz le"
+  },
+  "folder": "gVIgaCHLR8j7eP5i",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

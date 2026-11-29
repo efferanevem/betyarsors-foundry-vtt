@@ -1,0 +1,21 @@
+{
+  "_id": "EqMQ8l1Bn6yVbNwy",
+  "_key": "!items!EqMQ8l1Bn6yVbNwy",
+  "name": "Tartsd magad!",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Apád hangját hallod: „Reszkethet a térded, fiam. A helyeden maradsz.”</em></p><p>Jelenetenként egyszer, amikor Morált veszítenél, 1 ponttal csökkentheted a veszteséget, legalább nullára.</p>",
+    "kind": "szarmazas",
+    "source": "Katonacsalád sarja",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 900000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

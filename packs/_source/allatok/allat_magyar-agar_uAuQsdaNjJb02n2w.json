@@ -1,0 +1,47 @@
+{
+  "_id": "uAuQsdaNjJb02n2w",
+  "_key": "!items!uAuQsdaNjJb02n2w",
+  "name": "Magyar agár",
+  "type": "Targy",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "description": "<p>Gyors vadászkutya, amely elsősorban látás alapján üldözi a menekülő zsákmányt. Igazi előnye nyílt terepen érvényesül, ahol hosszabb ideig szemmel tarthatja a célt.</p><p><strong>Bónusz:</strong> +1d6 látható, menekülő állat üldözéséhez és elfogásához.</p><p>Megfelelően betanított agár menekülő ember üldözésében is segíthet, de ez nem jelent automatikus elfogást vagy földre döntést. Ha az agár elveszíti szem elől a célt, a bónusz megszűnik.</p>",
+    "visibility": "",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 1,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "8g7J7Wlmbc9MDdIM",
+  "sort": 700000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

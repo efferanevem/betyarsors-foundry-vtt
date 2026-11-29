@@ -1,0 +1,21 @@
+{
+  "_id": "sAaR1LYAb8BXnD92",
+  "_key": "!items!sAaR1LYAb8BXnD92",
+  "name": "Macskaszem",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A holdfény neked még elég.</em></p><p>Figyelmen kívül hagyhatod a félhomályból eredő Hátrányt, amikor közlekedsz, tájékozódsz vagy nagyobb, látható részleteket keresel. Teljes sötétségben továbbra sem látsz. Apró betűk olvasásához, finom munkához és támadásokhoz a fortély nem szünteti meg a rossz megvilágítás hatását.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

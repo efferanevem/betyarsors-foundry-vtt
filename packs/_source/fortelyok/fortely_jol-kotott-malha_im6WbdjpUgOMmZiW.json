@@ -1,0 +1,21 @@
+{
+  "_id": "im6WbdjpUgOMmZiW",
+  "_key": "!items!im6WbdjpUgOMmZiW",
+  "name": "Jól kötött málha",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A rosszul rakott szekér az első kátyúnál megvallja, ki pakolta.</em></p><p>Ha indulás előtt legalább negyedórát töltesz a társaság rakományának elrendezésével és rögzítésével, válassz egy szállítás közben fenyegető veszélyt: leesés, elmozdulás miatti törés vagy beázás. A védelemhez megfelelő kötélre, takarásra vagy más alkalmas felszerelésre van szükség. Menetnaponként egyszer megakadályozhatod, hogy egy sikertelen utazási vagy járműkezelési próba miatt az így biztosított rakomány az adott módon elvesszen vagy megsérüljön. A kudarc egyéb következményei változatlanul bekövetkeznek. Például a szekér elakad és időt veszítetek, de a ládák nem zuhannak le róla. A fortély nem védi meg a rakományt a jármű teljes pusztulásától, szándékos rongálástól vagy elkobzástól.</p>",
+    "kind": "hivatas",
+    "source": "Útonjáró",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "fF3KoKGJ4sM8rzTp",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

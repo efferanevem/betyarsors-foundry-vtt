@@ -1,0 +1,21 @@
+{
+  "_id": "GcIKBv8huqtGTuNl",
+  "_key": "!items!GcIKBv8huqtGTuNl",
+  "name": "A víz megmutatja",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A sodrásból, a hordalékból és a part hajlásából kiolvasod, hol érdemes próbálkozni.</em></p><p>Ha sikeres Tájékozódáspróbával keresel átkelőhelyet, a megfelelő hely megtalálása mellett felismered az átkelés legfontosabb veszélyét is. Megnevezhetsz egy konkrét óvintézkedést; az első átkelési próba, amelyet ez ténylegesen segít, Előnyt kap, akár te, akár egy társad dobja. Nem teremt gázlót ott, ahol nincs, de csónakos vagy kötéllel biztosított átkelésnél is működhet.</p>",
+    "kind": "szarmazas",
+    "source": "Folyó menti",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

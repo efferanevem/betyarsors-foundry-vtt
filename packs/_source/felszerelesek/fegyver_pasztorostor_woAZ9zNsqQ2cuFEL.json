@@ -1,0 +1,25 @@
+{
+  "_id": "woAZ9zNsqQ2cuFEL",
+  "_key": "!items!woAZ9zNsqQ2cuFEL",
+  "name": "Pásztorostor",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A pásztorostor hosszabb és nehezebben kezelhető, mint a karikás ostor. Cserébe nagyobb területet képes uralni, és nyílt terepen egyszerre több ellenfél mozgását is korlátozhatja.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Félelmetes csapások:</strong> minden sikeres találat csökkenti a célpont Morálját.</li><li><strong>Hangos:</strong> az ostor csattanása messziről hallható, így használata könnyen felhívhatja mások figyelmét.</li><li>Ha legalább egy ellenfelet sikeresen eltalálsz, az összes hosszú távon belül lévő ellenfelet távol tarthatod.</li><li>Teljesen nyílt terepen +1d6 Felszereléskockát ad.</li><li>Beltérben nem használható.</li></ul><p><em>Hosszabb és nehézkesebb. Nagy terület ellenőrzésére kiváló.</em></p>",
+    "visibility": "0",
+    "skill": "ostorharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": -4,
+    "hands": "ketkezes",
+    "range": "hosszu",
+    "mounted": "nem"
+  },
+  "folder": "yK3uNFCbZrKk7lUA",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

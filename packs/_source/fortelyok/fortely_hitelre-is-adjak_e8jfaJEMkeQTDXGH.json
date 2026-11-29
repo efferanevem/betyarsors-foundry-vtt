@@ -1,0 +1,21 @@
+{
+  "_id": "e8jfaJEMkeQTDXGH",
+  "_key": "!items!e8jfaJEMkeQTDXGH",
+  "name": "Hitelre is adják",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Egy tisztes név néha többet ér, mint a csörgő erszény.</em></p><p>Játékalkalmanként egyszer 1 Sorspontért kijelentheted, hogy egy városi kereskedő vagy iparos ismeri a családodat, és korábban jó viszonyban voltatok. Ha nincs oka kételkedni a megbízhatóságodban, legfeljebb 5 Ft értékű hétköznapi árut vagy szolgáltatást hitelbe ad, külön társadalmi próba nélkül. A tartozás megmarad, és meg kell állapodnotok a visszafizetés idejében. Ugyanettől az embertől újabb hitelt csak az előző rendezése után kérhetsz.</p>",
+    "kind": "szarmazas",
+    "source": "Polgári",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 700000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

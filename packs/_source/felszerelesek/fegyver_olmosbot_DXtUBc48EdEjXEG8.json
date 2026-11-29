@@ -1,0 +1,25 @@
+{
+  "_id": "DXtUBc48EdEjXEG8",
+  "_key": "!items!DXtUBc48EdEjXEG8",
+  "name": "Ólmosbot",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>Az ólmosbot rövidebb és sokkal brutálisabb a többi botnál. Fejét vagy végét ólommal nehezítették, ezért egy jól elhelyezett csapás meglepően súlyos lehet.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Kevésbé feltűnő:</strong> egy botot sok olyan helyre is magaddal vihetsz, ahová baltával vagy puskával már nehezebb volna besétálni.</li><li><strong>Tömegirányító:</strong> a bot különösen jól használható csoportos verekedésben. Ha többen vagytok, mint az ellenfelek, +1d6 Felszereléskockát kaphatsz a Botharc-próbáidra.</li><li>Védekezésre nehézkes, ezért az ólmosbottal végzett védekezés Hátrányos.</li><li>Mérete miatt akár kabát alatt is elrejthető.</li></ul><p><em>A bot fejét vagy végét ólommal nehezítették.</em></p>",
+    "visibility": "0",
+    "skill": "botharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 2,
+    "hands": "egykezes",
+    "range": "kozepes",
+    "mounted": "igen"
+  },
+  "folder": "Syx8UlPDd1pPP3mn",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

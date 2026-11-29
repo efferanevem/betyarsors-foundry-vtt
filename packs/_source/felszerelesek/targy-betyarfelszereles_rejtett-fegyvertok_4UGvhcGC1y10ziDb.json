@@ -1,0 +1,47 @@
+{
+  "_id": "4UGvhcGC1y10ziDb",
+  "_key": "!items!4UGvhcGC1y10ziDb",
+  "name": "Rejtett fegyvertok",
+  "type": "Targy",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>+1d6 Rejtésre egy beleillő kisebb fegyver elrejtésekor, megfelelő ruházat alatt.</p><p>Alapos motozás ellen nem biztosít automatikus sikert.</p>",
+    "visibility": "0; megtalálva 2",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 1,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "0E8BSA6ZeXSDoeSI",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

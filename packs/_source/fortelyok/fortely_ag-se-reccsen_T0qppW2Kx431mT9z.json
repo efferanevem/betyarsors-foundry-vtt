@@ -1,0 +1,21 @@
+{
+  "_id": "T0qppW2Kx431mT9z",
+  "_key": "!items!T0qppW2Kx431mT9z",
+  "name": "Ág se reccsen",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Ott lépsz, ahol az avar nyirkos, és akkor mozdulsz, amikor a lomb is zörög.</em></p><p>Jelenetenként egyszer, amikor erdőben, bozótosban vagy nádasban együtt lopakodsz egy társaddal, átengedheted neki a Lopakodáspróbád eredményét, ha a saját próbája rosszabbul sikerült. Ehhez követnie kell az útmutatásodat, és ugyanazon az útvonalon kell haladnotok. Ez lehetővé teszi, hogy a kevésbé ügyes társadat is átvezesd az őrök között, de egyetlen jó dobással nem rejted el az egész csapatot.</p>",
+    "kind": "szarmazas",
+    "source": "Erdőszéli",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

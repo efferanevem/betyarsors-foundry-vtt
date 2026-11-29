@@ -1,0 +1,47 @@
+{
+  "_id": "H0FqCBXTirmaZn0T",
+  "_key": "!items!H0FqCBXTirmaZn0T",
+  "name": "Tölthető vászonderékalj",
+  "type": "Targy",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Száraz szalmával, szénával vagy lombbal megtöltve megszünteti a kemény, hideg talaj okozta pihenési Hátrányt.</p><p>Nedves talaj ellen külön szigetelés kell.</p>",
+    "visibility": "0",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "6wigQMyAjslo8lMh",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

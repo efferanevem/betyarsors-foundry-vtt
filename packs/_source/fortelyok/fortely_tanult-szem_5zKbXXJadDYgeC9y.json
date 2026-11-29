@@ -1,0 +1,21 @@
+{
+  "_id": "5zKbXXJadDYgeC9y",
+  "_key": "!items!5zKbXXJadDYgeC9y",
+  "name": "Tanult szem",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Amit más különösnek talál, abban te felismered az összefüggést.</em></p><p>Ha legalább negyedórát zavartalan vizsgálódással töltesz, Előnyt kapsz az ezt követő Írás/Olvasás-, Gyógyítás- vagy Kenyérkereset-próbádra, amellyel egy, a tanult szakmádhoz kapcsolódó problémát próbálsz megérteni. Ez lehet egy beteg tüneteinek vizsgálata, egymásnak ellentmondó iratok összevetése, vagy egy állítólagos vallási szokás hitelességének megítélése. Siker esetén azt is megtudod, milyen további vizsgálat, forrás vagy szakértő segíthetne a még nyitott kérdések tisztázásában, ha van ilyen.</p>",
+    "kind": "hivatas",
+    "source": "Tanult ember",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "uCm7N2HstkTbKfPf",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

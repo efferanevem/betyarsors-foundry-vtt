@@ -1,0 +1,21 @@
+{
+  "_id": "8Y85N8DA46tNhEdc",
+  "_key": "!items!8Y85N8DA46tNhEdc",
+  "name": "Minden vásárban akad ismerős",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Egyszer együtt áztatok egy ponyva alatt. Máskor te segítettél megtolni a szekerét.</em></p><p>Játékalkalmanként egyszer, vásárban vagy piacon 1 Sorspontért megnevezhetsz egy ott dolgozó régi ismerőst, és elmondhatod, honnan ismeritek egymást. Ő külön próba nélkül megoszt veled egy általa ismert, helyben forgó hírt, vagy bemutat valakinek, aki a keresett áruval, szolgáltatással vagy üggyel foglalkozik. Az ismerős kiléte és tudása illeszkedjen a helyszínhez.</p>",
+    "kind": "szarmazas",
+    "source": "Vásáros",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "zcZq0GEqWGPIAEUz",
+  "sort": 800000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

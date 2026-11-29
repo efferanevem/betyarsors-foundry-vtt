@@ -1,0 +1,21 @@
+{
+  "_id": "Pg5abgETdQnstlOB",
+  "_key": "!items!Pg5abgETdQnstlOB",
+  "name": "Szerencse fia",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Valahogy mindig marad még egy esélyed.</em></p><p>Legfeljebb 7 Sorspontot tarthatsz magadnál az általános 5 helyett. A fortély nem ad azonnal Sorspontot, és a megszerzésük vagy elköltésük módját sem változtatja meg. Több szerencsét tartalékolhatsz a szűkösebb időkre.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1800000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

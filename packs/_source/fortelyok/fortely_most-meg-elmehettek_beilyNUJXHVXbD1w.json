@@ -1,0 +1,21 @@
+{
+  "_id": "beilyNUJXHVXbD1w",
+  "_key": "!items!beilyNUJXHVXbD1w",
+  "name": "Most még elmehettek",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>„A pénz itt marad. Ti hazamentek. Ne nehezítsük meg.”</em></p><p>Jelenetenként egyszer, 1 Sorspontért az egész szemben álló NJK-csoport ellen tehetsz egyetlen Megfélemlítéspróbát Előnnyel, ha hiteles fenyegetéssel és világos kiúttal állsz elő. Például szabad távozást ígérsz a fegyverek vagy a zsákmány átadásáért. Ehhez minden érintettnek hallania és értenie kell téged, valamint okuk kell legyen elhinni, hogy beválthatod a fenyegetést.</p><p>A próba nehézségét a csoport legnehezebben megfélemlíthető tagja alapján határozzátok meg. Siker esetén minden érintett 2 Morált veszít; közös Morállal kezelt csoport összesen 2-t. Ez a veszteség a Pénzt vagy életet! fortély 1 pontos vesztesége helyett érvényesül. Akik megtörnek, a helyzetüknek megfelelően megadják magukat, visszavonulnak vagy alkudozni kezdenek. Az ajánlott kiútnak valósnak kell lennie: ha elfogadják a feltételeidet, a fortély használatához tett vállalásodat be kell tartanod.</p>",
+    "kind": "hivatas",
+    "source": "Betyár",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Betyár-fortély"
+  },
+  "folder": "gVIgaCHLR8j7eP5i",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

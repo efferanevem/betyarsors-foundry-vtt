@@ -1,0 +1,21 @@
+{
+  "_id": "iCZXqbbCBgA34OFA",
+  "_key": "!items!iCZXqbbCBgA34OFA",
+  "name": "Itt enged el",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Más az ajtót veri. Te a pántot nézed.</em></p><p>Ha közelről megvizsgálhatsz egy mesterségedhez kapcsolódó tárgyat vagy szerkezetet, sikeres 12-es nehézségű Rejtés/Kereséspróbával felismerheted annak legkönnyebben kihasználható gyenge pontját. Mondd meg, hogyan használod fel ezt: meglazítod a rögzítést, kifeszíted a megfelelő illesztést vagy elvágod a terhelést viselő szíjat. Te vagy egy útmutatásodat követő társad Előnyt kap az első próbára, amellyel ezt a gyenge pontot kihasználva nyitja fel, bontja meg vagy teszi használhatatlanná a szerkezetet. Egy adott gyenge pont egyszer biztosít ilyen Előnyt.</p>",
+    "kind": "hivatas",
+    "source": "Mesterember",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "j95VeX0NzcNIAhYZ",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

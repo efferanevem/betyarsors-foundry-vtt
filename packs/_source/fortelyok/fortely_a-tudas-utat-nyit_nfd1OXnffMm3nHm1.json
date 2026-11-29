@@ -1,0 +1,21 @@
+{
+  "_id": "nfd1OXnffMm3nHm1",
+  "_key": "!items!nfd1OXnffMm3nHm1",
+  "name": "A tudás utat nyit",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>„Ilyet még nem csináltam. De azt tudom, hogyan működik.”</em></p><p>Jelenetenként egyszer, 1 Sorspontért egy nem harci próbán a szükséges jártasság helyett az Írás/Olvasás jártasságod értékével dobhatsz, ha a feladatot korábban tanult ismeret, hozzáférhető leírás vagy általad értelmezett feljegyzés alapján végzed. Mondd el, milyen tudásra támaszkodsz, és hogyan alkalmazod. Például útleírásból tájékozódhatsz, szakkönyv alapján felismerhetsz egy szerkezet hibáját, vagy feljegyzett tünetek segítségével azonosíthatsz egy betegséget.</p><p>A próba eredeti tulajdonságának Sorskockáját használod; csak a jártasságból származó d4-ek számát helyettesíted. A felszerelés, az Előny és a Hátrány a szokásos szabályok szerint érvényesül. A fortély olyan feladatnál használható, ahol az ismeret és a megfontolt eljárás érdemben pótolhatja a gyakorlatot. Nem helyettesíti a szükséges eszközöket, és nem tesz képessé pusztán testi ügyességet vagy hosszú begyakorlást kívánó cselekvésre. Az alkalmazhatóságot a Sorspont elköltése előtt tisztázzátok a Mesélővel.</p>",
+    "kind": "hivatas",
+    "source": "Tanult ember",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Tanult ember-fortély"
+  },
+  "folder": "uCm7N2HstkTbKfPf",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

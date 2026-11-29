@@ -1,0 +1,21 @@
+{
+  "_id": "1JjHGiDw47UASNH2",
+  "_key": "!items!1JjHGiDw47UASNH2",
+  "name": "Van másik út",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>„Arra ma nem megyünk. Tudok jobbat.”</em></p><p>Menetnaponként egyszer, 1 Sorspontért újradobathatod a Napi helyzetet, miután a Mesélő ismertette azt, de még mielőtt próbát tennétek vagy elszenvednétek a következményeit. Ehhez neked kell vezetned a társaságot, és lehetőségetek kell legyen másik útvonalat választani ugyanazon a hexen belül.</p><p>Az eredeti és az új helyzet közül te választod ki, melyikkel találkoztok. A megfelelő terepi és évszakos részleteket mindkettőnél meg kell határozni, mielőtt döntesz. Az útvonalváltás önmagában nem csökkenti az aznapi haladást. A fortély a napi utazási helyzetet módosítja. Nem tüntet el egy már mögöttetek vágtató pandúrcsapatot, és nem kerülhet meg olyan akadályt, amely minden járható útvonalat lezár.</p>",
+    "kind": "hivatas",
+    "source": "Útonjáró",
+    "hasPrerequisite": true,
+    "prerequisite": "Ismeri a járást"
+  },
+  "folder": "fF3KoKGJ4sM8rzTp",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

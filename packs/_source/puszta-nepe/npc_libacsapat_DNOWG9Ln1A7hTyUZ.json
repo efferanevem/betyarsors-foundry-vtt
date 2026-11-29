@@ -1,0 +1,266 @@
+{
+  "_id": "DNOWG9Ln1A7hTyUZ",
+  "_key": "!actors!DNOWG9Ln1A7hTyUZ",
+  "name": "Libacsapat",
+  "type": "Npc",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>A kapu előtt vagy az udvaron tollászkodnak, mintha semmi dolguk nem volna a világon. Aztán egy idegen lépésére megnyúlnak a nyakak, és kitör a gágogás. Ha valaki közéjük merészkedik, sziszegve, szárnyukat csapkodva veszik körül, és hamar próbára teszik a legelszántabb besurranó türelmét is.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 4,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 8,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 8,
+        "wounded": false
+      },
+      "esz": {
+        "die": 4,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 2,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 3,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 0,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 0
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 0
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Libacsapat",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "PyExIpFRsdPwdBvI",
+      "_key": "!actors.items!DNOWG9Ln1A7hTyUZ.PyExIpFRsdPwdBvI",
+      "name": "Eleven riasztó",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Rejtés / Keresést, amikor az udvaron vagy a közelében mozgó idegent próbálja észrevenni. Siker esetén hangos gágogással jelez, amely a közeli épületekben is hallható.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "ARlZ21nr35ImwBM8",
+      "_key": "!actors.items!DNOWG9Ln1A7hTyUZ.ARlZ21nr35ImwBM8",
+      "name": "Szárnyas felfordulás",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Akit legalább három liba közvetlen közelről zaklat, Hátránnyal dob Lopakodást és Rejtés / Keresést, amíg ki nem jut közülük vagy el nem tereli őket.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "VJctMY9pKyBjp4C4",
+      "_key": "!actors.items!DNOWG9Ln1A7hTyUZ.VJctMY9pKyBjp4C4",
+      "name": "Csapat",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Az értékek egy libára vonatkoznak; észlelésre a csapat közösen, egyetlen próbát dob.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "NEWQED4Sbqzg80KO",
+      "_key": "!actors.items!DNOWG9Ln1A7hTyUZ.NEWQED4Sbqzg80KO",
+      "name": "Csípés",
+      "type": "Fegyver",
+      "img": "icons/svg/pawprint.svg",
+      "system": {
+        "description": "",
+        "visibility": "",
+        "skill": "sajat",
+        "attackDice": 1,
+        "gearDice": 0,
+        "attribute": "ero",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "nem"
+      },
+      "sort": 10000000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "LV18pbcR9s53Lw7T",
+  "sort": 200000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

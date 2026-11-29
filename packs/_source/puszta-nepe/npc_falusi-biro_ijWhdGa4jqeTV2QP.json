@@ -1,0 +1,347 @@
+{
+  "_id": "ijWhdGa4jqeTV2QP",
+  "_key": "!actors!ijWhdGa4jqeTV2QP",
+  "name": "Falusi bíró",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Ismeri a falu családjait, régi sérelmeit és kimondatlan egyezségeit. Egyszerre kell a felsőbbség kedvében járnia és a helyiek bizalmát megtartania. Szava kapukat nyithat meg a bujdosó előtt, de azt is elérheti, hogy sehol ne adjanak neki kenyeret vagy szállást.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 6,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 8,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 10,
+        "wounded": false
+      },
+      "esz": {
+        "die": 10,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 2,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 2,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 2,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 0,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 1,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 0,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 4,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 3,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 1,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Falusi bíró",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "C0oOwE6s8xdo3jJb",
+      "_key": "!actors.items!ijWhdGa4jqeTV2QP.C0oOwE6s8xdo3jJb",
+      "name": "Pásztorbot",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A pásztorbot egyszerű, hosszú és jól használható távolságtartásra. Kevésbé veszélyes, mint a nehezebb botok, cserébe könnyű vele kívül tartani a rövidebb fegyvereket.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Kevésbé feltűnő:</strong> egy botot sok olyan helyre is magaddal vihetsz, ahová baltával vagy puskával már nehezebb volna besétálni.</li><li><strong>Tömegirányító:</strong> a bot különösen jól használható csoportos verekedésben. Ha többen vagytok, mint az ellenfelek, +1d6 Felszereléskockát kaphatsz a Botharc-próbáidra.</li><li>Két kézzel támadva +1d6 Felszereléskockát ad.</li><li>Kések és Hasítók elleni védekezéskor +1d6 Felszereléskockát ad.</li></ul>",
+        "visibility": "0",
+        "skill": "botharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": -2,
+        "hands": "egyvagyketkezes",
+        "range": "hosszu",
+        "mounted": "hatrany"
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.C0oOwE6s8xdo3jJb"
+      }
+    },
+    {
+      "_id": "1w1iL8JmDsI3oh0w",
+      "name": "Rendezett hétköznapi ruha",
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ijWhdGa4jqeTV2QP.1w1iL8JmDsI3oh0w",
+      "type": "Ruha",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Tiszta, gondozott hétköznapi viselet, amely tisztes embert mutat.</p>",
+        "visibility": "0",
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        },
+        "overflow": 0,
+        "overflowCondition": ""
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.1w1iL8JmDsI3oh0w"
+      }
+    },
+    {
+      "_id": "mIAGplibBUh0SEIx",
+      "name": "A falu pecsétje",
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ijWhdGa4jqeTV2QP.mIAGplibBUh0SEIx",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>A falu hivatalos pecsétje. A bíró ezzel hitelesíti a falu nevében kiadott iratokat.</p>",
+        "visibility": "1",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.mIAGplibBUh0SEIx"
+      }
+    },
+    {
+      "_id": "ZjKWUk0CY1ZmtK3B",
+      "_key": "!actors.items!ijWhdGa4jqeTV2QP.ZjKWUk0CY1ZmtK3B",
+      "name": "A falu szava",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha a helyiek előtt a falu közös érdekére hivatkozik, Előnnyel dob Szépbeszédet. Ez csak akkor érvényesül, ha a hallgatóság számára is hihető, hogy valóban a közösség ügyében beszél.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "sidjAtnl0gOWh64s",
+      "_key": "!actors.items!ijWhdGa4jqeTV2QP.sidjAtnl0gOWh64s",
+      "name": "Ismerem én a fajtádat",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Emberismeretet, amikor saját falujának lakója hazudik neki vagy titkol előle valamit.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "kdQTUofN1KBBPiR8",
+  "sort": 200000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

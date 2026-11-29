@@ -1,0 +1,21 @@
+{
+  "_id": "7r1hvl8yG8oEUbE7",
+  "_key": "!items!7r1hvl8yG8oEUbE7",
+  "name": "Beszél a nyom",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A kihűlt tűzhely mellett is marad valaki, aki vallomást tesz.</em></p><p>Előnnyel dobod a Nyomolvasáspróbát, amikor emberek nyomait követed, vagy elhagyott táborhelyükön a mozgásukat és tevékenységüket próbálod rekonstruálni. Siker esetén a szokásos eredményen felül feltehetsz egy további kérdést, amelyre a Mesélő a helyszínen megmaradt nyomok alapján válaszol. Például:</p><ul><li>Körülbelül mennyivel járnak előttünk?</li><li>Van-e közöttük sérült vagy lemaradozó?</li><li>Sietve vagy nyugodtan távoztak?</li><li>Látszik-e, hogy szándékosan próbálták félrevezetni a követőiket?</li></ul><p>Ha a nyomokból a válasz nem állapítható meg, másik kérdést választhatsz. A fortély nem hoz létre nyomot ott, ahol semmi nem maradt.</p>",
+    "kind": "hivatas",
+    "source": "Pandúr",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "8bXFvNl1gqcNAXdz",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

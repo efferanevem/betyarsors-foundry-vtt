@@ -1,0 +1,21 @@
+{
+  "_id": "uBn3syroOCHdTjAi",
+  "_key": "!items!uBn3syroOCHdTjAi",
+  "name": "Mellettem nem esel el",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Látod a felé lendülő pengét. Már mozdulsz is.</em></p><p>Jelenetenként egyszer átveheted egy közvetlenül melletted álló társad ellen irányuló közelharci támadás kivédését. Ezt a támadás bejelentése után, de a dobások előtt kell eldöntened.</p><p>A társad helyett te teszel egy szabályos védekezőpróbát, az általad használt fegyver vagy a Dulakodás szabályai szerint. Ha a támadás talál, te szenveded el a sérülést, a saját védekeződobásod alapján számított Túlütéssel és a saját ruházatod védelmével.</p><p>Ehhez képesnek kell lenned a támadás útjába lépni vagy közbeavatkozni. A fortély használatához nem kell nálad lennie a Tekintetnek, és annak helyét nem változtatja meg.</p>",
+    "kind": "hivatas",
+    "source": "Katonaviselt",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "LbJUwUJwVWnHcCZO",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

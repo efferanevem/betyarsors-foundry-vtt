@@ -1,0 +1,21 @@
+{
+  "_id": "igYbpJgmuyGqkrbv",
+  "_key": "!items!igYbpJgmuyGqkrbv",
+  "name": "Tartsátok a helyeteket!",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A hangod átvág a puskaropogáson. Valaki még tudja, mit kell tenni.</em></p><p>Jelenetenként egyszer, amikor nálad van a Tekintet, saját akciódként visszaadhatsz 1 elvesztett Morált egy társadnak, legfeljebb annak saját maximumáig. Ehhez hallania és értenie kell téged, neked pedig legalább 1 Morállal kell rendelkezned. A biztatáshoz adj egy rövid, végrehajtható utasítást is: húzódjon a szekér mögé, tartsa az ajtót, vagy segítsen kimenteni egy sebesültet. A társad maga dönti el, hogyan cselekszik; a visszanyert Morál nem kényszeríti engedelmességre.</p>",
+    "kind": "hivatas",
+    "source": "Katonaviselt",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "LbJUwUJwVWnHcCZO",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

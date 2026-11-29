@@ -1,0 +1,47 @@
+{
+  "_id": "PGwcZc5eQWZpblKi",
+  "_key": "!items!PGwcZc5eQWZpblKi",
+  "name": "Hamis iratok",
+  "type": "Targy",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>+1d6 Hazugságra, amikor az iratokkal alátámasztott személyazonosságot vagy történetet kell elhitetni.</p><p>Nyilvántartási ellenőrzés vagy személyes ismeretség leleplezheti.</p>",
+    "visibility": "0; leleplezve 3",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 1,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "hHnJyZHq7APhkkGO",
+  "sort": 1000000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

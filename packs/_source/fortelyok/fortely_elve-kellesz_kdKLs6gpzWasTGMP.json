@@ -1,0 +1,21 @@
+{
+  "_id": "kdKLs6gpzWasTGMP",
+  "_key": "!items!kdKLs6gpzWasTGMP",
+  "name": "Élve kellesz",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A halott emberből nehéz kiszedni, hol vannak a társai.</em></p><p>Amikor Dulakodással vagy Botharccal nem halálos támadást hajtasz végre, nem kapod meg a kíméletes támadásból eredő Hátrányt. Az egyéb Hátrányok változatlanul érvényesek, és a nem halálos szándékot továbbra is a támadás előtt kell bejelentened.</p><p>Ezenfelül Előnnyel dobod az általad Megragadott ellenfél szabadulási kísérlete ellen tett Dulakodáspróbádat. A nem halálos támadás továbbra is okozhat súlyos vagy maradandó sérülést. A fortély önmagában nem kötözi meg és nem bilincseli meg a célpontot.</p>",
+    "kind": "hivatas",
+    "source": "Pandúr",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "8bXFvNl1gqcNAXdz",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

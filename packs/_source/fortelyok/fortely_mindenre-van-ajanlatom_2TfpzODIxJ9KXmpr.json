@@ -1,0 +1,21 @@
+{
+  "_id": "2TfpzODIxJ9KXmpr",
+  "_key": "!items!2TfpzODIxJ9KXmpr",
+  "name": "Mindenre van ajánlatom",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>„Akkor hagyjuk a készpénzt. Beszéljünk arról, amire igazán szüksége van.”</em></p><p>Ha a Tudom, mi kell neked fortéllyal felismerted partnered érdekét, de az egyezségre tett Szépbeszédpróbád sikertelen, jelenetenként egyszer, 1 Sorspontért kérhetsz tőle egy konkrét ellenajánlatot, amelyet biztosan elfogadna. A Mesélő megnevezi a feltételeket. Ezek lehetnek magasabb ár, csereáru, szolgálat, biztosíték vagy előbb teljesítendő feladat.</p><p>Ha ezeket teljesíted, az egyezséghez már nem kell újabb társadalmi próba. Az ellenajánlatot nem vagy köteles elfogadni. A fortély csak akkor használható, ha a másik fél valóban hajlandó valamilyen alkura; ezt a Mesélő a Sorspont elköltése előtt jelzi.</p>",
+    "kind": "hivatas",
+    "source": "Kupec",
+    "hasPrerequisite": true,
+    "prerequisite": "Tudom, mi kell neked"
+  },
+  "folder": "i0ADIvlwn0dFBUgc",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

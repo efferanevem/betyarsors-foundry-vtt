@@ -1,0 +1,21 @@
+{
+  "_id": "5ePqa7tV7nULJpzF",
+  "_key": "!items!5ePqa7tV7nULJpzF",
+  "name": "Gyorsan heged",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A seb még látszik. De már nem húz úgy.</em></p><p>A Seb és a Súlyos Seb alapvető gyógyulási ideje nálad 1 nappal rövidebb. A megfelelő ellátásból eredő további csökkentés is érvényesülhet, de minden ilyen sérüléshez legalább egy megfelelően végigpihent nap szükséges. Az ellátási követelmények, a gyógyulást akadályozó állapotok és a Halálos Seb következményei változatlanok.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 900000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

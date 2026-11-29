@@ -1,0 +1,25 @@
+{
+  "_id": "vKV7NW5ozXuDqgAu",
+  "_key": "!items!vKV7NW5ozXuDqgAu",
+  "name": "Pásztorkés",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A pásztorkés egyszerre munkaeszköz és veszélyes közelharci fegyver. Elég nagy és erős ahhoz, hogy komoly munkát végezzenek vele, de még mindig hétköznapi tárgyként viselhető.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver:</strong> nagyobb közelharci fegyver ellen a kés −2 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li><li>Ha késsel vagy bottal harcoló ellenféllel kerül szembe, nem kap külön büntetést a Túlütésre rövidsége miatt.</li></ul><p><em>Nagy erejű, kétkezi munkaeszköz. Könnyű hozzájutni, és viselése önmagában nem különösebben feltűnő.</em></p>",
+    "visibility": "0",
+    "skill": "kesharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 0,
+    "hands": "egykezes",
+    "range": "rovid",
+    "mounted": "igen"
+  },
+  "folder": "RwfgK29WKTYsAFD9",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

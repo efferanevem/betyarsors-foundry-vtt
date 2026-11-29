@@ -1,0 +1,25 @@
+{
+  "_id": "YlPquSLtmUCL7ANo",
+  "_key": "!items!YlPquSLtmUCL7ANo",
+  "name": "Szigony",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>Hosszú nyelű, hegyes vagy horgas végű halászeszköz nagyobb halak elejtésére. Szükség esetén lándzsaként is forgatható.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Hosszú:</strong> rövid vagy közepes távú fegyver ellen az első összecsapás során sikeres találat esetén +3 jár a Túlütéshez. Ha azonban az ellenfél sikeresen bejut a fegyver hegye mögé, a helyzet megfordul: a Szálfegyverharcos rövid vagy közepes távú fegyverrel harcoló ellenfél elleni támadásai Hátrányosak.</li><li><strong>Lovas ellen:</strong> lovas vagy ló ellen a szigony +2d6 Felszereléskockát ad 1 helyett.</li><li><strong>Beltérben nehézkes:</strong> szűk belső térben a Szálfegyverharccal végzett támadások és védekezések egyaránt Hátrányosak.</li><li>Védekezéskor +1d6 Felszereléskockát ad.</li></ul>",
+    "visibility": "0",
+    "skill": "szalfegyverharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": -1,
+    "hands": "ketkezes",
+    "range": "hosszu",
+    "mounted": "nem"
+  },
+  "folder": "GEs8ZFDByJYDfXPO",
+  "sort": 350000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

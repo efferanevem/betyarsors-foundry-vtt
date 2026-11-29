@@ -1,0 +1,25 @@
+{
+  "_id": "ToF1jAQ1sqrTNpy2",
+  "_key": "!items!ToF1jAQ1sqrTNpy2",
+  "name": "Katonai szablya",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A katonai szablya a Hasítóharc gyorsabb, technikásabb és párbajra alkalmasabb fegyvere. Kevésbé brutális, mint egy bárd vagy favágóbalta, de sokkal jobban használható védekezésre és lóháton.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Masszív:</strong> szűk helyen ezekkel a fegyverekkel nehéz rendesen lendíteni, ezért használatuk Hátrányos.</li><li><strong>Félelmetes:</strong> az összecsapás első, Hasítóharccal okozott Súlyos sebe 2 Morált vesz el minden olyan ellenféltől, aki szemtanúja a sérülésnek.</li><li><strong>Lovon kiváló:</strong> lovas harcban Előnyt kap mind gyalogosok, mind más lovasok elleni támadásokra.</li><li><strong>Védekezőfegyver:</strong> amikor bottal vagy más hasítófegyverrel — de nem szablyával — végrehajtott támadás ellen védekezel vele, +1d6 Felszereléskockát kapsz.</li><li><strong>Nem nehéz hasítófegyver:</strong> nem kapja meg automatikusan a balták Csonkoló tulajdonságát és különleges akcióit. A szablya inkább hosszú, mély vágásokat okoz.</li><li><strong>Feltűnő:</strong> katonai fegyver. Aki szablyával jár, arról könnyen feltételezik, hogy katona, volt katona, pandúr, nemes — vagy valakitől szerezte a fegyvert.</li></ul>",
+    "visibility": "0",
+    "skill": "hasitoharc",
+    "gearDice": 0,
+    "attribute": "ugyesseg",
+    "overflow": 1,
+    "hands": "egyvagyketkezes",
+    "range": "kozepes",
+    "mounted": "igen"
+  },
+  "folder": "OVWLmDUY329ZXoG4",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

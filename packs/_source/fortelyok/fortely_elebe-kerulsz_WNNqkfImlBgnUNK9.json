@@ -1,0 +1,21 @@
+{
+  "_id": "WNNqkfImlBgnUNK9",
+  "_key": "!items!WNNqkfImlBgnUNK9",
+  "name": "Elébe kerülsz",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Ő azt figyeli, merre vagy mögötte. Te már azt, hol vársz majd rá.</em></p><p>Üldözésenként egyszer, egy üldözési szakasz elején bejelentheted, hogy a menekülő útját próbálod elvágni. Ehhez ismerned vagy a terepből fel kell ismerned egy járható kerülőt, rövidítést vagy szűkületet, ahol elébe kerülhetsz. Ebben a szakaszban Tájékozódással dobhatod az üldözési próbádat. Ha győzöl, egy helyett két Távolságsávval csökkented a távolságot, a Kockáztatás külön kudarckövetkezménye nélkül. Ha veszítesz, a szakaszt a szokásos üldözési szabályok szerint oldjátok fel. Ha ezzel Elkapva helyzetbe kerülsz, azonnal megkísérelheted megragadni a célpontot egy Dulakodás-ellendobással, még mielőtt újabb menekülési akciót kezdene. Ez nem automatikus elfogás: a fogást továbbra is meg kell nyerned. A fortély két sávnyi nyeresége nem adódik össze a Kockáztatás két sávnyi nyereségével.</p>",
+    "kind": "hivatas",
+    "source": "Pandúr",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Pandúr-fortély"
+  },
+  "folder": "8bXFvNl1gqcNAXdz",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

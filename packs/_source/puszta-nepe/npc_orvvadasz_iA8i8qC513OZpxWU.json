@@ -1,0 +1,493 @@
+{
+  "_id": "iA8i8qC513OZpxWU",
+  "_key": "!actors!iA8i8qC513OZpxWU",
+  "name": "Orvvadász",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Ismeri a vad járását, a friss nyomot és az alkalmas leshelyeket. Órákig képes mozdulatlanul várni, és tudja, mikor érdemes lövésre emelni a puskát. Az orvvadász ugyanezzel a tudással járja az uradalom földjét, de neki arra is ügyelnie kell, hogy a vadőr ne találja meg sem őt, sem az elejtett zsákmányt.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 8,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 10,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 8,
+        "wounded": false
+      },
+      "esz": {
+        "die": 10,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 1,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 4,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 2,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 2,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 3,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 1,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 3,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Orvvadász",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "51oOVIoe3qLYHDoS",
+      "_key": "!actors.items!iA8i8qC513OZpxWU.51oOVIoe3qLYHDoS",
+      "name": "Kovás puska",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A hosszú kovás puska nyílt terepen érzi igazán otthon magát. Távolabbról pontos és veszélyes, közelharcban viszont hosszúsága már nehézkessé teheti.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Egylövetű:</strong> lövés után a fegyvert újra kell tölteni. Egy akció alatt egy fegyver tölthető újra.</li><li><strong>Fekete lőpor:</strong> minden lövés füstöt kelt. Több lövés után egy szoba, csárda vagy szűk udvar hamar sűrű, ködös füsttel telhet meg.</li><li><strong>Hangos:</strong> egy puskalövés messziről hallható. A lövés könnyen felhívhatja magára olyanok figyelmét is, akiknek semmi közük nem volt az eredeti összecsapáshoz.</li><li><strong>Nedvesség:</strong> eső, vízbe esés vagy rosszul tárolt lőpor könnyen megbízhatatlanná teheti a fegyvert. Ilyen körülmények között a lövés Hátrányos, és a próbához nem használhatók Felszereléskockák.</li><li>Puskaport és golyót igényel. <strong>Lövedék és puskapor ára:</strong> 20 kr.</li><li>Nyílt terepen támadáskor +2d6 Felszereléskockát ad.</li><li>Közelharcban szükség esetén bunkósbotként is használható. Ilyenkor Botharcpróbával, a Botharc szabályai szerint használják.</li></ul><p><em>Hosszú és nehézkes. Nyílt terepen különösen hatékony.</em></p>",
+        "visibility": "0",
+        "skill": "lofegyverharc",
+        "gearDice": 2,
+        "attribute": "",
+        "overflow": 2,
+        "hands": "ketkezes",
+        "range": "lotav",
+        "mounted": "nem"
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.51oOVIoe3qLYHDoS"
+      }
+    },
+    {
+      "_id": "ZB2lz7bmXPN8c1FK",
+      "name": "Lőpor és lövedék",
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!iA8i8qC513OZpxWU.ZB2lz7bmXPN8c1FK",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Puskapor és golyó egy lövéshez. A darabszám a lövések számát jelenti.</p><p>Lövedék és puskapor ára lövésenként: 20 kr.</p>",
+        "visibility": "0",
+        "quantity": 10,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.ZB2lz7bmXPN8c1FK"
+      }
+    },
+    {
+      "_id": "hMvtIpWJApFCmUyR",
+      "_key": "!actors.items!iA8i8qC513OZpxWU.hMvtIpWJApFCmUyR",
+      "name": "Vadászkés, nyúzókés",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 Pusztaismeretre a zsákmány feldolgozásakor, ha a gyorsaság vagy a bőr épsége számít.</p><p>Harcban a megfelelő kés fegyveradatait használja.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 1,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.hMvtIpWJApFCmUyR"
+      }
+    },
+    {
+      "_id": "I0Qn2fseEB0Xz5Ta",
+      "_key": "!actors.items!iA8i8qC513OZpxWU.I0Qn2fseEB0Xz5Ta",
+      "name": "Tarisznya",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Útravaló és kisebb tárgyak hordására szolgál; tartalma menet közben is könnyen elérhető.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 400000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.I0Qn2fseEB0Xz5Ta"
+      }
+    },
+    {
+      "_id": "sRsvAdzYH2DNZtpg",
+      "_key": "!actors.items!iA8i8qC513OZpxWU.sRsvAdzYH2DNZtpg",
+      "name": "Kenderkötél, 10 méter",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 olyan próbára, amelyben a biztosítás, kapaszkodás vagy rögzítés érdemben segít.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 500000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.sRsvAdzYH2DNZtpg"
+      }
+    },
+    {
+      "_id": "iMwTpjsSglMBcEQA",
+      "_key": "!actors.items!iA8i8qC513OZpxWU.iMwTpjsSglMBcEQA",
+      "name": "Tűzszerszám: acél, kova, tapló",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Száraz gyújtóssal rendes körülmények között tüzet gyújthatsz.</p><p>Nehéz körülmények között +1d6 Táborverésre a tűzgyújtáshoz, ha a tapló száraz.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 1,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 600000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.iMwTpjsSglMBcEQA"
+      }
+    },
+    {
+      "_id": "CBTa9GEfGEoZNFhI",
+      "_key": "!actors.items!iA8i8qC513OZpxWU.CBTa9GEfGEoZNFhI",
+      "name": "Biztos leshely",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha észrevétlenül elfoglal egy leshelyet, és legalább egy teljes kört szán a zavartalan célzásra, Előnnyel dobja az onnan leadott első lövését.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "zoTnUsiubhuKAexP",
+      "_key": "!actors.items!iA8i8qC513OZpxWU.zoTnUsiubhuKAexP",
+      "name": "Tiltott vad",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Rejtés / Keresést, amikor elejtett vadat, csapdát vagy vadászatra utaló nyomokat rejt el az őrök és a keresők elől.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "XkKmz8TOF2CDucN2",
+  "sort": 300000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

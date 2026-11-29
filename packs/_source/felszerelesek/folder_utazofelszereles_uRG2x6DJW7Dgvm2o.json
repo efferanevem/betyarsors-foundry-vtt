@@ -1,0 +1,12 @@
+{
+  "_id": "uRG2x6DJW7Dgvm2o",
+  "_key": "!folders!uRG2x6DJW7Dgvm2o",
+  "name": "Utazófelszerelés",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": null,
+  "description": "A pusztán az apró tárgyakból lesz különbség kényelmetlenség és baj között. Egy száraz pokróc, néhány öl kötél vagy egy jó tűzszerszám sokszor többet ér, mint egy drága fegyver. Az utazófelszerelések többsége nem állandó bónuszt ad. Akkor számítanak, amikor pont arra a feladatra használják őket, amelyben valóban segítséget jelentenek.",
+  "flags": {}
+}

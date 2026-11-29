@@ -1,0 +1,21 @@
+{
+  "_id": "P2p7K8iLp7lcX5X6",
+  "_key": "!items!P2p7K8iLp7lcX5X6",
+  "name": "A neve is elég",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Nem emeled fel a hangod. Csak bemutatkozol.</em></p><p>Ha valaki felismer, ismeri a veszélyes híredet, és emiatt Félelempróbát tesz, a próba célszáma 1-gyel magasabb. Ez nem növeli magát a Félelem értékedet, és nem vált ki próbát olyan helyzetben, ahol egyébként nem lenne indokolt.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "7F7tdZBNh5Ym0eId",
+  "_key": "!items!7F7tdZBNh5Ym0eId",
+  "name": "Van még remény",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Van, akit egy ima tart meg. Mást az, ha végre valaki érthetően elmondja, mi következik.</em></p><p>Ha legalább tíz percet nyugodt beszélgetéssel, vigasztalással vagy közös imával töltesz egy együttműködő társaddal, az visszanyer 1 elvesztett Morált, legfeljebb a saját maximumáig. Ehhez nem kell próba, de meg kell neveznetek, miből merít kapaszkodót: hitből, egy érthető tervből, állapotának tisztázásából vagy abból, hogy nincs egyedül. Egy karakter naponta egyszer részesülhet ebben a hatásban, függetlenül attól, hányan rendelkeznek a fortéllyal. Közvetlen veszélyben, harc vagy üldözés közben nem használható.</p>",
+    "kind": "hivatas",
+    "source": "Tanult ember",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "uCm7N2HstkTbKfPf",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

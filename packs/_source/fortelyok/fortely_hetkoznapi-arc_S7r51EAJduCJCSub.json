@@ -1,0 +1,21 @@
+{
+  "_id": "S7r51EAJduCJCSub",
+  "_key": "!items!S7r51EAJduCJCSub",
+  "name": "Hétköznapi arc",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A kendő nélkül már mintha valaki más lennél.</em></p><p>Hátránnyal teszik azokat a próbákat, amelyekkel pusztán általános személyleírás alapján próbálnak felismerni téged. Ez akkor működik, ha nincs látható, egyedi ismertetőjeled, és nem viseled a leírásban szereplő feltűnő ruhát vagy felszerelést. Személyes ismerősre, egyértelmű azonosításra vagy a nevedet tartalmazó hiteles iratra nem hat. A Körözésed nem csökken.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

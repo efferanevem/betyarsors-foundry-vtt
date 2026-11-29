@@ -1,0 +1,21 @@
+{
+  "_id": "EPwwiVygY0AuMpzV",
+  "_key": "!items!EPwwiVygY0AuMpzV",
+  "name": "Elnyel a puszta",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Mire a por elül, már csak a rossz irányt nézik.</em></p><p>Üldözésenként egyszer Pusztaismerettel dobhatod az üldözési próbádat, ha természetes takarást vagy a nyomkövetést nehezítő terepet használsz a meneküléshez. Ilyen lehet egy nádas, vízjárta mélyedés, erdőfolt vagy keményre száradt szikes. Ha megnyered ezt a próbát, a szokásos távolságnövelés mellett Hátrányt okozol az üldözők következő, a nyomod megtartására vagy újbóli felvételére tett Nyomolvasáspróbájára. Az átkeléshez vagy veszélyes lovas manőverhez szükséges külön próbákat továbbra is meg kell tenned. A fortély a Körözésedet és a szemtanúk emlékeit nem változtatja meg.</p>",
+    "kind": "hivatas",
+    "source": "Betyár",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "gVIgaCHLR8j7eP5i",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

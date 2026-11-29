@@ -1,0 +1,21 @@
+{
+  "_id": "xBfEkvN4FbYz6Lie",
+  "_key": "!items!xBfEkvN4FbYz6Lie",
+  "name": "Megtalálom a vevőjét",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Másnak forró áru. Neked egy név jut róla eszedbe.</em></p><p>Ha legalább egy teljes napot megfelelő piaccal vagy kereskedelmi kapcsolatokkal rendelkező településen töltesz vevőkereséssel, játékalkalmanként egyszer 1 Sorspontért biztosan találhatsz vevőt egy eladásra kínált tételre, akár lopott jószágra vagy kétes eredetű portékára is.</p><p>A vevő a tényleges állapot szerinti tiszta piaci érték 75%-át megadja, az eredetből vagy sürgős értékesítésből adódó alacsonyabb ársáv helyett. Ez az ár már tartalmazza az alkut. Egy tétel lehet egy tárgy, egy összetartozó rakomány vagy egy együtt értékesített gulya.</p><p>A Mesélő a Sorspont elköltése előtt jelzi, ha a környéken nincs olyan vevő, aki a mennyiséget vagy értéket ki tudná fizetni. Az árut el kell juttatnotok a vevőhöz, és a kereséssel töltött idő alatt az üldözők is cselekedhetnek.</p><p>Az üzlet nem törli el a tulajdonjegyeket, a bizonyítékokat vagy a Körözést. A vevő vállalja a kétes eredetet, de ettől az odavezető út még nem lesz biztonságos.</p>",
+    "kind": "hivatas",
+    "source": "Kupec",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Kupec-fortély"
+  },
+  "folder": "i0ADIvlwn0dFBUgc",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

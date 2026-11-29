@@ -1,0 +1,21 @@
+{
+  "_id": "GucYOmqhdtKtoqNC",
+  "_key": "!items!GucYOmqhdtKtoqNC",
+  "name": "Türelmes kéz",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Egyszer kell megcsinálni. De akkor rendesen.</em></p><p>Egy nem harci, aprólékos feladatnál a szokásos idő kétszeresét ráfordítva Előnyt kaphatsz a próbádra. Ezt a munka megkezdése előtt kell bejelentened. Használható például keresésre, iratmásolásra, javításra vagy gondos sebellátásra, ha a többletidő ténylegesen segít. Pillanatnyi reakcióra, társalgásra vagy pusztán fizikai erőkifejtésre nem jár. További időráfordítással a bónusz nem növelhető.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1700000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "_id": "yF1sVLkrhcCCK50v",
+  "_key": "!actors!yF1sVLkrhcCCK50v",
+  "name": "Farkas",
+  "type": "Npc",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Szürke alakja egy pillanatra feltűnik a fák között, aztán ismét eltakarja a sűrű. Sokáig követheti a jószágot anélkül, hogy közel merészkedne a pásztorhoz vagy a kutyákhoz. Falkában több irányból közelít, és a leszakadó, kimerült állatot keresi. A magányos farkas inkább kitér, de ha nincs menekvése, keményen védekezik.</em></p><p><strong>Morál:</strong> 2; sarokba szorítva 3.</p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 10,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 10,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 8,
+        "wounded": false
+      },
+      "esz": {
+        "die": 8,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 4,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 3,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 4,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 3,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 3
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Farkas",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "cNNef66apJzwxQCC",
+      "_key": "!actors.items!yF1sVLkrhcCCK50v.cNNef66apJzwxQCC",
+      "name": "Falka szorításában",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha legalább egy másik farkas ugyanazt a célpontot közvetlenül fenyegeti közelharcban, Előnnyel dobja Harapás-támadását.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "aCY4pWpUgUG8BHvc",
+      "_key": "!actors.items!yF1sVLkrhcCCK50v.aCY4pWpUgUG8BHvc",
+      "name": "Nem ereszti a nyomot",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Nyomolvasást, amikor szag alapján követ egy már azonosított zsákmányt. A nyomot elfedő körülményeket, például a folyóvizet vagy az erős esőt, így is le kell küzdenie.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "wjyWvCmB5Mp0tyFp",
+      "_key": "!actors.items!yF1sVLkrhcCCK50v.wjyWvCmB5Mp0tyFp",
+      "name": "Harapás",
+      "type": "Fegyver",
+      "img": "icons/svg/pawprint.svg",
+      "system": {
+        "description": "",
+        "visibility": "",
+        "skill": "sajat",
+        "attackDice": 3,
+        "gearDice": 0,
+        "attribute": "ero",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "nem"
+      },
+      "sort": 10000000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "RB11groO9qXSj2mk",
+  "sort": 300000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "_id": "5YF7XKfz40ZbUH94",
+  "_key": "!actors!5YF7XKfz40ZbUH94",
+  "name": "Kutya",
+  "type": "Npc",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Ott hever a kapu mellett, a szekér alatt vagy a pásztor tüze közelében, de az idegen lépteire rögtön felkapja a fejét. Megismeri a megszokott hangokat és szagokat, gazdája mozdulataiból pedig hamar megérti, ha baj van. Ugatása felverheti az egész tanyát, és ha kell, foggal tartja távol a hívatlan látogatót.</em></p><p><strong>Morál:</strong> 2; gazdája vagy a rábízott porta közvetlen védelmében 3.</p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 8,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 10,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 8,
+        "wounded": false
+      },
+      "esz": {
+        "die": 6,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 3,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 3,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 2,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Kutya",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "9Fwi1aeEKYpj1MKA",
+      "_key": "!actors.items!5YF7XKfz40ZbUH94.9Fwi1aeEKYpj1MKA",
+      "name": "Éber őrző",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Rejtés / Keresést, amikor hallásával vagy szaglásával próbálja észrevenni az őrzött helyhez közeledő idegent. Ha észleli, ugatással jelez, hacsak tanult parancs nem készteti másra.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "QiWU4GxxAdzl6PFV",
+      "_key": "!actors.items!5YF7XKfz40ZbUH94.QiWU4GxxAdzl6PFV",
+      "name": "Ismerős szag",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha megszagolhatja valaki személyes holmiját vagy friss nyomát, Előnnyel dob Nyomolvasást az illető szagnyomának követésére. A folyóvíz, az erős eső és más nyomot elfedő körülmények továbbra is akadályt jelentenek.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "oHpfYXX3ZlQXb6Qo",
+      "_key": "!actors.items!5YF7XKfz40ZbUH94.oHpfYXX3ZlQXb6Qo",
+      "name": "Harapás",
+      "type": "Fegyver",
+      "img": "icons/svg/pawprint.svg",
+      "system": {
+        "description": "",
+        "visibility": "",
+        "skill": "sajat",
+        "attackDice": 2,
+        "gearDice": 0,
+        "attribute": "ero",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "nem"
+      },
+      "sort": 10000000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "LV18pbcR9s53Lw7T",
+  "sort": 100000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

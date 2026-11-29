@@ -1,0 +1,246 @@
+{
+  "_id": "yP58LI0E8aqMdlKS",
+  "_key": "!actors!yP58LI0E8aqMdlKS",
+  "name": "Vadkan",
+  "type": "Npc",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>A sűrű aljnövényzetből előbb hallatszik a fújtatása, mint hogy előtűnne sötét, sörtés háta. Többnyire kitér az ember elől, de sarokba szorítva vagy megsebezve hirtelen fordul támadásba. Agyarával alulról hasít, és egyetlen rohammal földre döntheti az elé kerülő vadászt.</em></p><p><strong>Morál:</strong> 2; megsebezve vagy sarokba szorítva 4.</p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 12,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 8,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 10,
+        "wounded": false
+      },
+      "esz": {
+        "die": 6,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 3,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 4,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 3,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 3
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 3
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Vadkan",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "TazMNKqusGieEx6L",
+      "_key": "!actors.items!yP58LI0E8aqMdlKS.TazMNKqusGieEx6L",
+      "name": "Csörtető roham",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha legalább 5 métert egyenesen haladhat célpontja felé, Előnnyel dobja az Agyar-támadását. Találat esetén a célpont Dulakodáspróbát tesz a vadkan támadási eredménye ellen; kudarc esetén a sebzésen felül földre kerül.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "3yH0gmcMC7UeyEBl",
+      "_key": "!actors.items!yP58LI0E8aqMdlKS.3yH0gmcMC7UeyEBl",
+      "name": "Sűrűbe tör",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Kitartást, amikor sűrű bozótban vagy nádasban kell utat törnie. Az ilyen növényzet önmagában nem lassítja a mozgását.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "2WgY5yF7m1cEU5YL",
+      "_key": "!actors.items!yP58LI0E8aqMdlKS.2WgY5yF7m1cEU5YL",
+      "name": "Agyar",
+      "type": "Fegyver",
+      "img": "icons/svg/pawprint.svg",
+      "system": {
+        "description": "",
+        "visibility": "",
+        "skill": "sajat",
+        "attackDice": 3,
+        "gearDice": 0,
+        "attribute": "ero",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "nem"
+      },
+      "sort": 10000000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "RB11groO9qXSj2mk",
+  "sort": 100000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

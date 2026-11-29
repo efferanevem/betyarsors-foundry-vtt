@@ -1,0 +1,21 @@
+{
+  "_id": "zRtr48CWW9Ot80pU",
+  "_key": "!items!zRtr48CWW9Ot80pU",
+  "name": "Szűr alatt is otthon",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Mire a többiek lepakolnak, te már tudod, honnan fordul majd a szél.</em></p><p>Amikor te készíted elő a társaság táborát, megnevezhetsz egy jelen lévő vagy előre felismerhető környezeti nehézséget, amely ellen megfelelő táborhelyválasztással és a rendelkezésre álló anyagokkal védekezhetsz. Ilyen lehet a szél, a nedves talaj vagy a tűző nap.</p><p>Sikeres Táborveréspróbával megszünteted az ebből az egy körülményből eredő Hátrányt a táborban pihenő emberek és állatok számára, amíg a kialakított védelem működik. Például száraz fekhelyet készítesz vagy szélárnyékos helyen rendezed be a tábort. Ez egy rossz adottságú helyet is használható pihenőhellyé tehet; az élelemről, vízről és szükséges takarókról továbbra is gondoskodni kell.</p>",
+    "kind": "hivatas",
+    "source": "Pásztor",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "6cYhFiBXFmUCz38E",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

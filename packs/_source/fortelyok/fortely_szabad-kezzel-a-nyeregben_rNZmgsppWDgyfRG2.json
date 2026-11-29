@@ -1,0 +1,21 @@
+{
+  "_id": "rNZmgsppWDgyfRG2",
+  "_key": "!items!rNZmgsppWDgyfRG2",
+  "name": "Szabad kézzel a nyeregben",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A térded tartja az irányt, a kezed végzi a dolgát.</em></p><p>Lóháton mindkét kezedet használhatod, miközben térddel és testsúllyal irányítod a lovadat. Így kétkezes fegyvert, két egykezes fegyvert, kötelet vagy más, két kezet igénylő eszközt is használhatsz a nyeregből. A fegyverek lóról való használatának saját korlátozásai és a nem domináns kéz szabályai továbbra is érvényesek. Veszélyes manővernél a szükséges Lovagláspróbát is meg kell tenned.</p>",
+    "kind": "hivatas",
+    "source": "Pásztor",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "6cYhFiBXFmUCz38E",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "b7eMYgTc5UqTgJE7",
+  "_key": "!items!b7eMYgTc5UqTgJE7",
+  "name": "Bicska",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A bicska hétköznapi eszköz, amely szinte bárkinél előfordulhat. Éppen ezért könnyű észrevétlenül magadnál tartani, de nyílt összecsapásban messze nem olyan hatékony, mint egy komolyabb kés.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Különösen könnyen elrejthető:</strong> még átkutatáskor is Hátránnyal keresik.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver, nyílt harcban gyenge:</strong> nagyobb közelharci fegyver ellen a bicska −3 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li></ul><p><em>Tipikus kocsmai, pásztori és betyárfegyver.</em></p>",
+    "visibility": "0",
+    "skill": "kesharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 0,
+    "hands": "egykezes",
+    "range": "rovid",
+    "mounted": "igen"
+  },
+  "folder": "RwfgK29WKTYsAFD9",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

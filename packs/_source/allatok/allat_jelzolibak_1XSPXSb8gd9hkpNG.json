@@ -1,0 +1,47 @@
+{
+  "_id": "1XSPXSb8gd9hkpNG",
+  "_key": "!items!1XSPXSb8gd9hkpNG",
+  "name": "Jelzőlibák",
+  "type": "Targy",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "description": "<p>A szállás, tanya vagy tábor közelében tartott ludak hangosan reagálhatnak az idegenek közeledésére. Nem kell hozzájuk külön kiképzés: természetes zajosságuk teszi őket alkalmas egyszerű jelzőállattá.</p><p><strong>Bónusz:</strong> egy kisebb csapat +1d6-ot adhat a közvetlen közelükben mozgó idegen észleléséhez, ha a karakter hallhatja a ludakat.</p><p>Nem tudják megkülönböztetni a tolvajt az ártalmatlan látogatótól, és nem minden zaj jelent valódi veszélyt. Hangos jelzésük ráadásul egy rejtőzködő tábor helyét is könnyen elárulhatja.</p>",
+    "visibility": "",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 1,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "zuuOb772DWjCPky4",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

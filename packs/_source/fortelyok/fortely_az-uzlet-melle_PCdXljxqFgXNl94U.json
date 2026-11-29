@@ -1,0 +1,21 @@
+{
+  "_id": "PCdXljxqFgXNl94U",
+  "_key": "!items!PCdXljxqFgXNl94U",
+  "name": "Az üzlet mellé",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Amikor elteszi a pénzt, még marasztalod egy pipára.</em></p><p>Jelenetenként egyszer, egy mindkét fél számára érdemi, sikeresen lezárt üzlet után külön társadalmi próba nélkül kérhetsz egy kisebb üzleti szívességet a partneredtől. Ez lehet egy bemutatás, üzenet továbbítása, útbaigazítás egy keresett kereskedőhöz, vagy egy általa ismert, nem bizalmas piaci hír megosztása. A szívességnek a másik fél számára csekély ráfordítással és komoly kockázat nélkül teljesíthetőnek kell lennie. Ugyanannak az üzletnek a több részletre bontásával nem szerezhetsz további szívességeket.</p>",
+    "kind": "hivatas",
+    "source": "Kupec",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "i0ADIvlwn0dFBUgc",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

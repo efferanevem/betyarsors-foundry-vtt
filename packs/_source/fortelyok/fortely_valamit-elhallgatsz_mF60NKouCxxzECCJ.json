@@ -1,0 +1,21 @@
+{
+  "_id": "mF60NKouCxxzECCJ",
+  "_key": "!items!mF60NKouCxxzECCJ",
+  "name": "Valamit elhallgatsz",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Nem az érdekel, milyen szépen mondja. Hanem hogy melyik kérdésnél hallgat el.</em></p><p>Ha egy beszélgetés során sikeres Emberismeretpróbával felismered, hogy valaki hazudik vagy szándékosan elhallgat valamit, azt is megtudod, melyik felvetett témához kötődik a titkolózása. Ha erre rákérdezel, vagy a felismert ellentmondással szembesíted, Előnyt kapsz az első, ezzel kapcsolatos Szépbeszéd- vagy Megfélemlítéspróbádra. Egy személlyel szemben jelenetenként egyszer szerezhetsz így Előnyt. A fortély nem árulja el magát a titkot. A tanú attól még hallgathat, hogy tudod: az eltűnt ló említésekor fogta vissza a szavát.</p>",
+    "kind": "hivatas",
+    "source": "Pandúr",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "8bXFvNl1gqcNAXdz",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

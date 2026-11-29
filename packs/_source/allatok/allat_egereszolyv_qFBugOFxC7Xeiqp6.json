@@ -1,0 +1,47 @@
+{
+  "_id": "qFBugOFxC7Xeiqp6",
+  "_key": "!items!qFBugOFxC7Xeiqp6",
+  "name": "Egerészölyv",
+  "type": "Targy",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "description": "<p>Az egerészölyv nem számít szokványos vadászmadárnak. Inkább egy különc madarász, állatokhoz különösen értő karakter vagy szokatlan történet részeként jelenhet meg. Elsősorban rágcsálókat zsákmányoló életmódja miatt nem rendelkezik a héja vagy a vadászsólyom általános vadászati előnyével.</p><p><strong>Bónusz:</strong> megfelelően betanított példány +1d6-ot adhat kis rágcsálók megfogására tett próbához.</p><p>Ez különleges, a Mesélővel egyeztetett lehetőség. Az egerészölyv nem számít szokványos vásári portékának.</p>",
+    "visibility": "",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 1,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "aLT30baxL5sqgHh8",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "b5hd6jNOgHAa9RRF",
+  "_key": "!items!b5hd6jNOgHAa9RRF",
+  "name": "Vasvilla",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A vasvilla mindenekelőtt falusi munkaeszköz, de hosszú nyele és többágú feje miatt meglepően jól használható arra is, hogy valakit távol tartsanak vele.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Hosszú:</strong> rövid vagy közepes távú fegyver ellen az első összecsapás során sikeres találat esetén +3 jár a Túlütéshez. Ha azonban az ellenfél sikeresen bejut a fegyver hegye mögé, a helyzet megfordul: a Szálfegyverharcos rövid vagy közepes távú fegyverrel harcoló ellenfél elleni támadásai Hátrányosak.</li><li><strong>Lovas ellen:</strong> lovas vagy ló ellen +1d6 Felszereléskockát ad.</li><li><strong>Beltérben nehézkes:</strong> szűk belső térben a Szálfegyverharccal végzett támadások és védekezések egyaránt Hátrányosak.</li><li>Több ága miatt különösen jól akadályozza a közeledést: Előnyt ad a „Távol tartom” különleges akcióra.</li><li>Szúrás mellett ruhát és felszerelést is meg lehet vele akasztani. Ha eltalálsz valakit, aki bundát vagy más nagy, bő ruhadarabot visel, a villa beleakadhat.</li><li>Amíg az ellenfél nem szabadul ki, mindenki Előnnyel támadhat rá.</li><li>A beszorult karakter egy 8-as nehézségű Dulakodáspróbával szabadíthatja ki magát, vagy egyszerűen leveheti az érintett ruhadarabot.</li></ul><p><em>Falusi munkaeszköz. Vidéken önmagában egyáltalán nem feltűnő.</em></p>",
+    "visibility": "0",
+    "skill": "szalfegyverharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 0,
+    "hands": "ketkezes",
+    "range": "hosszu",
+    "mounted": "nem"
+  },
+  "folder": "GEs8ZFDByJYDfXPO",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

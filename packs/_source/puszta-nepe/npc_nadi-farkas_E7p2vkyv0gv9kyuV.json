@@ -1,0 +1,246 @@
+{
+  "_id": "E7p2vkyv0gv9kyuV",
+  "_key": "!actors!E7p2vkyv0gv9kyuV",
+  "name": "Nádi farkas",
+  "type": "Npc",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Alkonyatkor vékony üvöltés felelget a nádas felől, de a hang gazdáját ritkán látni. Óvatosan jár a táborok és tanyák körül, ételmaradékot keres, vagy egy őrizetlenül hagyott aprójószágra les. Az ember közeledtére többnyire eltűnik a sűrűben; sarokba szorítva azonban odakap, hogy utat nyisson magának.</em></p><p><strong>Morál:</strong> 1; sarokba szorítva 3.</p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 6,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 10,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 6,
+        "wounded": false
+      },
+      "esz": {
+        "die": 8,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 4,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 3,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 3,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 2,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 3,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 1
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 1,
+      "max": 1
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Nádi farkas",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "yeRh3KDRwD2OJdEo",
+      "_key": "!actors.items!E7p2vkyv0gv9kyuV.yeRh3KDRwD2OJdEo",
+      "name": "Nesztelen portyázó",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Lopakodást, amikor takarásban közelít meg egy tábort, tanyát vagy őrizetlen jószágot.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "g00yCO7YKgkfaaPk",
+      "_key": "!actors.items!E7p2vkyv0gv9kyuV.g00yCO7YKgkfaaPk",
+      "name": "Szagot fogott",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Rejtés / Keresést, amikor szaglásával keres elrejtett élelmet, tetemet vagy közelben lapuló állatot.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "YOTGgWhmgeMOEmVA",
+      "_key": "!actors.items!E7p2vkyv0gv9kyuV.YOTGgWhmgeMOEmVA",
+      "name": "Harapás",
+      "type": "Fegyver",
+      "img": "icons/svg/pawprint.svg",
+      "system": {
+        "description": "",
+        "visibility": "",
+        "skill": "sajat",
+        "attackDice": 2,
+        "gearDice": 0,
+        "attribute": "ero",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "nem"
+      },
+      "sort": 10000000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "RB11groO9qXSj2mk",
+  "sort": 200000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

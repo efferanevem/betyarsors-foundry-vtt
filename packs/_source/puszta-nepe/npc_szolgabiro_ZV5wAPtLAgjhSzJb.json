@@ -1,0 +1,465 @@
+{
+  "_id": "ZV5wAPtLAgjhSzJb",
+  "_key": "!actors!ZV5wAPtLAgjhSzJb",
+  "name": "Szolgabíró",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>A járás ügyeit intézi, panaszokat hallgat meg, és rendelkezéseinek mások szereznek érvényt. Ismeri a befolyásos családokat, a kényes ügyeket és a szívességek árát. Egy bujdosó számára veszedelmes ellenség, de értékes pártfogó is lehet — ha annak szolgálatai többet érnek neki, mint az elfogatása.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 6,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 8,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 10,
+        "wounded": false
+      },
+      "esz": {
+        "die": 12,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 3,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 3,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 1,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 3,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 2,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 0,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 4,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 4,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 1,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Szolgabíró",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "TtAzpzaZtuEfIGWP",
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.TtAzpzaZtuEfIGWP",
+      "name": "Polgári öltözet",
+      "type": "Ruha",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 Szépbeszédre városi kereskedőknél, hivatalnokoknál és polgári társaságban.</p>",
+        "visibility": "1",
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 1,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        },
+        "overflow": 0,
+        "overflowCondition": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.TtAzpzaZtuEfIGWP"
+      }
+    },
+    {
+      "_id": "RMS2l9Q8Bj91zbVW",
+      "name": "Hivatali iratok",
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.RMS2l9Q8Bj91zbVW",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>A hivatal ügyeinek iratai: rendeletek, jegyzőkönyvek, nyilvántartások.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.RMS2l9Q8Bj91zbVW"
+      }
+    },
+    {
+      "_id": "ktFZ8BLmLTJEkcdq",
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.ktFZ8BLmLTJEkcdq",
+      "name": "Pecsétgyűrű",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Saját pecséttel láthatsz el leveleket.</p><p>+1d6 Szépbeszédre írásos ügyintézéskor, ha a címzett ismeri és elfogadja a pecsét mögött álló nevet.</p><p>Rangot önmagában nem ad.</p>",
+        "visibility": "1",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 1,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.ktFZ8BLmLTJEkcdq"
+      }
+    },
+    {
+      "_id": "hYdYWgHI3QuR44P3",
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.hYdYWgHI3QuR44P3",
+      "name": "Írószerkészlet",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Toll, tinta és néhány ív papír.</p><p>Levelek, kérvények és feljegyzések készítését teszi lehetővé.</p><p>+1d6 Írás/Olvasásra, ha az olvasható, rendezett kivitel számít.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 1,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 400000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.hYdYWgHI3QuR44P3"
+      }
+    },
+    {
+      "_id": "NGKjQFdMJNLZ8Xr3",
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.NGKjQFdMJNLZ8Xr3",
+      "name": "Kovás pisztoly",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A kovás pisztoly rövid hatótávolságú, de közelről rendkívül veszélyes fegyver. Kabátban, övben vagy nyeregnél is könnyen hordható, ezért különösen jól használható olyan helyzetekben, ahol gyorsan kell fegyvert rántani.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Egylövetű:</strong> lövés után a fegyvert újra kell tölteni. Egy akció alatt egy fegyver tölthető újra.</li><li><strong>Fekete lőpor:</strong> minden lövés füstöt kelt. Több lövés után egy szoba, csárda vagy szűk udvar hamar sűrű, ködös füsttel telhet meg.</li><li><strong>Hangos:</strong> egy puskalövés messziről hallható. A lövés könnyen felhívhatja magára olyanok figyelmét is, akiknek semmi közük nem volt az eredeti összecsapáshoz.</li><li><strong>Nedvesség:</strong> eső, vízbe esés vagy rosszul tárolt lőpor könnyen megbízhatatlanná teheti a fegyvert. Ilyen körülmények között a lövés Hátrányos, és a próbához nem használhatók Felszereléskockák.</li><li>Puskaport és golyót igényel. <strong>Lövedék és puskapor ára:</strong> 20 kr.</li><li>Közvetlen közelről különösen veszélyes: ha a célpont hosszú közelharci fegyver távján belül van, a pisztoly összesen +4 Túlütést kap a szokásos +2 helyett.</li></ul><p><em>Kabátban vagy övben hordható. Rövidebb hatótávú, de közelről veszedelmes.</em></p>",
+        "visibility": "0",
+        "skill": "lofegyverharc",
+        "gearDice": 1,
+        "attribute": "",
+        "overflow": 2,
+        "hands": "egykezes",
+        "range": "lotav",
+        "mounted": "igen"
+      },
+      "sort": 500000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.NGKjQFdMJNLZ8Xr3"
+      }
+    },
+    {
+      "_id": "GbmUfOHa5uaHd5WS",
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.GbmUfOHa5uaHd5WS",
+      "name": "A hivatal nevében",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha saját járásában konkrét, hivatalából eredő intézkedéssel támasztja alá fenyegetését, Megfélemlítését Erő helyett Ésszel dobhatja. A fenyegetésnek olyasminek kell lennie, amit valóban végre tud hajtatni.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "D4CrwAsUaqEH6h6w",
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.D4CrwAsUaqEH6h6w",
+      "name": "Ennek még utánajárunk",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha hozzáfér egy ügy irataihoz, és van legalább egy napja intézkedni, Előnnyel dob Rejtés / Keresést, hogy az érintett személyhez köthető tartozást, korábbi vallomást vagy terhelő adatot találjon. Csak létező, a hivatal számára hozzáférhető információ kerülhet elő.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "_id": "aCK9FSYTPH1PQUFL",
+      "_key": "!actors.items!ZV5wAPtLAgjhSzJb.aCK9FSYTPH1PQUFL",
+      "name": "Kölcsönös szívesség",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Ha konkrét hivatali segítséget ajánl egy teljesíthető szolgálatért cserébe, Előnnyel dob Szépbeszédet az alku során. Segítsége lehet például közbenjárás, egy intézkedés elhalasztása vagy a körözés enyhítését célzó megállapodás; az ígéret teljesítéséhez ténylegesen intézkednie kell.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "uE0BFAyQuUBEb4IF",
+  "sort": 400000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "7pyQCxNDtmMKe28L",
+  "_key": "!items!7pyQCxNDtmMKe28L",
+  "name": "A nyáj nem marad hátra",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Együtt indultatok, együtt is érkeztek. Ebből nem engedsz.</em></p><p>Menetnaponként egyszer, egy sikertelen Állatkezeléspróba után dönthetsz úgy, hogy a jószág terelése, együtt tartása vagy átkelése mégis sikerül. A döntést a kudarc következményének ismeretében, de annak bekövetkezése előtt hozhatod meg.</p><p>Az állatok együtt maradnak, végrehajtják a kívánt mozgást, és a hibás hajtásból eredő sérülés, elkóborlás, késlekedés vagy feltűnés elmarad. A Sorskocka eredménye nem változik: az azon dobott 1 továbbra is Végzetet ad a Mesélőnek. A fortély csak egyébként végrehajtható hajtási feladatot biztosít. Az állatokat érő támadásokat és a már elszenvedett sérüléseket nem semlegesíti.</p>",
+    "kind": "hivatas",
+    "source": "Pásztor",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Pásztor-fortély"
+  },
+  "folder": "6cYhFiBXFmUCz38E",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

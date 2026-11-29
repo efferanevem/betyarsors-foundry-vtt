@@ -1,0 +1,500 @@
+{
+  "_id": "jtDhqYCH6iFJ6cCQ",
+  "_key": "!actors!jtDhqYCH6iFJ6cCQ",
+  "name": "Halász",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>Ismeri a folyó szeszélyeit, a rejtett mellékágakat és a helyeket, ahol érdemes hálót vetni. Hajnalban már a vízen jár, estére pedig azt is tudja, melyik parton gyújtottak idegenek tüzet. Csónakjában hal és varsák mellett egy bujdosó is elférhet, ha meg tudnak egyezni az árában.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 10,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 10,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 8,
+        "wounded": false
+      },
+      "esz": {
+        "die": 8,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 1,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 0,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 0,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 3,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 2,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 2,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 3,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 0,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 0,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 3,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 2,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 1,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 2,
+      "max": 2
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Halász",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "GotcaE6UEp7xnCv3",
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.GotcaE6UEp7xnCv3",
+      "name": "Evezős csónak",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Néhány ember és könnyű poggyászuk vízi szállítására alkalmas.</p><p>Mélyebb vízen új útvonalat nyit; nádassal takart parton elrejthető.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.GotcaE6UEp7xnCv3"
+      }
+    },
+    {
+      "_id": "WJwrlBO65cK5a87Q",
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.WJwrlBO65cK5a87Q",
+      "name": "Emelőháló, rúdra szerelhető",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 Pusztaismeretre halászattal történő élelemszerzéskor, alkalmas partszakaszon vagy csónakból.</p><p>Helyigényes, nehezen rejthető felszerelés.</p>",
+        "visibility": "1",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 1,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.WJwrlBO65cK5a87Q"
+      }
+    },
+    {
+      "_id": "CRpRSHhHiU3FzESg",
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.CRpRSHhHiU3FzESg",
+      "name": "Vesszővarsa",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Kihelyezhető halfogó eszköz.</p><p>+1d6 Pusztaismeretre, ha megfelelő vízben, elegendő ideig használják.</p><p>Később vissza kell térni érte.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 1,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.CRpRSHhHiU3FzESg"
+      }
+    },
+    {
+      "_id": "YlPquSLtmUCL7ANo",
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.YlPquSLtmUCL7ANo",
+      "name": "Szigony",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>Hosszú nyelű, hegyes vagy horgas végű halászeszköz nagyobb halak elejtésére. Szükség esetén lándzsaként is forgatható.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Hosszú:</strong> rövid vagy közepes távú fegyver ellen az első összecsapás során sikeres találat esetén +3 jár a Túlütéshez. Ha azonban az ellenfél sikeresen bejut a fegyver hegye mögé, a helyzet megfordul: a Szálfegyverharcos rövid vagy közepes távú fegyverrel harcoló ellenfél elleni támadásai Hátrányosak.</li><li><strong>Lovas ellen:</strong> lovas vagy ló ellen a szigony +2d6 Felszereléskockát ad 1 helyett.</li><li><strong>Beltérben nehézkes:</strong> szűk belső térben a Szálfegyverharccal végzett támadások és védekezések egyaránt Hátrányosak.</li><li>Védekezéskor +1d6 Felszereléskockát ad.</li></ul>",
+        "visibility": "0",
+        "skill": "szalfegyverharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": -1,
+        "hands": "ketkezes",
+        "range": "hosszu",
+        "mounted": "nem"
+      },
+      "sort": 400000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.YlPquSLtmUCL7ANo"
+      }
+    },
+    {
+      "_id": "vKV7NW5ozXuDqgAu",
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.vKV7NW5ozXuDqgAu",
+      "name": "Pásztorkés",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A pásztorkés egyszerre munkaeszköz és veszélyes közelharci fegyver. Elég nagy és erős ahhoz, hogy komoly munkát végezzenek vele, de még mindig hétköznapi tárgyként viselhető.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver:</strong> nagyobb közelharci fegyver ellen a kés −2 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li><li>Ha késsel vagy bottal harcoló ellenféllel kerül szembe, nem kap külön büntetést a Túlütésre rövidsége miatt.</li></ul><p><em>Nagy erejű, kétkezi munkaeszköz. Könnyű hozzájutni, és viselése önmagában nem különösebben feltűnő.</em></p>",
+        "visibility": "0",
+        "skill": "kesharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "igen"
+      },
+      "sort": 500000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.vKV7NW5ozXuDqgAu"
+      }
+    },
+    {
+      "_id": "sRsvAdzYH2DNZtpg",
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.sRsvAdzYH2DNZtpg",
+      "name": "Kenderkötél, 10 méter",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 olyan próbára, amelyben a biztosítás, kapaszkodás vagy rögzítés érdemben segít.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 600000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.sRsvAdzYH2DNZtpg"
+      }
+    },
+    {
+      "_id": "6G2R4IqeFsAvybcx",
+      "name": "Halaskosár",
+      "sort": 700000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.6G2R4IqeFsAvybcx",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Fonott kosár a kifogott hal tárolására és szállítására.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.6G2R4IqeFsAvybcx"
+      }
+    },
+    {
+      "_id": "PuJc7b7PZGu7oNEY",
+      "_key": "!actors.items!jtDhqYCH6iFJ6cCQ.PuJc7b7PZGu7oNEY",
+      "name": "A víz útjain",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Tájékozódást, amikor folyón, ártéren vagy nádas mellékágak között keres csónakkal járható útvonalat, alkalmas kikötőhelyet vagy rejtett átkelési lehetőséget.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "XkKmz8TOF2CDucN2",
+  "sort": 400000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

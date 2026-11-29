@@ -1,0 +1,12 @@
+{
+  "_id": "8g7J7Wlmbc9MDdIM",
+  "_key": "!folders!8g7J7Wlmbc9MDdIM",
+  "name": "Kutyák",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": null,
+  "description": "<p>A kutya egyszerre lehet társ, őrző, vadászsegéd, terelő vagy nyomkövető. A megadott bónuszok mindig az adott munkára nevelt és ahhoz szoktatott kutyákra vonatkoznak. Egy kölyök vagy tapasztalatlan állat pusztán a fajtája miatt még nem válik megbízható segítővé.</p><p>A kutya bónusza annak a karakternek a próbájához jár, akinek ténylegesen segít. Ehhez jelen kell lennie, érzékelnie kell a helyzetet, és képesnek kell lennie az adott feladat végrehajtására.</p><ul><li>Egy próbához csak a legnagyobb alkalmazható állati bónusz jár. Több kutya nagyobb területet vagy több állatot tarthat ellenőrzés alatt, de a számuk önmagában nem sokszorozza meg a Felszereléskockákat.</li><li>A harci bónusz csak közvetlen részvétel esetén jár. Ha a kutya támad, lefoglalja vagy zavarja az ellenfelet, a gazdája megkaphatja a megfelelő bónuszt — a kutya azonban ilyenkor maga is veszélybe kerül.</li><li>Ismert, begyakorolt feladathoz nem szükséges külön parancsolási próba. Ha azonban a helyzet szokatlan, félelmetes vagy jelentősen eltér attól, amit az állat megszokott, Állatkezelés-próba válhat szükségessé.</li><li>Az őrzőkutya jelzése nem feltétlenül csendes. Ugatásával időben figyelmeztetheti a gazdáját, de ugyanilyen könnyen elárulhatja egy rejtőzködő tábor helyét is.</li></ul>",
+  "flags": {}
+}

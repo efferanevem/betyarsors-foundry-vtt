@@ -1,0 +1,21 @@
+{
+  "_id": "IXM8JAsmNSjuUNze",
+  "_key": "!items!IXM8JAsmNSjuUNze",
+  "name": "Mestermunka",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Aki használta már a munkádat, utána minden másban talál valami kifogást.</em></p><p>Legalább egy teljes munkanap, megfelelő szerszámok és szükséges anyagok felhasználásával egy tárgyat különleges feladatra alakíthatsz át. A munka előtt határozzátok meg a Mesélővel a konkrét felhasználását: például egy nyereg a veszélyes lovas manővereket, egy szerszámkészlet a zárak felnyitását, egy megerősített csizma a hosszú gyaloglást segítheti. A mestermunka a kijelölt feladathoz a szokásos bónuszán felül +1d6 Felszereléskockát ad. A próbánkénti legfeljebb 3d6-os felszereléskorlát továbbra is érvényes. A fejlesztés nem ad közvetlen Túlütés-módosítót vagy sérüléscsökkentést. Egyszerre egy ilyen mestermunkát tarthatsz fenn, amelyet te vagy egy társad használhat. A különleges működéshez naponta rövid, személyes karbantartásod szükséges. Ha ez elmarad, vagy másik mestermunkára térsz át, a tárgy a szokásos képességeivel tovább használható, de a fortélyból kapott többletkockát elveszíti.</p>",
+    "kind": "hivatas",
+    "source": "Mesterember",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Mesterember-fortély"
+  },
+  "folder": "j95VeX0NzcNIAhYZ",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

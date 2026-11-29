@@ -1,0 +1,25 @@
+{
+  "_id": "SmilVWpDaL6eGF0v",
+  "_key": "!items!SmilVWpDaL6eGF0v",
+  "name": "Kiegyenesített kasza",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A kiegyenesített kasza paraszti szükségfegyver. A kaszapengét a nyél irányába állítva hosszú, félelmetes szúró- és vágófegyverré alakítják.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Hosszú:</strong> rövid vagy közepes távú fegyver ellen az első összecsapás során sikeres találat esetén +3 jár a Túlütéshez. Ha azonban az ellenfél sikeresen bejut a fegyver hegye mögé, a helyzet megfordul: a Szálfegyverharcos rövid vagy közepes távú fegyverrel harcoló ellenfél elleni támadásai Hátrányosak.</li><li><strong>Lovas ellen:</strong> lovas vagy ló ellen +1d6 Felszereléskockát ad.</li><li><strong>Beltérben nehézkes:</strong> szűk belső térben a Szálfegyverharccal végzett támadások és védekezések egyaránt Hátrányosak.</li><li>Az első alkalommal, amikor ezzel a fegyverrel Súlyos sebet okozol, a célpont 2 Morált veszít.</li></ul><p><em>A kaszapengét a nyél irányába kovácsolják. Rendkívül veszélyes paraszti szükségfegyver.</em></p>",
+    "visibility": "0",
+    "skill": "szalfegyverharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 1,
+    "hands": "ketkezes",
+    "range": "hosszu",
+    "mounted": "nem"
+  },
+  "folder": "GEs8ZFDByJYDfXPO",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

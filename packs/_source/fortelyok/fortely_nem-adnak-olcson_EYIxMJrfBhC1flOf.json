@@ -1,0 +1,21 @@
+{
+  "_id": "EYIxMJrfBhC1flOf",
+  "_key": "!items!EYIxMJrfBhC1flOf",
+  "name": "Nem adnak olcsón",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>„Lehet, hogy keresik. De nálunk rendesen viselkedett.”</em></p><p>Ha egy NJK ismeri a pozitív Becsületedet, és személyesen is tisztességesen bántál vele, a rólad szóló információ megszerzésére tett megvesztegetési próbák Hátránnyal történnek vele szemben. Ez nem teszi az illetőt feltétlenül hűségessé. Fenyegetés, személyes sérelem vagy közvetlen kötelesség továbbra is vallomásra késztetheti.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 800000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

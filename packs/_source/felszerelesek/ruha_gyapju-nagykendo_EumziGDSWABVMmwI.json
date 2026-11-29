@@ -1,0 +1,48 @@
+{
+  "_id": "EumziGDSWABVMmwI",
+  "_key": "!items!EumziGDSWABVMmwI",
+  "name": "Gyapjú nagykendő",
+  "type": "Ruha",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>+1d6 Kitartásra hűvös időben, a fejre és vállra terítve.</p><p>Kis takaróként is használható.</p>",
+    "visibility": "0",
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 1,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    },
+    "overflow": -1,
+    "overflowCondition": "Ha fedett területet találnak el"
+  },
+  "folder": "YID5DYNAS9tefQmr",
+  "sort": 800000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

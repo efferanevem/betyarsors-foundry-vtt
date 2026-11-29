@@ -1,0 +1,21 @@
+{
+  "_id": "CIrPlgPQJQTbagbu",
+  "_key": "!items!CIrPlgPQJQTbagbu",
+  "name": "Félretett falat",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Amikor más már az üres tarisznyát rázza, nálad még akad valami.</em></p><p>Játékalkalmanként egyszer kijelentheted, hogy maradt nálad egy ember egynapi ellátására elegendő tartós útravaló. Ehhez legyen nálad tarisznya, nyeregtáska vagy más csomag, amelybe korábban félretehetted. A készletet elfogyaszthatod vagy átadhatod. Nem használható, ha azóta minden csomagodat elveszítetted vagy elvették.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 600000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

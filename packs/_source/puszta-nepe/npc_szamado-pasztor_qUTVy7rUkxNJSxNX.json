@@ -1,0 +1,430 @@
+{
+  "_id": "qUTVy7rUkxNJSxNX",
+  "_key": "!actors!qUTVy7rUkxNJSxNX",
+  "name": "Számadó pásztor",
+  "type": "Npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "notes": {
+      "biography": "<p><em>A gazdák előtt ő felel a rábízott jószágért, a bojtárok pedig az ő szavára indulnak. Ismeri a legelőket, az itatókat és a szomszédos nyájak billogait. Kevés beszédű, sokat látott ember; egy hiányzó állatot vagy idegen lovast hamarabb észrevesz, mint hogy bárki szólna róla.</em></p>"
+    },
+    "attributes": {
+      "ero": {
+        "die": 10,
+        "wounded": false
+      },
+      "ugyesseg": {
+        "die": 8,
+        "wounded": false
+      },
+      "lelek": {
+        "die": 10,
+        "wounded": false
+      },
+      "esz": {
+        "die": 8,
+        "wounded": false
+      }
+    },
+    "skills": {
+      "dulakodas": {
+        "value": 1,
+        "fp": 0
+      },
+      "taborveres": {
+        "value": 2,
+        "fp": 0
+      },
+      "megfelemlites": {
+        "value": 2,
+        "fp": 0
+      },
+      "kenyerkereset": {
+        "value": 0,
+        "fp": 0
+      },
+      "mesterseg": {
+        "value": 0,
+        "fp": 0
+      },
+      "lopakodas": {
+        "value": 0,
+        "fp": 0
+      },
+      "nyomolvasas": {
+        "value": 2,
+        "fp": 0
+      },
+      "hazugsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "rejtesKereses": {
+        "value": 0,
+        "fp": 0
+      },
+      "irasOlvasas": {
+        "value": 0,
+        "fp": 0
+      },
+      "lovaglas": {
+        "value": 0,
+        "fp": 0
+      },
+      "kitartas": {
+        "value": 3,
+        "fp": 0
+      },
+      "emberismeret": {
+        "value": 2,
+        "fp": 0
+      },
+      "allatkezeles": {
+        "value": 4,
+        "fp": 0
+      },
+      "imadsag": {
+        "value": 0,
+        "fp": 0
+      },
+      "tajekozodas": {
+        "value": 3,
+        "fp": 0
+      },
+      "pusztaismeret": {
+        "value": 4,
+        "fp": 0
+      },
+      "szepbeszed": {
+        "value": 0,
+        "fp": 0
+      },
+      "gyogyitas": {
+        "value": 0,
+        "fp": 0
+      },
+      "babonaAtok": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "combatSkills": {
+      "botharc": {
+        "value": 3,
+        "fp": 0
+      },
+      "szalfegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "hasitoharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "kesharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "lofegyverharc": {
+        "value": 0,
+        "fp": 0
+      },
+      "ostorharc": {
+        "value": 0,
+        "fp": 0
+      }
+    },
+    "wounds": {
+      "seb": {
+        "value": 0,
+        "max": 2
+      },
+      "sulyos": {
+        "value": 0,
+        "max": 2
+      },
+      "halalos": {
+        "value": 0,
+        "max": 1
+      }
+    },
+    "morale": {
+      "value": 3,
+      "max": 3
+    },
+    "money": {
+      "ft": 0,
+      "kr": 0
+    },
+    "showReputation": false,
+    "wanted": 0,
+    "bounty": 0,
+    "honor": 0,
+    "fear": 0
+  },
+  "prototypeToken": {
+    "name": "Számadó pásztor",
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "actorLink": false
+  },
+  "items": [
+    {
+      "_id": "C0oOwE6s8xdo3jJb",
+      "_key": "!actors.items!qUTVy7rUkxNJSxNX.C0oOwE6s8xdo3jJb",
+      "name": "Pásztorbot",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A pásztorbot egyszerű, hosszú és jól használható távolságtartásra. Kevésbé veszélyes, mint a nehezebb botok, cserébe könnyű vele kívül tartani a rövidebb fegyvereket.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Kevésbé feltűnő:</strong> egy botot sok olyan helyre is magaddal vihetsz, ahová baltával vagy puskával már nehezebb volna besétálni.</li><li><strong>Tömegirányító:</strong> a bot különösen jól használható csoportos verekedésben. Ha többen vagytok, mint az ellenfelek, +1d6 Felszereléskockát kaphatsz a Botharc-próbáidra.</li><li>Két kézzel támadva +1d6 Felszereléskockát ad.</li><li>Kések és Hasítók elleni védekezéskor +1d6 Felszereléskockát ad.</li></ul>",
+        "visibility": "0",
+        "skill": "botharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": -2,
+        "hands": "egyvagyketkezes",
+        "range": "hosszu",
+        "mounted": "hatrany"
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.C0oOwE6s8xdo3jJb"
+      }
+    },
+    {
+      "_id": "b7eMYgTc5UqTgJE7",
+      "_key": "!actors.items!qUTVy7rUkxNJSxNX.b7eMYgTc5UqTgJE7",
+      "name": "Bicska",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A bicska hétköznapi eszköz, amely szinte bárkinél előfordulhat. Éppen ezért könnyű észrevétlenül magadnál tartani, de nyílt összecsapásban messze nem olyan hatékony, mint egy komolyabb kés.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Rejtve viselhető:</strong> a kés puszta ránézésre nem fedezhető fel. Ahhoz, hogy valaki megtalálja, ténylegesen át kell kutatnia a karaktert.</li><li><strong>Különösen könnyen elrejthető:</strong> még átkutatáskor is Hátránnyal keresik.</li><li><strong>Meglepetés:</strong> ha a karakter meglepetésből hajt végre sikeres támadást, +2 jár a Túlütéshez.</li><li><strong>Rövid fegyver, nyílt harcban gyenge:</strong> nagyobb közelharci fegyver ellen a bicska −3 Túlütést kap. Ha azonban a karakter már dulakodásnyi közelségbe jutott, a hosszabb fegyver mérete inkább akadállyá válhat. Kis, szűk térben a kés Előnnyel támad nagyobb fegyverek ellen.</li><li><strong>Eldobható:</strong> a kés dobófegyverként is használható. Ilyenkor a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li></ul><p><em>Tipikus kocsmai, pásztori és betyárfegyver.</em></p>",
+        "visibility": "0",
+        "skill": "kesharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": 0,
+        "hands": "egykezes",
+        "range": "rovid",
+        "mounted": "igen"
+      },
+      "sort": 200000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.b7eMYgTc5UqTgJE7"
+      }
+    },
+    {
+      "_id": "B5NKu3wFKI2UGzeR",
+      "_key": "!actors.items!qUTVy7rUkxNJSxNX.B5NKu3wFKI2UGzeR",
+      "name": "Karikás ostor",
+      "type": "Fegyver",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "<p><em>A karikás ostor gyorsabb és könnyebben kezelhető változat. Megfelelő térben akár lóhátról is hatékonyan használható, de zárt helyen a hosszú ostorszíj hamar akadállyá válik.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Félelmetes csapások:</strong> minden sikeres találat csökkenti a célpont Morálját.</li><li><strong>Hangos:</strong> az ostor csattanása messziről hallható, így használata könnyen felhívhatja mások figyelmét.</li><li>Zárt helyiségben az ostor használata nehézkes, ezért a támadások Hátrányosak.</li></ul><p><em>A klasszikus változat. Hatékony használata komoly gyakorlatot igényel.</em></p>",
+        "visibility": "0",
+        "skill": "ostorharc",
+        "gearDice": 0,
+        "attribute": "",
+        "overflow": -4,
+        "hands": "egykezes",
+        "range": "hosszu",
+        "mounted": "igen"
+      },
+      "sort": 300000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.B5NKu3wFKI2UGzeR"
+      }
+    },
+    {
+      "_id": "2G1pg8B5R3DYrvEc",
+      "_key": "!actors.items!qUTVy7rUkxNJSxNX.2G1pg8B5R3DYrvEc",
+      "name": "Egyszerű szűr",
+      "type": "Ruha",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>+1d6 Kitartásra szél, hűvös idő vagy rövid zápor ellen.</p><p>Takaróként is használható.</p>",
+        "visibility": "0",
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 1,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        },
+        "overflow": -2,
+        "overflowCondition": "Törzs, Lábak vagy Karok, ha a szűr alatt vannak; támadásnál nem"
+      },
+      "sort": 400000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.2G1pg8B5R3DYrvEc"
+      }
+    },
+    {
+      "_id": "I0Qn2fseEB0Xz5Ta",
+      "_key": "!actors.items!qUTVy7rUkxNJSxNX.I0Qn2fseEB0Xz5Ta",
+      "name": "Tarisznya",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Útravaló és kisebb tárgyak hordására szolgál; tartalma menet közben is könnyen elérhető.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 0,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 500000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.I0Qn2fseEB0Xz5Ta"
+      }
+    },
+    {
+      "_id": "iMwTpjsSglMBcEQA",
+      "_key": "!actors.items!qUTVy7rUkxNJSxNX.iMwTpjsSglMBcEQA",
+      "name": "Tűzszerszám: acél, kova, tapló",
+      "type": "Targy",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Száraz gyújtóssal rendes körülmények között tüzet gyújthatsz.</p><p>Nehéz körülmények között +1d6 Táborverésre a tűzgyújtáshoz, ha a tapló száraz.</p>",
+        "visibility": "0",
+        "quantity": 1,
+        "skillGearDice": {
+          "dulakodas": 0,
+          "taborveres": 1,
+          "megfelemlites": 0,
+          "kenyerkereset": 0,
+          "mesterseg": 0,
+          "lopakodas": 0,
+          "nyomolvasas": 0,
+          "hazugsag": 0,
+          "rejtesKereses": 0,
+          "irasOlvasas": 0,
+          "lovaglas": 0,
+          "kitartas": 0,
+          "emberismeret": 0,
+          "allatkezeles": 0,
+          "imadsag": 0,
+          "tajekozodas": 0,
+          "pusztaismeret": 0,
+          "szepbeszed": 0,
+          "gyogyitas": 0,
+          "babonaAtok": 0,
+          "botharc": 0,
+          "szalfegyverharc": 0,
+          "hasitoharc": 0,
+          "kesharc": 0,
+          "lofegyverharc": 0,
+          "ostorharc": 0
+        }
+      },
+      "sort": 600000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.betyarsors.felszerelesek.Item.iMwTpjsSglMBcEQA"
+      }
+    },
+    {
+      "_id": "I9WnPX3ejV9l5HAC",
+      "_key": "!actors.items!qUTVy7rUkxNJSxNX.I9WnPX3ejV9l5HAC",
+      "name": "Számot adok róla",
+      "type": "Fortely",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Előnnyel dob Nyomolvasást, amikor a rábízott jószág elkóborolt vagy elhajtott egyedeinek nyomát követi. Ha megtalálja őket, az összeterelésükre vagy a csordába való visszavezetésükre tett Állatkezelés-próbáit is Előnnyel dobja.</p>",
+        "kind": "altalanos",
+        "source": "",
+        "hasPrerequisite": false,
+        "prerequisite": ""
+      },
+      "sort": 100000,
+      "effects": [],
+      "flags": {},
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [],
+  "folder": "XkKmz8TOF2CDucN2",
+  "sort": 100000,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

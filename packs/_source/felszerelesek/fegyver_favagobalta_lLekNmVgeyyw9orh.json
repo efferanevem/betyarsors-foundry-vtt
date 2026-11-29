@@ -1,0 +1,25 @@
+{
+  "_id": "lLekNmVgeyyw9orh",
+  "_key": "!items!lLekNmVgeyyw9orh",
+  "name": "Favágóbalta",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A favágóbalta eredetileg munkaeszköz. Ettől azonban nem válik kevésbé veszélyessé, ha valaki ember ellen lendíti meg.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Csonkoló:</strong> minden Hasítóharccal okozott Súlyos sebhez társulhat különösen roncsoló következmény, például csonttörés, roncsolt végtag vagy csonkolás.</li><li><strong>Masszív:</strong> szűk helyen ezekkel a fegyverekkel nehéz rendesen lendíteni, ezért használatuk Hátrányos.</li><li><strong>Félelmetes:</strong> az összecsapás első, Hasítóharccal okozott Súlyos sebe 2 Morált vesz el minden olyan ellenféltől, aki szemtanúja a sérülésnek.</li><li>1 Sorspontért vagy Végzetért a találat által okozott sérülés egy kategóriával súlyosabbá tehető. Például a Seb Súlyos sebbé válhat.</li><li><strong>Védekezésre nehézkes:</strong> a vele végzett védekezés Hátrányos.</li></ul><p><em>Nagy erejű, kétkezi munkaeszköz. Könnyű hozzájutni, és önmagában nem különösebben feltűnő.</em></p>",
+    "visibility": "0",
+    "skill": "hasitoharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 1,
+    "hands": "ketkezes",
+    "range": "kozepes",
+    "mounted": "hatrany"
+  },
+  "folder": "OVWLmDUY329ZXoG4",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

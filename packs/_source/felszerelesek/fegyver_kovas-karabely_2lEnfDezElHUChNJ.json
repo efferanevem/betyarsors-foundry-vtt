@@ -1,0 +1,25 @@
+{
+  "_id": "2lEnfDezElHUChNJ",
+  "_key": "!items!2lEnfDezElHUChNJ",
+  "name": "Kovás karabély",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A karabély a hosszú puska rövidebb, könnyebben kezelhető változata. Gyorsabban vállhoz emelhető, kevésbé nehézkes mozgás közben, cserébe a hosszabb puskák hatótávolságával nem versenyezhet.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Egylövetű:</strong> lövés után a fegyvert újra kell tölteni. Egy akció alatt egy fegyver tölthető újra.</li><li><strong>Fekete lőpor:</strong> minden lövés füstöt kelt. Több lövés után egy szoba, csárda vagy szűk udvar hamar sűrű, ködös füsttel telhet meg.</li><li><strong>Hangos:</strong> egy puskalövés messziről hallható. A lövés könnyen felhívhatja magára olyanok figyelmét is, akiknek semmi közük nem volt az eredeti összecsapáshoz.</li><li><strong>Nedvesség:</strong> eső, vízbe esés vagy rosszul tárolt lőpor könnyen megbízhatatlanná teheti a fegyvert. Ilyen körülmények között a lövés Hátrányos, és a próbához nem használhatók Felszereléskockák.</li><li>Puskaport és golyót igényel. <strong>Lövedék és puskapor ára:</strong> 20 kr.</li></ul><p><em>Gyorsan vállhoz emelhető. Rövidebb és kezelhetőbb a hosszú puskánál, de kisebb hatótávolságú.</em></p>",
+    "visibility": "0",
+    "skill": "lofegyverharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 2,
+    "hands": "ketkezes",
+    "range": "lotav",
+    "mounted": "igen"
+  },
+  "folder": "7fYfiq15VUwrF2KR",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

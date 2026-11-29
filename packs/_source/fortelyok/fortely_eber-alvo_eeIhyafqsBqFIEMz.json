@@ -1,0 +1,21 @@
+{
+  "_id": "eeIhyafqsBqFIEMz",
+  "_key": "!items!eeIhyafqsBqFIEMz",
+  "name": "Éber alvó",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Alszol. De a kapu nyikorgását számon tartod.</em></p><p>Természetes alvás közben is tehetsz észlelési próbát a közvetlen közeledben hallható, szokatlan neszek felismerésére, az alvásból eredő Hátrány nélkül. Siker esetén időben felébredsz ahhoz, hogy reagálhass. A fortély nem garantálja a nesztelen közeledők észlelését. Eszméletlenség, elkábítás vagy hasonló állapot esetén nem működik.</p>",
+    "kind": "altalanos",
+    "source": "",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "cZcIYqdtnrjsSEGI",
+  "sort": 1100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

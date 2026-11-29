@@ -1,0 +1,21 @@
+{
+  "_id": "lqwhenWxTH92CR0V",
+  "_key": "!items!lqwhenWxTH92CR0V",
+  "name": "Abból, ami akad",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>„Add azt a drótot. Meg azt a rossz szíjat. Jó lesz.”</em></p><p>Egyszerű javításhoz vagy rögtönzött eszköz készítéséhez alkalmas helyettesítő anyagokat és szerszámokat használhatsz. Ha elmondod, miből és hogyan dolgozol, nem kapsz Hátrányt pusztán azért, mert hiányoznak a szokásos kéziszerszámok vagy alkatrészek. A helyettesítő eszközök önmagukban nem adnak Felszereléskockát. A fortély nem helyettesít nélkülözhetetlen műhelyberendezést: például megfelelő tűz nélkül nem kovácsolhatsz. Az így sikeresen kijavított tárgy a jelenet végéig rendeltetésszerűen használható, és visszakapja a sérülés miatt elveszített Felszereléskockáit. Utána tartós javításra szorul. Teljesen megsemmisült tárgyat nem állíthatsz helyre.</p>",
+    "kind": "hivatas",
+    "source": "Mesterember",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "j95VeX0NzcNIAhYZ",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "kF9EVzVdTtDCyZ03",
+  "_key": "!items!kF9EVzVdTtDCyZ03",
+  "name": "Amíg állok, harcolok",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>A vérrel majd akkor törődsz, ha elhallgattak a fegyverek.</em></p><p>Jelenetenként egyszer, 1 Sorspontért a jelenet végéig figyelmen kívül hagyhatod a Sebekből és Súlyos Sebekből eredő Hátrányokat. Ez az aktiválás után szerzett sérülések Hátrányaira is vonatkozik. Amíg a fortély hatása tart, a Súlyos Sebek miatti talponmaradási próbáid automatikusan sikerülnek. A fortélyt közvetlenül egy ilyen próba előtt is aktiválhatod, de egy már bekövetkezett összeesést nem fordít vissza.</p><p>A sérülések megmaradnak, ellátásuk és gyógyulásuk változatlanul szükséges. Halálos Seb esetén ugyanúgy összeesel és Haldokolsz.</p>",
+    "kind": "hivatas",
+    "source": "Katonaviselt",
+    "hasPrerequisite": true,
+    "prerequisite": "Nem az első seb"
+  },
+  "folder": "LbJUwUJwVWnHcCZO",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

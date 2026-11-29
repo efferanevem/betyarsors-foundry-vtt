@@ -1,0 +1,25 @@
+{
+  "_id": "PDsaJTL9KiAlsh3r",
+  "_key": "!items!PDsaJTL9KiAlsh3r",
+  "name": "Kisbaltácska",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A kisbaltácska könnyebb és gyorsabban kezelhető a nagyobb baltáknál, de ugyanebből következően a csapásai sem olyan pusztítóak.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Csonkoló:</strong> minden Hasítóharccal okozott Súlyos sebhez társulhat különösen roncsoló következmény, például csonttörés, roncsolt végtag vagy csonkolás.</li><li><strong>Masszív:</strong> szűk helyen ezekkel a fegyverekkel nehéz rendesen lendíteni, ezért használatuk Hátrányos.</li><li><strong>Félelmetes:</strong> az összecsapás első, Hasítóharccal okozott Súlyos sebe 2 Morált vesz el minden olyan ellenféltől, aki szemtanúja a sérülésnek.</li><li><strong>Eldobható:</strong> dobófegyverként használva a támadás Hátrányos, a célpont pedig Dulakodáspróbával védekezik.</li></ul><p><em>Rövidebb, könnyebb balta.</em></p>",
+    "visibility": "0",
+    "skill": "hasitoharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 0,
+    "hands": "egykezes",
+    "range": "rovid",
+    "mounted": "hatrany"
+  },
+  "folder": "OVWLmDUY329ZXoG4",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

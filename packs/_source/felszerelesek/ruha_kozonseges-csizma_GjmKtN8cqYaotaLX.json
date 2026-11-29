@@ -1,0 +1,48 @@
+{
+  "_id": "GjmKtN8cqYaotaLX",
+  "_key": "!items!GjmKtN8cqYaotaLX",
+  "name": "Közönséges csizma",
+  "type": "Ruha",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Megfelelő lábbeli sárban, bozótban és lovagláshoz. Önmagában nem ad kockát.</p>",
+    "visibility": "0",
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 0,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 0,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    },
+    "overflow": -1,
+    "overflowCondition": "Lábak"
+  },
+  "folder": "LFY5JU6BdG7Zie9h",
+  "sort": 200000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

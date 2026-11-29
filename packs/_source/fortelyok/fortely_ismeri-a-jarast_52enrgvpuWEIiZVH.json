@@ -1,0 +1,21 @@
+{
+  "_id": "52enrgvpuWEIiZVH",
+  "_key": "!items!52enrgvpuWEIiZVH",
+  "name": "Ismeri a járást",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>„Az rövidebbnek látszik. Ez rövidebb is.”</em></p><p>Előnnyel dobod a Tájékozódáspróbát, amikor járható útvonalat, kerülőutat vagy átkelőt keresel a társaság számára. Siker esetén azt is megtudod, mi a választott út legfontosabb, előre felismerhető hátránya: például szekérrel nem járható, lakott hely mellett vezet, nincs mellette víz, vagy esőben könnyen elakadnak rajta a járművek. Ezt még azelőtt közli a Mesélő, hogy elköteleződnétek az útvonal mellett. A fortély a terepből, térképből és rendelkezésre álló útismeretből dolgozik. Egy frissen felállított leshelyet vagy váratlanul leszakadt hidat önmagában nem fed fel.</p>",
+    "kind": "hivatas",
+    "source": "Útonjáró",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "fF3KoKGJ4sM8rzTp",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

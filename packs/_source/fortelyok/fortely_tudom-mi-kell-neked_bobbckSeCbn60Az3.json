@@ -1,0 +1,21 @@
+{
+  "_id": "bobbckSeCbn60Az3",
+  "_key": "!items!bobbckSeCbn60Az3",
+  "name": "Tudom, mi kell neked",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Az árról beszél. Téged az érdekel, miért akarja még ma eladni.</em></p><p>Ha érdemben beszélgetsz valakivel egy üzletről vagy szívességről, sikeres Emberismeretpróbával felismerheted, mi a másik fél legfontosabb érdeke az adott egyezségben. Ez lehet pénz, gyorsaság, titoktartás, tekintély vagy valamilyen ellenszolgáltatás. Ha az ajánlatodban ténylegesen figyelembe veszed ezt, Előnyt kapsz az egyezség megkötésére tett első Szépbeszédpróbádra. A fortély az adott tárgyalásban megmutatkozó szándékot tárja fel. Ismeretlen titkokat vagy a másik fél számára elfogadhatatlan feltételeket nem tesz automatikusan hozzáférhetővé.</p>",
+    "kind": "hivatas",
+    "source": "Kupec",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "i0ADIvlwn0dFBUgc",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

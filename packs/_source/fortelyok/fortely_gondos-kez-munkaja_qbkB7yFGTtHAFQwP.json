@@ -1,0 +1,21 @@
+{
+  "_id": "qbkB7yFGTtHAFQwP",
+  "_key": "!items!qbkB7yFGTtHAFQwP",
+  "name": "Gondos kéz munkája",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>Megigazítod, meghúzod, kipróbálod. Most már rá lehet bízni az ember életét.</em></p><p>Naponta legfeljebb három, a mesterségedhez tartozó felszerelési tárgyat készíthetsz elő, tárgyanként legalább fél óra karbantartással. Ehhez megfelelő szerszámokra és szükség esetén anyagokra van szükséged. Az előkészített tárgy használója aznap egyszer újradobhat egy, a tárgy által adott Felszereléskockát. Az új eredményt kell megtartania. A döntést a dobás után, de a következmények bekövetkezése előtt hozhatja meg. Egy tárgy egyszerre egy ilyen újradobást biztosíthat; újabb karbantartással aznap nem tölthető vissza. A fortély nem ad Felszereléskockát olyan tárgynak, amely az adott próbát egyébként nem segíti.</p>",
+    "kind": "hivatas",
+    "source": "Mesterember",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "j95VeX0NzcNIAhYZ",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

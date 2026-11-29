@@ -1,0 +1,21 @@
+{
+  "_id": "SLRx1QQnhFxTADSp",
+  "_key": "!items!SLRx1QQnhFxTADSp",
+  "name": "Innen már nem szabadulsz",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Egy rossz mozdulat, és már a hátad mögött a karod.</em></p><p>Jelenetenként egyszer, egy sikeres közelharci Dulakodás- vagy Botharc-támadásod után lemondhatsz a találat teljes sérüléséről, hogy az ellenfeled azonnal Megragadott állapotba kerüljön. Ehhez nem kell újabb próba, de szabad kézzel és megfelelő közelségből ténylegesen meg kell tudnod ragadni.</p><p>Ha így fogtad el, és az első szabadulási kísérlete sikertelen, azonnal megkötözheted vagy megbilincselheted, külön akció és újabb próba nélkül, amennyiben a szükséges eszköz kéznél van, és van lehetőséged használni. A megkötözött fogoly már nem szabadulhat pusztán a Megragadott állapot megszüntetésére tett Dulakodáspróbával: előbb a köteléket vagy bilincset kell leküzdenie.</p>",
+    "kind": "hivatas",
+    "source": "Pandúr",
+    "hasPrerequisite": true,
+    "prerequisite": "Élve kellesz"
+  },
+  "folder": "8bXFvNl1gqcNAXdz",
+  "sort": 400000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

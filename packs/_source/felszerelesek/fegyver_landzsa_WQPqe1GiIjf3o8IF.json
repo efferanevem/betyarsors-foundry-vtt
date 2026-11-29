@@ -1,0 +1,25 @@
+{
+  "_id": "WQPqe1GiIjf3o8IF",
+  "_key": "!items!WQPqe1GiIjf3o8IF",
+  "name": "Lándzsa",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A lándzsa kevésbé brutális, mint a kiegyenesített kasza, de kiszámíthatóbb és sokoldalúbb fegyver. Jól tartja a távolságot, könnyű vele védekezni, és különösen veszélyes a lovasokra.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Hosszú:</strong> rövid vagy közepes távú fegyver ellen az első összecsapás során sikeres találat esetén +3 jár a Túlütéshez. Ha azonban az ellenfél sikeresen bejut a fegyver hegye mögé, a helyzet megfordul: a Szálfegyverharcos rövid vagy közepes távú fegyverrel harcoló ellenfél elleni támadásai Hátrányosak.</li><li><strong>Lovas ellen:</strong> lovas vagy ló ellen a lándzsa +2d6 Felszereléskockát ad 1 helyett.</li><li><strong>Beltérben nehézkes:</strong> szűk belső térben a Szálfegyverharccal végzett támadások és védekezések egyaránt Hátrányosak.</li><li>Védekezéskor +1d6 Felszereléskockát ad.</li></ul><p><em>A Szálfegyverharc legkiegyensúlyozottabb fegyvere.</em></p>",
+    "visibility": "0",
+    "skill": "szalfegyverharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": -1,
+    "hands": "ketkezes",
+    "range": "hosszu",
+    "mounted": "nem"
+  },
+  "folder": "GEs8ZFDByJYDfXPO",
+  "sort": 300000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "MlsRPzSPHi4bzxqt",
+  "_key": "!items!MlsRPzSPHi4bzxqt",
+  "name": "Estére ott leszünk",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><em>Nem végig hajtod őket. Tudod, hol lehet sietni, és hol kell időben megállni.</em></p><p>Menetnaponként egyszer, induláskor 1 Sorspontért úgy vezetheted a társaságot Hajszolt menetben, hogy a menetmód önmagában nem okoz kimerülést az embereknek és a lovaknak. Így gyalog egy, lóháton két hexet tehettek meg a Hajszolt menet szabályai szerint. Ehhez az útvonalnak járhatónak kell lennie, és biztosítanotok kell az útközbeni itatást, ellátást és rövid pihenőket.</p><p>A Hajszolt menet erősebb Nyoma továbbra is megmarad, és a Napi helyzeteket is a szokásos rendben kell megoldani. A fortély nem csökkenti a már meglévő Hajszoltságot, és nem védi ki az üldözésből, különleges akadályokból vagy más megpróbáltatásokból eredő kifáradást.</p>",
+    "kind": "hivatas",
+    "source": "Útonjáró",
+    "hasPrerequisite": true,
+    "prerequisite": "legalább két másik Útonjáró-fortély"
+  },
+  "folder": "fF3KoKGJ4sM8rzTp",
+  "sort": 500000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

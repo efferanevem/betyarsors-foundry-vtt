@@ -1,0 +1,21 @@
+{
+  "_id": "lKwJE0eDUh80La25",
+  "_key": "!items!lKwJE0eDUh80La25",
+  "name": "Ismeri a gazda hangját",
+  "type": "Fortely",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "description": "<p><strong>Karakterkészítésnél felvehető.</strong></p><p><em>A jószág már a hangodból érzi, hogy merre kell indulnia.</em></p><p>Előnnyel dobod az Állatkezeléspróbát, amikor megriadt vagy ellenszegülő háziállatokat próbálsz megnyugtatni, együtt tartani vagy mozgásra bírni. Ehhez az állatoknak hallaniuk vagy látniuk kell téged. A fortély idegen jószágra is használható, így frissen elhajtott állatoknál is hasznos. A félelmük okát azonban nem szünteti meg: az égő istállóból kivezetheted őket, de nem veheted rá őket, hogy nyugodtan benne maradjanak.</p>",
+    "kind": "hivatas",
+    "source": "Pásztor",
+    "hasPrerequisite": false,
+    "prerequisite": ""
+  },
+  "folder": "6cYhFiBXFmUCz38E",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

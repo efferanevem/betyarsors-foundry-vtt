@@ -1,0 +1,47 @@
+{
+  "_id": "OQDROaPp3nuvL8KU",
+  "_key": "!items!OQDROaPp3nuvL8KU",
+  "name": "Közönséges pásztor- vagy tanyasi kutya",
+  "type": "Targy",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "description": "<p>Változatos külsejű, gyakran ismeretlen származású kutya, amely a gazdaság, tanya vagy nyáj mellett tanulta meg a dolgát. Nem különleges fajta, hanem egyszerű, munkára fogott falusi kutya.</p><p><strong>Bónusz:</strong> +1d6 tereléshez vagy őrzéshez. Vásárláskor válassz egyet.</p><p>Olcsóbb és kevésbé specializált segítő, de megfelelő neveléssel megbízható és hasznos társsá válhat.</p>",
+    "visibility": "",
+    "quantity": 1,
+    "skillGearDice": {
+      "dulakodas": 0,
+      "taborveres": 0,
+      "megfelemlites": 0,
+      "kenyerkereset": 0,
+      "mesterseg": 0,
+      "lopakodas": 0,
+      "nyomolvasas": 0,
+      "hazugsag": 0,
+      "rejtesKereses": 1,
+      "irasOlvasas": 0,
+      "lovaglas": 0,
+      "kitartas": 0,
+      "emberismeret": 0,
+      "allatkezeles": 1,
+      "imadsag": 0,
+      "tajekozodas": 0,
+      "pusztaismeret": 0,
+      "szepbeszed": 0,
+      "gyogyitas": 0,
+      "babonaAtok": 0,
+      "botharc": 0,
+      "szalfegyverharc": 0,
+      "hasitoharc": 0,
+      "kesharc": 0,
+      "lofegyverharc": 0,
+      "ostorharc": 0
+    }
+  },
+  "folder": "8g7J7Wlmbc9MDdIM",
+  "sort": 800000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}

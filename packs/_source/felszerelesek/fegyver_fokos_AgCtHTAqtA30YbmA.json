@@ -1,0 +1,25 @@
+{
+  "_id": "AgCtHTAqtA30YbmA",
+  "_key": "!items!AgCtHTAqtA30YbmA",
+  "name": "Fokos",
+  "type": "Fegyver",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p><em>A fokos a Hasítóharc legfürgébb és legsokoldalúbb fegyvere. Elég könnyű ahhoz, hogy lóháton vagy akár egy kézzel is használják, de két kézben komoly erőt lehet mögé tenni.</em></p><h3>Tulajdonságok</h3><ul><li><strong>Csonkoló:</strong> minden Hasítóharccal okozott Súlyos sebhez társulhat különösen roncsoló következmény, például csonttörés, roncsolt végtag vagy csonkolás.</li><li><strong>Félelmetes:</strong> az összecsapás első, Hasítóharccal okozott Súlyos sebe 2 Morált vesz el minden olyan ellenféltől, aki szemtanúja a sérülésnek.</li><li>Lóhátról végrehajtott támadásnál +1d6 Felszereléskockát ad.</li><li>Két kézzel végrehajtott támadásnál +1d6 Felszereléskockát ad.</li><li>Kampós fejével húzni és gáncsolni is lehet; az ilyen akciókra Előnyt ad.</li></ul><p><em>A család legfürgébb tagja.</em></p>",
+    "visibility": "0",
+    "skill": "hasitoharc",
+    "gearDice": 0,
+    "attribute": "",
+    "overflow": 1,
+    "hands": "egyvagyketkezes",
+    "range": "kozepes",
+    "mounted": "igen"
+  },
+  "folder": "OVWLmDUY329ZXoG4",
+  "sort": 100000,
+  "effects": [],
+  "flags": {},
+  "ownership": {
+    "default": 0
+  }
+}
