@@ -1,6 +1,6 @@
 import { BETYARSORS } from "../config.mjs";
 
-const { HTMLField, NumberField, SchemaField } = foundry.data.fields;
+const { HTMLField, NumberField, SchemaField, StringField } = foundry.data.fields;
 
 /** A tárgyak és ruhák jártasságonként beállítható felszereléskockái. */
 export function skillGearDiceField() {
@@ -28,7 +28,8 @@ export class EquipmentItemDataModel extends BaseItemDataModel {
   static defineSchema() {
     return {
       ...super.defineSchema(),
-      visibility: new NumberField({ required: true, nullable: false, integer: true, initial: 0 })
+      /** Feltűnés: szabad szöveg, hogy sáv is megadható legyen (pl. "0–1"). */
+      visibility: new StringField({ required: true, blank: true, initial: "0" })
     };
   }
 }

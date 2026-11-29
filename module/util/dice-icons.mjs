@@ -9,7 +9,8 @@ const SHAPES = {
   6: { shape: '<rect x="4" y="4" width="24" height="24" rx="3"/>', textY: 20 },
   8: { shape: '<polygon points="16,2 30,16 16,30 2,16"/>', textY: 20 },
   10: { shape: '<polygon points="16,2 30,14 16,30 2,14"/>', textY: 19 },
-  12: { shape: '<polygon points="16,2 30,12 25,29 7,29 2,12"/>', textY: 21 }
+  12: { shape: '<polygon points="16,2 30,12 25,29 7,29 2,12"/>', textY: 21 },
+  20: { shape: '<polygon points="16,2 29,9 29,23 16,30 3,23 3,9"/>', textY: 20 }
 };
 
 /**

@@ -24,7 +24,9 @@ export class FegyverDataModel extends EquipmentItemDataModel {
     return {
       ...super.defineSchema(),
       /** Melyik Harci Jártassággal dobunk vele. */
-      skill: new StringField({ required: true, initial: "botharc", choices: Object.keys(BETYARSORS.combatSkills) }),
+      skill: new StringField({ required: true, initial: "botharc", choices: Object.keys(BETYARSORS.weaponSkills) }),
+      /** Saját támadásnál ("sajat", pl. állat agyara): ennyi d4 Jártasságkocka. Harci Jártasságnál nem használt. */
+      attackDice: new NumberField({ required: true, nullable: false, integer: true, min: 0, max: BETYARSORS.skillMax, initial: 0 }),
       /** Felszereléskocka (d6) amit a próbához ad. */
       gearDice: new NumberField({ required: true, integer: true, min: 0, max: BETYARSORS.gearDiceMax, initial: 0 }),
       /** Sorskocka felülírása: melyik Alaptulajdonság Sorskockájával dobjon ("" = a Harci Jártasság sajátja). */

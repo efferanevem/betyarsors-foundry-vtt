@@ -31,7 +31,8 @@ export class CreatureDataModel extends BaseActorDataModel {
           Object.keys(BETYARSORS.attributes).map((key) => [
             key,
             new SchemaField({
-              die: int({ initial: 8, choices: Object.keys(BETYARSORS.fateDice).map(Number) }),
+              // A játékoskarakter lapja csak d6–d12-t kínál; NJK-nál és állatnál d4 és d20 is lehet.
+              die: int({ initial: 8, choices: Object.keys(BETYARSORS.npcFateDice).map(Number) }),
               wounded: new BooleanField({ initial: false }) // Sebesült → Hátrány az oszlopra
             })
           ])

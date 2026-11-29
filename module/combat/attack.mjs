@@ -207,7 +207,7 @@ export async function openDefense(attackMessage, target) {
 
   const buttons = [];
   for (const weapon of defender.items.filter((i) => i.type === "Fegyver")) {
-    const skillLabel = L(BETYARSORS.combatSkills[weapon.system.skill]?.label ?? "");
+    const skillLabel = L(BETYARSORS.weaponSkills[weapon.system.skill]?.label ?? "");
     buttons.push({ action: `w:${weapon.id}`, label: `${weapon.name} (${skillLabel})`, icon: "fa-solid fa-khanda" });
   }
   for (const key of BETYARSORS.defenseSkills) {

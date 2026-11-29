@@ -226,16 +226,17 @@ export class BetyarsorsItemSheet extends HandlebarsApplicationMixin(ItemSheetV2)
           pickerId: `${this.id}-gear-${value}`,
           options: gearDiceOptions(diceBySkill[value]).slice(1)
         })),
-      combatSkillOptions: item.type === "Fegyver" ? localizeMap(cfg.combatSkills, item.system.skill) : [],
+      combatSkillOptions: item.type === "Fegyver" ? localizeMap(cfg.weaponSkills, item.system.skill) : [],
+      isNaturalAttack: item.type === "Fegyver" && item.system.skill === "sajat",
       weaponHandsOptions: item.type === "Fegyver" ? localizeMap(cfg.weaponHands, item.system.hands) : [],
       weaponRangeOptions: item.type === "Fegyver" ? localizeMap(cfg.weaponRanges, item.system.range) : [],
       weaponMountedOptions: item.type === "Fegyver" ? localizeMap(cfg.weaponMounted, item.system.mounted) : [],
-      showWeaponAttribute: item.type === "Fegyver" && (this._showWeaponAttribute || !!item.system.attribute),
+      showWeaponAttribute: item.type === "Fegyver" && (this._showWeaponAttribute || !!item.system.attribute || item.system.skill === "sajat"),
       weaponAttributeOptions: item.type === "Fegyver" ? [
         {
           value: "",
           label: game.i18n.format("BETYARSORS.Label.WeaponAttributeDefault", {
-            attribute: game.i18n.localize(cfg.attributes[cfg.combatSkills[item.system.skill]?.attribute]?.label ?? "")
+            attribute: game.i18n.localize(cfg.attributes[cfg.weaponSkills[item.system.skill]?.attribute]?.label ?? "")
           }),
           selected: !item.system.attribute
         },

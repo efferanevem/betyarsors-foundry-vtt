@@ -152,3 +152,11 @@
 .betyarsors .item-sheet .item-properties:has(.weapon-skill) { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) 5.5rem; }
 .betyarsors .item-sheet .weapon-overflow input { text-align: center; font-weight: 700; }
 .betyarsors .item-sheet .weapon-attribute { grid-column: 1 / 2; }
+
+/* Feltűnés: szöveges érték (pl. "0 rejtve; 3 megtalálva"), a mező a tartalomhoz nő. */
+.betyarsors .item-sheet .visibility-field input {
+  field-sizing: content;
+  min-width: 5.5rem;
+  max-width: 100%;
+}
+.betyarsors .gear-properties > .visibility-field { flex: 0 1 auto; max-width: 100%; }

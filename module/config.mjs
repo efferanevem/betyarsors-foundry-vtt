@@ -24,6 +24,15 @@ export const BETYARSORS = {
     10: "BETYARSORS.FateDie.d10",
     12: "BETYARSORS.FateDie.d12"
   },
+  /** NJK-k és állatok Sorskockája: a játékos-skálán túl d4 (pl. Libacsapat) és d20 (pl. Bika) is lehet. */
+  npcFateDice: {
+    4: "BETYARSORS.FateDie.d4",
+    6: "BETYARSORS.FateDie.d6",
+    8: "BETYARSORS.FateDie.d8",
+    10: "BETYARSORS.FateDie.d10",
+    12: "BETYARSORS.FateDie.d12",
+    20: "BETYARSORS.FateDie.d20"
+  },
 
   /** Jártasságok – sorrend a lapon oszloponként (Fizikai, Túlélési, Társas, Szaktudás, Műveltség). */
   skills: {
@@ -198,7 +207,8 @@ export const BETYARSORS = {
   /** Fegyver tulajdonságok (Felszerelés → Fegyverek). TODO(szabály): gépi hatások (pl. lóháton Hátrány). */
   weaponHands: {
     egykezes: "BETYARSORS.Weapon.Hands.egykezes",
-    ketkezes: "BETYARSORS.Weapon.Hands.ketkezes"
+    ketkezes: "BETYARSORS.Weapon.Hands.ketkezes",
+    egyvagyketkezes: "BETYARSORS.Weapon.Hands.egyvagyketkezes"
   },
   weaponRanges: {
     rovid: "BETYARSORS.Weapon.Range.rovid",
@@ -245,6 +255,16 @@ export function applySkillFp(value, fp) {
   }
   return { value, fp };
 }
+
+/**
+ * Fegyverrel dobható "jártasságok": a hat Harci Jártasság + a Saját támadás (állatok agyara, harapása stb.).
+ * Saját támadásnál a kockaszám (d4-ek) és a Sorskocka a fegyveren van megadva, nem a lény jártasságai között.
+ */
+export const NATURAL_ATTACK = "sajat";
+BETYARSORS.weaponSkills = {
+  ...BETYARSORS.combatSkills,
+  [NATURAL_ATTACK]: { label: "BETYARSORS.Weapon.NaturalAttack", attribute: "ero" }
+};
 
 /** Jártasság vagy Harci Jártasság definíció kulcs alapján. */
 export function getSkillDef(key) {

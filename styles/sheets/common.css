@@ -225,3 +225,7 @@
   min-height: 120px;
   --color-text-primary: var(--b-ink);
 }
+/* Olvasó módban a jobb felső sarokban lévő szerkesztésgomb ne takarja a szöveget. */
+.betyarsors prose-mirror.inactive .editor-content {
+  padding-right: calc(var(--form-field-height, 26px) + 0.5rem);
+}

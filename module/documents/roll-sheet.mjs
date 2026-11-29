@@ -1,4 +1,4 @@
-import { SYSTEM_PATH, BETYARSORS, getSkillDef, getSkillGroup } from "../config.mjs";
+import { SYSTEM_PATH, BETYARSORS, NATURAL_ATTACK, getSkillDef, getSkillGroup } from "../config.mjs";
 import { buildCheckFormula, rollCheck } from "../util/roll.mjs";
 import { diceChipHTML, dieIconSVG } from "../util/dice-icons.mjs";
 import { collectRollCircumstances } from "../util/roll-circumstances.mjs";
@@ -33,10 +33,16 @@ export class BetyarsorsRollSheet extends HandlebarsApplicationMixin(ApplicationV
     const sys = actor.system;
 
     this.skillKey = type === "attribute" ? null : key;
+    const naturalWeapon = key === NATURAL_ATTACK && itemId ? actor.items.get(itemId) : null;
     if (type === "attribute") {
       this.attributeKey = key;
       this.skillValue = 0;
       this.baseLabel = game.i18n.localize(BETYARSORS.attributes[key]?.label ?? key);
+    } else if (naturalWeapon) {
+      // Saját támadás (pl. Agyar (Erő) 3): a d4-ek száma és a Sorskocka a fegyveren van, nem a lény jártasságain.
+      this.attributeKey = naturalWeapon.system.attribute || BETYARSORS.weaponSkills[NATURAL_ATTACK].attribute;
+      this.skillValue = Number(naturalWeapon.system.attackDice) || 0;
+      this.baseLabel = naturalWeapon.name;
     } else {
       const def = getSkillDef(key);
       this.attributeKey = def?.attribute;

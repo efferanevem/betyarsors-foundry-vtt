@@ -53,6 +53,12 @@
            data-tooltip="BETYARSORS.Label.WeaponAttributeTooltip"><i class="fa-solid fa-dice-d20"></i></a>
       </div>
     </div>
+    {{#if isNaturalAttack}}
+    <label class="field weapon-attack-dice" data-tooltip="BETYARSORS.Weapon.AttackDiceTooltip">
+      <span>{{localize "BETYARSORS.Weapon.AttackDice"}}</span>
+      <input type="number" name="system.attackDice" value="{{system.attackDice}}" min="0" max="5" step="1" />
+    </label>
+    {{/if}}
     <label class="field">
       <span>{{localize "BETYARSORS.Roll.GearDice"}}</span>
       <select name="system.gearDice">
@@ -132,9 +138,9 @@
     </label>
     {{/if}}
     {{#if hasVisibility}}
-    <label class="field">
+    <label class="field visibility-field">
       <span>{{localize "BETYARSORS.Label.Visibility"}}</span>
-      <input type="number" name="system.visibility" value="{{system.visibility}}" step="1" />
+      <input type="text" name="system.visibility" value="{{system.visibility}}" />
     </label>
     {{/if}}
     {{#if editable}}

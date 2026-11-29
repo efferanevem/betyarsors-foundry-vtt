@@ -20,7 +20,10 @@ export const CREATURE_PARTIALS = {
   "betyarsors.equipment": `${PARTS_DIR}/equipment.hbs`,
   "betyarsors.fortelyok": `${PARTS_DIR}/fortelyok.hbs`,
   "betyarsors.reputation": `${PARTS_DIR}/reputation.hbs`,
-  "betyarsors.notes": `${PARTS_DIR}/notes.hbs`
+  "betyarsors.notes": `${PARTS_DIR}/notes.hbs`,
+  // Karakterkészítő (module/apps/character-creator.mjs)
+  "betyarsors.cc-skills": `${SYSTEM_PATH}/templates/app/parts/cc-skills.hbs`,
+  "betyarsors.cc-gear": `${SYSTEM_PATH}/templates/app/parts/cc-gear.hbs`
 };
 
 export function registerCreaturePartials() {
@@ -97,15 +100,16 @@ export class BetyarsorsCreatureSheet extends BetyarsorsActorSheet {
           };
         });
 
+    const dieScale = actor.type === "Npc" ? cfg.npcFateDice : cfg.fateDice;
     const dieOptions = (current) =>
-      Object.keys(cfg.fateDice).map((value) => ({ value, label: `d${value}`, selected: Number(value) === current }));
+      Object.keys(dieScale).map((value) => ({ value, label: `d${value}`, selected: Number(value) === current }));
 
     context.attributeColumns = Object.entries(cfg.attributes).map(([key, def]) => ({
       statusIcons: statusEffectsForAttribute(actor, key),
       key,
       label: L(def.label),
       die: sys.attributes[key].die,
-      rankLabel: L(cfg.fateDice[sys.attributes[key].die] ?? ""),
+      rankLabel: L(cfg.npcFateDice[sys.attributes[key].die] ?? ""),
       wounded: sys.attributes[key].wounded,
       dieOptions: dieOptions(sys.attributes[key].die),
       skills: skillRows("skills", cfg.skills, key)
@@ -149,8 +153,10 @@ export class BetyarsorsCreatureSheet extends BetyarsorsActorSheet {
       byType("Fegyver").map(async (item) => {
         const s = item.system;
         const tags = [
-          { cls: "skill", label: L(cfg.combatSkills[s.skill]?.label ?? "") },
-          s.attribute ? { cls: "attr-override", label: `${L("BETYARSORS.Label.WeaponAttribute")}: ${L(cfg.attributes[s.attribute]?.label ?? "")}` } : null,
+          { cls: "skill", label: s.skill === "sajat"
+            ? `${L(cfg.weaponSkills.sajat.label)}: ${L(cfg.attributes[s.attribute || cfg.weaponSkills.sajat.attribute]?.label ?? "")} ${s.attackDice}`
+            : L(cfg.combatSkills[s.skill]?.label ?? "") },
+          s.attribute && s.skill !== "sajat" ? { cls: "attr-override", label: `${L("BETYARSORS.Label.WeaponAttribute")}: ${L(cfg.attributes[s.attribute]?.label ?? "")}` } : null,
           s.gearDice ? { cls: "gear", label: `+${s.gearDice}d6` } : null,
           { cls: "overflow", label: `${L("BETYARSORS.Weapon.Overflow")} ${signed(Number(s.overflow) || 0)}` },
           { cls: "hands", label: L(cfg.weaponHands[s.hands] ?? "") },
