@@ -1,5 +1,6 @@
 import { SYSTEM_PATH, BETYARSORS } from "../config.mjs";
 import { BetyarsorsCreatureSheet } from "./creature-sheet.mjs";
+import { openCharacterCreator } from "../apps/character-creator.mjs";
 
 const L = (key) => game.i18n.localize(key);
 
@@ -16,9 +17,16 @@ export class BetyarsorsKarakterSheet extends BetyarsorsCreatureSheet {
     actions: {
       injuryAdd: BetyarsorsKarakterSheet.#onInjuryAdd,
       stepRecovery: BetyarsorsKarakterSheet.#onStepRecovery,
-      injuryDelete: BetyarsorsKarakterSheet.#onInjuryDelete
+      injuryDelete: BetyarsorsKarakterSheet.#onInjuryDelete,
+      createCharacter: BetyarsorsKarakterSheet.#onCreateCharacter
     }
   };
+
+  /** Karakter készítése: figyelmeztetés (mindent töröl), majd a karakterkészítő varázsló. */
+  static #onCreateCharacter() {
+    if (!this.isEditable) return;
+    openCharacterCreator(this.document);
+  }
 
   static PARTS = {
     content: {

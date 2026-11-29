@@ -2,6 +2,12 @@
 
   {{!-- ============ FEJLÉC ============ --}}
   <header class="sheet-header card">
+    {{#if editable}}
+    <button type="button" class="char-create-btn" data-action="createCharacter"
+            data-tooltip="BETYARSORS.CharCreate.Tooltip" aria-label="{{localize 'BETYARSORS.CharCreate.Tooltip'}}">
+      <i class="fa-solid fa-user-plus"></i>
+    </button>
+    {{/if}}
     <img class="profile-img" src="{{actor.img}}" alt="{{actor.name}}" data-action="editImage" data-edit="img"
          data-tooltip="BETYARSORS.Label.EditImage" />
     <div class="header-main">

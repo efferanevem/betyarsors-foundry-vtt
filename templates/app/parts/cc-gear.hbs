@@ -1,0 +1,25 @@
+<h4>{{localize "BETYARSORS.CharCreate.StartingGear"}}</h4>
+<ul class="cc-items">
+  {{#each gear}}
+  {{#if item}}
+  <li data-tooltip="{{item.tooltip}}" class="{{#if item.missing}}missing{{/if}}">
+    <img src="{{item.img}}" alt="" /> <span>{{item.name}}{{#if item.qty}} ×{{item.qty}}{{/if}}</span>{{#if item.dice}}<em>{{item.dice}}</em>{{/if}}
+  </li>
+  {{else}}
+  <li class="cc-choice">
+    <span class="cc-choice-label">{{choice.label}} – {{localize "BETYARSORS.CharCreate.ChooseOne"}}:</span>
+    {{#each choice.options}}
+    <label class="cc-choice-option {{#if selected}}selected{{/if}}">
+      <input type="radio" name="{{../choice.key}}" value="{{index}}" data-bind="choice|{{../choice.key}}" {{#if selected}}checked{{/if}} />
+      <span class="cc-choice-name">{{label}}</span>
+      {{#if multi}}
+      <span class="cc-choice-items">{{#each items}}<span data-tooltip="{{tooltip}}">{{name}}{{#if qty}} ×{{qty}}{{/if}}</span>{{#unless @last}}, {{/unless}}{{/each}}</span>
+      {{else}}
+      {{#each items}}{{#if dice}}<em data-tooltip="{{tooltip}}">{{dice}}</em>{{else}}<em data-tooltip="{{tooltip}}"><i class="fa-solid fa-circle-info"></i></em>{{/if}}{{/each}}
+      {{/if}}
+    </label>
+    {{/each}}
+  </li>
+  {{/if}}
+  {{/each}}
+</ul>

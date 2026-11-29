@@ -1,0 +1,253 @@
+/* Karakterkészítő: a karakterlap sarokgombja és a varázsló. */
+
+/* ---------- Karakterlap: kis gomb a fejléc jobb felső sarkában ---------- */
+.betyarsors .karakter-sheet .sheet-header { position: relative; padding-right: 2.3rem; }
+.betyarsors .karakter-sheet .char-create-btn {
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  min-height: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 50%;
+  background: var(--b-parchment-light);
+  color: var(--b-ink-soft);
+  font-size: 0.75rem;
+  line-height: 1;
+}
+.betyarsors .karakter-sheet .char-create-btn:hover,
+.betyarsors .karakter-sheet .char-create-btn:focus-visible { color: var(--b-red); border-color: var(--b-red); }
+
+/* ---------- Varázsló ---------- */
+.application.betyarsors.character-creator .window-content { padding: 0; overflow: hidden; }
+.betyarsors .cc-body {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: 100%;
+  font-family: var(--b-font);
+  color: var(--b-ink);
+}
+
+/* Lépéssor */
+.betyarsors .cc-steps {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--b-frame-light);
+  background: var(--b-header-bg);
+}
+.betyarsors .cc-step {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 0;
+  height: auto;
+  padding: 0.3rem 0.4rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--b-ink-faint);
+  font: 600 0.85rem var(--b-font);
+  text-align: left;
+}
+.betyarsors .cc-step:disabled { opacity: 0.55; cursor: default; }
+.betyarsors .cc-step:enabled:hover { border-color: var(--b-frame-light); }
+.betyarsors .cc-step-num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+.betyarsors .cc-step-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.betyarsors .cc-step.done { color: var(--b-green); }
+.betyarsors .cc-step.current { color: var(--b-ink); border-color: var(--b-frame); background: var(--b-parchment-light); }
+.betyarsors .cc-step.current .cc-step-num { background: var(--b-red); border-color: var(--b-red); color: #fff; }
+
+/* Tartalom */
+.betyarsors .cc-content { overflow-y: auto; padding: 0.9rem 1.1rem 1.1rem; }
+.betyarsors .cc-content h2 {
+  margin: 0 0 0.5rem;
+  border-bottom: 2px solid var(--b-frame);
+  font: 700 1.5rem var(--b-font-sc);
+}
+.betyarsors .cc-content h3 { margin: 0 0 0.4rem; border: none; font: 700 1.25rem var(--b-font-sc); }
+.betyarsors .cc-content h4 {
+  margin: 0.8rem 0 0.3rem;
+  font: 700 0.95rem var(--b-font-sc);
+  color: var(--b-ink-soft);
+}
+.betyarsors .cc-content p { margin: 0 0 0.5rem; line-height: 1.45; }
+.betyarsors .cc-overview { margin: 0 0 0.8rem; padding-left: 1.4rem; line-height: 1.5; }
+.betyarsors .cc-field { display: flex; flex-direction: column; gap: 0.25rem; max-width: 24rem; }
+.betyarsors .cc-field span { font: 700 0.85rem var(--b-font-sc); color: var(--b-ink-soft); }
+.betyarsors .cc-note { color: var(--b-ink-soft); font-style: italic; }
+.betyarsors .cc-placeholder { color: var(--b-ink-faint); font-style: italic; }
+.betyarsors .cc-error { color: var(--b-red); font-weight: 700; }
+
+/* Alaptulajdonságok */
+.betyarsors .cc-dice-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+.betyarsors .cc-attributes { display: grid; gap: 0.45rem; margin: 0.6rem 0; }
+.betyarsors .cc-attribute { display: grid; grid-template-columns: 7rem 1fr; align-items: center; gap: 0.6rem; }
+.betyarsors .cc-attribute-label { font: 700 1.05rem var(--b-font-sc); }
+.betyarsors .cc-die-options { display: flex; gap: 0.4rem; }
+.betyarsors .cc-die { margin: 0; cursor: pointer; }
+.betyarsors .cc-die input { position: absolute; opacity: 0; pointer-events: none; }
+.betyarsors .cc-die span {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 2.2rem;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 4px;
+  background: var(--b-parchment-light);
+  font-weight: 700;
+}
+.betyarsors .cc-die.taken span { color: var(--b-ink-faint); border-style: dashed; }
+.betyarsors .cc-die.selected span { background: var(--b-red); border-color: var(--b-red); color: #fff; }
+.betyarsors .cc-die input:focus-visible + span { outline: 2px solid var(--b-blue); outline-offset: 2px; }
+
+/* Származás / Hivatás választó */
+.betyarsors .cc-picker { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.9rem; margin-top: 0.6rem; }
+.betyarsors .cc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.25rem; }
+.betyarsors .cc-list button {
+  width: 100%;
+  height: auto;
+  padding: 0.35rem 0.55rem;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 4px;
+  background: var(--b-parchment-light);
+  color: var(--b-ink);
+  font: 600 0.95rem var(--b-font);
+  text-align: left;
+}
+.betyarsors .cc-list button:hover { border-color: var(--b-red); }
+.betyarsors .cc-list button.selected { background: var(--b-red); border-color: var(--b-red); color: #fff; }
+.betyarsors .cc-detail {
+  min-width: 0;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 4px;
+  background: rgba(246, 236, 214, 0.6);
+}
+
+/* Címkék és tárgylisták */
+.betyarsors .cc-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.betyarsors .cc-tags li {
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 4px;
+  background: var(--b-parchment);
+}
+.betyarsors .cc-tags strong { color: var(--b-red); }
+.betyarsors .cc-items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.2rem; }
+.betyarsors .cc-items > li { display: flex; align-items: center; gap: 0.45rem; }
+.betyarsors .cc-items > li img { width: 1.4rem; height: 1.4rem; border: none; flex: none; }
+.betyarsors .cc-items > li em { color: var(--b-blue); font-size: 0.85rem; }
+.betyarsors .cc-items > li.missing span { color: var(--b-red); text-decoration: line-through; }
+.betyarsors .cc-choice { flex-direction: column; align-items: stretch !important; gap: 0.25rem !important; padding: 0.35rem 0; }
+.betyarsors .cc-choice-label { font-weight: 700; color: var(--b-ink-soft); }
+.betyarsors .cc-choice-option {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.betyarsors .cc-choice-option.selected { border-color: var(--b-red); background: rgba(163, 58, 42, 0.08); }
+.betyarsors .cc-choice-option input { margin: 0; }
+.betyarsors .cc-choice-name { font-weight: 600; }
+.betyarsors .cc-choice-items { flex-basis: 100%; padding-left: 1.5rem; color: var(--b-ink-soft); font-size: 0.9rem; }
+.betyarsors .cc-choice-option em { color: var(--b-blue); font-size: 0.85rem; }
+.betyarsors .cc-money { margin-top: 0.6rem; }
+
+/* Fortélyok */
+.betyarsors .cc-fortely {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 4px;
+  background: var(--b-parchment-light);
+  color: var(--b-ink);
+  font: 400 0.92rem/1.4 var(--b-font);
+  text-align: left;
+}
+.betyarsors .cc-fortely > strong { display: block; margin-bottom: 0.25rem; font-family: var(--b-font-sc); font-size: 1rem; }
+.betyarsors .cc-fortely p { margin: 0 0 0.3rem; }
+.betyarsors .cc-fortely-choices { display: flex; flex-direction: column; gap: 0.4rem; }
+.betyarsors button.cc-fortely:hover { border-color: var(--b-red); }
+.betyarsors button.cc-fortely.selected { border: 2px solid var(--b-red); background: rgba(163, 58, 42, 0.07); }
+.betyarsors button.cc-fortely.selected > strong { color: var(--b-red); }
+
+/* Harci jártasságok */
+.betyarsors .cc-points { font-size: 1.05rem; }
+.betyarsors .cc-points strong { color: var(--b-red); font-size: 1.25rem; }
+.betyarsors .cc-combat { display: grid; gap: 0.4rem; max-width: 30rem; }
+.betyarsors .cc-combat-row { display: grid; grid-template-columns: 1fr auto auto auto; align-items: center; gap: 0.5rem; }
+.betyarsors .cc-combat-label { font-weight: 700; }
+.betyarsors .cc-combat-label em { font-weight: 400; color: var(--b-ink-faint); }
+.betyarsors .cc-stepper {
+  width: 1.8rem;
+  height: 1.8rem;
+  min-height: 0;
+  padding: 0;
+  border: 1px solid var(--b-frame-light);
+  border-radius: 4px;
+  background: var(--b-parchment-light);
+  color: var(--b-ink);
+}
+.betyarsors .cc-stepper:enabled:hover { border-color: var(--b-red); color: var(--b-red); }
+.betyarsors .cc-pips { display: flex; gap: 0.25rem; }
+.betyarsors .cc-pips .pip {
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 1px solid var(--b-frame);
+  border-radius: 50%;
+  background: var(--b-parchment-light);
+}
+.betyarsors .cc-pips .pip.filled { background: var(--b-red); border-color: var(--b-red); }
+
+/* Összegzés */
+.betyarsors .cc-summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; }
+.betyarsors .cc-background { font-style: italic; color: var(--b-ink-soft); }
+.betyarsors .cc-horse {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px dashed var(--b-frame-light);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.betyarsors .cc-horse input { margin-top: 0.2rem; }
+.betyarsors .cc-horse span { font-size: 0.9rem; color: var(--b-ink-soft); }
+
+/* Lábléc */
+.betyarsors .cc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 0.55rem 0.9rem;
+  border-top: 1px solid var(--b-frame-light);
+  background: var(--b-header-bg);
+}
+.betyarsors .cc-buttons { display: flex; gap: 0.5rem; }
+.betyarsors .cc-buttons button { width: auto; padding: 0 0.9rem; font: 600 0.95rem var(--b-font); }
+.betyarsors .cc-buttons .cc-primary { background: var(--b-red); border-color: var(--b-red); color: #fff; }
+.betyarsors .cc-buttons .cc-primary[aria-disabled="true"] { opacity: 0.6; }

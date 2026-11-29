@@ -1,0 +1,191 @@
+<section class="cc-body">
+
+  {{!-- Lépések --}}
+  <nav class="cc-steps" aria-label="{{localize 'BETYARSORS.CharCreate.Title'}}">
+    {{#each steps}}
+    <button type="button" class="cc-step {{#if current}}current{{/if}} {{#if done}}done{{/if}}" data-action="goto" data-step="{{index}}"
+            {{#unless reachable}}disabled{{/unless}} {{#if current}}aria-current="step"{{/if}}>
+      <span class="cc-step-num">{{#if done}}<i class="fa-solid fa-check"></i>{{else}}{{num}}{{/if}}</span>
+      <span class="cc-step-label">{{label}}</span>
+    </button>
+    {{/each}}
+  </nav>
+
+  <div class="cc-content">
+
+    {{!-- 1. Bevezető --}}
+    {{#if is_intro}}
+    <h2>{{localize "BETYARSORS.CharCreate.Step.intro"}}</h2>
+    <p>A Betyársors karakteralkotásának alapja, hogy minden karakter rendelkezik egy <strong>Származással</strong> és egy <strong>Hivatással</strong>. A Származás azt mutatja meg, honnan jött a karakter, míg a Hivatás elsősorban azt, milyen életet élt, milyen munkához vagy életmódhoz ért.</p>
+    <p>A Származás egy saját Fortélyt biztosít, amelyet a karakter automatikusan megkap. Minden Hivatáshoz öt Hivatás Fortély tartozik, amelyek közül három már a karakteralkotás során elérhető. Ezek közül egyet választasz. Így minden új karakter <strong>két Fortéllyal</strong> kezdi a játékot.</p>
+    <p>A Származás és a Hivatás ezen túl Jártasságértékeket és kezdőfelszerelést is meghatároz. Ha ugyanahhoz a Jártassághoz mindkettő ad pontot, a két érték összeadódik.</p>
+    <p>A lépések:</p>
+    <ol class="cc-overview">
+      <li><strong>Alaptulajdonságok:</strong> a d6, d8, d10 és d12 Sorskockák kiosztása az Erő, Ügyesség, Lélek és Ész között.</li>
+      <li><strong>Származás:</strong> honnan jött a karakter – jártasságok, kezdőfelszerelés, pénz és egy Fortély.</li>
+      <li><strong>Hivatás:</strong> mihez ért – jártasságok, kezdőfelszerelés és egy választott Hivatás Fortély.</li>
+      <li><strong>Harci jártasságok:</strong> 3 pont szabad elosztása.</li>
+      <li><strong>Összegzés:</strong> ellenőrzés, kezdőló, majd a karakter elkészítése.</li>
+    </ol>
+    <label class="cc-field">
+      <span>{{localize "BETYARSORS.CharCreate.Name"}}</span>
+      <input type="text" value="{{name}}" data-bind="name" />
+    </label>
+    {{/if}}
+
+    {{!-- 2. Alaptulajdonságok --}}
+    {{#if is_attributes}}
+    <h2>{{localize "BETYARSORS.CharCreate.Step.attributes"}}</h2>
+    <p>Minden karakter négy Alaptulajdonsággal rendelkezik: <strong>Erő, Ügyesség, Lélek és Ész</strong>. Mind a négyhez pontosan egyet kell hozzárendelni az alábbi értékek közül. Az érték határozza meg az adott Alaptulajdonság Sorskockájának méretét, amelyet az alá tartozó Jártasságok próbáinál használunk.</p>
+    <p class="cc-dice-legend">
+      {{#each attributeDice}}<span><strong>{{label}}</strong> – {{rank}}</span>{{/each}}
+    </p>
+    <p>Mind a négy értéket pontosan egyszer kell kiosztani: egy kezdő karakternek mindig lesz egy d6-os, egy d8-as, egy d10-es és egy d12-es Alaptulajdonsága. A Lélek Sorskockája a Morál maximumát is meghatározza.</p>
+    <div class="cc-attributes">
+      {{#each attributeRows}}
+      <div class="cc-attribute">
+        <span class="cc-attribute-label">{{label}}</span>
+        <div class="cc-die-options" role="radiogroup" aria-label="{{label}}">
+          {{#each options}}
+          <label class="cc-die {{#if selected}}selected{{/if}} {{#if taken}}taken{{/if}}">
+            <input type="radio" name="attr-{{../key}}" value="{{die}}" data-bind="attr|{{../key}}" {{#if selected}}checked{{/if}} />
+            <span>d{{die}}</span>
+          </label>
+          {{/each}}
+        </div>
+      </div>
+      {{/each}}
+    </div>
+    {{#if moraleNote}}<p class="cc-note">{{moraleNote}}</p>{{/if}}
+    {{/if}}
+
+    {{!-- 3. Származás --}}
+    {{#if is_origin}}
+    <h2>{{localize "BETYARSORS.CharCreate.Step.origin"}}</h2>
+    <p>A Származás azt mutatja meg, milyen társadalmi, földrajzi és kulturális közegben nőtt fel a karakter. Nem azt határozza meg, hogy jelenleg mivel foglalkozik, hanem azt, honnan érkezett. A Származás nem korlátozza a karakter későbbi Hivatását: egy pusztai emberből lehet pandúr, egy kisnemesből pásztor.</p>
+    <div class="cc-picker">
+      <ul class="cc-list">
+        {{#each origins}}
+        <li><button type="button" class="{{#if selected}}selected{{/if}}" data-action="pickOrigin" data-key="{{key}}">{{name}}</button></li>
+        {{/each}}
+      </ul>
+      <div class="cc-detail">
+        {{#if origin}}
+        <h3>{{origin.name}}</h3>
+        {{#each origin.text}}<p>{{this}}</p>{{/each}}
+        {{> "betyarsors.cc-skills" skills=origin.skillList}}
+        {{> "betyarsors.cc-gear" gear=origin.gearView}}
+        <p class="cc-money"><strong>{{localize "BETYARSORS.CharCreate.Money"}}:</strong> {{origin.money}} Ft</p>
+        <h4>{{localize "BETYARSORS.CharCreate.OriginFortely"}}</h4>
+        <div class="cc-fortely">
+          <strong>{{origin.fortelyView.name}}</strong>
+          {{{origin.fortelyView.description}}}
+        </div>
+        {{else}}
+        <p class="cc-placeholder">{{localize "BETYARSORS.CharCreate.PickOrigin"}}</p>
+        {{/if}}
+      </div>
+    </div>
+    {{/if}}
+
+    {{!-- 4. Hivatás --}}
+    {{#if is_profession}}
+    <h2>{{localize "BETYARSORS.CharCreate.Step.profession"}}</h2>
+    <p>A Hivatás azt mutatja meg, milyen munkából, szolgálatból vagy életmódból szerezte a karakter a legfontosabb tapasztalatait. Nem feltétlenül egyetlen konkrét foglalkozást jelent: a csikós, gulyás, juhász és kondás például mind a Pásztor Hivatás alá tartozhat. A pontos szakmát a játékos szabadon határozza meg.</p>
+    <div class="cc-picker">
+      <ul class="cc-list">
+        {{#each professions}}
+        <li><button type="button" class="{{#if selected}}selected{{/if}}" data-action="pickProfession" data-key="{{key}}">{{name}}</button></li>
+        {{/each}}
+      </ul>
+      <div class="cc-detail">
+        {{#if profession}}
+        <h3>{{profession.name}}</h3>
+        {{#each profession.text}}<p>{{this}}</p>{{/each}}
+        {{> "betyarsors.cc-skills" skills=profession.skillList}}
+        {{> "betyarsors.cc-gear" gear=profession.gearView}}
+        <h4>{{localize "BETYARSORS.CharCreate.PickFortely"}}</h4>
+        <div class="cc-fortely-choices" role="radiogroup">
+          {{#each profession.fortelyChoices}}
+          <button type="button" class="cc-fortely {{#if selected}}selected{{/if}}" data-action="pickFortely" data-name="{{name}}" aria-pressed="{{#if selected}}true{{else}}false{{/if}}">
+            <strong>{{#if selected}}<i class="fa-solid fa-circle-check"></i> {{/if}}{{name}}</strong>
+            {{{description}}}
+          </button>
+          {{/each}}
+        </div>
+        {{else}}
+        <p class="cc-placeholder">{{localize "BETYARSORS.CharCreate.PickProfession"}}</p>
+        {{/if}}
+      </div>
+    </div>
+    {{/if}}
+
+    {{!-- 5. Harci jártasságok --}}
+    {{#if is_combat}}
+    <h2>{{localize "BETYARSORS.CharCreate.Step.combat"}}</h2>
+    <p>Minden karakter <strong>3 pontnyi Harci Jártassággal</strong> kezdi a játékot. Ezeket szabadon oszthatod szét: mindhárom pont kerülhet ugyanabba a fegyvernembe, de akár három különböző Harci Jártasság között is eloszthatók. Például Botharc 3; Botharc 2 és Késharc 1; vagy Botharc 1, Késharc 1 és Lőfegyverharc 1.</p>
+    <p class="cc-points">{{localize "BETYARSORS.CharCreate.PointsLeft"}}: <strong>{{combatLeft}}</strong> / {{combatPoints}}</p>
+    <div class="cc-combat">
+      {{#each combatRows}}
+      <div class="cc-combat-row">
+        <span class="cc-combat-label">{{label}} <em>({{attribute}})</em></span>
+        <button type="button" class="cc-stepper" data-action="combatStep" data-key="{{key}}" data-delta="-1" {{#unless value}}disabled{{/unless}}
+                aria-label="−"><i class="fa-solid fa-minus"></i></button>
+        <span class="cc-pips">{{#each pips}}<span class="pip {{#if filled}}filled{{/if}}"></span>{{/each}}</span>
+        <button type="button" class="cc-stepper" data-action="combatStep" data-key="{{key}}" data-delta="1" {{#unless ../combatLeft}}disabled{{/unless}}
+                aria-label="+"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      {{/each}}
+    </div>
+    {{/if}}
+
+    {{!-- 6. Összegzés --}}
+    {{#if is_summary}}
+    <h2>{{localize "BETYARSORS.CharCreate.Step.summary"}}</h2>
+    <div class="cc-summary">
+      <div>
+        <h3>{{name}}</h3>
+        <p class="cc-background">{{summary.background}}</p>
+        <h4>{{localize "BETYARSORS.CharCreate.Attributes"}}</h4>
+        <ul class="cc-tags">{{#each summary.attributes}}<li>{{label}} <strong>{{die}}</strong></li>{{/each}}</ul>
+        <p>{{localize "BETYARSORS.Label.Morale"}}: <strong>{{summary.morale}}</strong> · {{localize "BETYARSORS.CharCreate.Money"}}: <strong>{{summary.money}} Ft</strong></p>
+        <h4>{{localize "BETYARSORS.CharCreate.Skills"}}</h4>
+        <ul class="cc-tags">{{#each summary.skills}}<li>{{label}} <strong>{{value}}</strong></li>{{/each}}</ul>
+        <h4>{{localize "BETYARSORS.CharCreate.CombatSkills"}}</h4>
+        <ul class="cc-tags">{{#each summary.combat}}<li>{{label}} <strong>{{value}}</strong></li>{{/each}}</ul>
+        <h4>{{localize "BETYARSORS.Label.Fortelyok"}}</h4>
+        <ul class="cc-tags">{{#each summary.fortelyok}}<li>{{this}}</li>{{/each}}</ul>
+      </div>
+      <div>
+        <h4>{{localize "BETYARSORS.CharCreate.Gear"}}</h4>
+        <ul class="cc-items">
+          {{#each summary.gear}}
+          <li data-tooltip="{{tooltip}}" class="{{#if missing}}missing{{/if}}">
+            <img src="{{img}}" alt="" /> <span>{{name}}{{#if qty}} ×{{qty}}{{/if}}</span>{{#if dice}}<em>{{dice}}</em>{{/if}}
+          </li>
+          {{/each}}
+        </ul>
+        <label class="cc-horse">
+          <input type="checkbox" data-bind="horse" {{#if horse}}checked{{/if}} />
+          <span><strong>{{localize "BETYARSORS.CharCreate.Horse"}}</strong><br />{{localize "BETYARSORS.CharCreate.HorseHint"}}</span>
+        </label>
+      </div>
+    </div>
+    {{#if summary.missing.length}}<p class="cc-error">{{localize "BETYARSORS.CharCreate.MissingPreview"}}: {{#each summary.missing}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+    <p class="cc-note"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "BETYARSORS.CharCreate.FinishWarning"}}</p>
+    {{/if}}
+  </div>
+
+  {{!-- Lábléc --}}
+  <footer class="cc-footer">
+    {{#if error}}<span class="cc-error" role="status">{{error}}</span>{{else}}<span></span>{{/if}}
+    <div class="cc-buttons">
+      {{#unless isFirst}}<button type="button" data-action="back"><i class="fa-solid fa-arrow-left"></i> {{localize "BETYARSORS.CharCreate.Back"}}</button>{{/unless}}
+      {{#if isLast}}
+      <button type="button" class="cc-primary" data-action="finish"><i class="fa-solid fa-user-check"></i> {{localize "BETYARSORS.CharCreate.Finish"}}</button>
+      {{else}}
+      <button type="button" class="cc-primary" data-action="next" {{#if error}}aria-disabled="true"{{/if}}>{{localize "BETYARSORS.CharCreate.Next"}} <i class="fa-solid fa-arrow-right"></i></button>
+      {{/if}}
+    </div>
+  </footer>
+</section>
