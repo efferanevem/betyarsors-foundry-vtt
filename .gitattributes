@@ -1,0 +1,2 @@
+# A lefordított compendiumok (LevelDB) binárisak: a sorvégüket a Git ne alakítsa át.
+packs/*/* binary
