@@ -1,0 +1,47 @@
+# Kiadás: egy "v*" címke (pl. v1.0.0) feltöltésekor összecsomagolja a rendszert, és GitHub Release-t készít
+# a system.json-nal és a betyarsors.zip-pel. A Foundry ezt a manifestet olvassa:
+#   https://github.com/efferanevem/betyarsors-foundry-vtt/releases/latest/download/system.json
+name: Kiadás
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: A címke és a system.json verziója egyezik
+        run: |
+          VERSION=$(jq -r .version system.json)
+          if [ "v$VERSION" != "$GITHUB_REF_NAME" ]; then
+            echo "A címke ($GITHUB_REF_NAME) nem egyezik a system.json verziójával (v$VERSION)."
+            exit 1
+          fi
+
+      - name: A letöltési link a címkére mutat
+        run: |
+          EXPECTED="https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/betyarsors.zip"
+          if [ "$(jq -r .download system.json)" != "$EXPECTED" ]; then
+            echo "A system.json download mezője nem ez: $EXPECTED"
+            exit 1
+          fi
+
+      - name: Csomagolás
+        run: |
+          zip -r betyarsors.zip system.json LICENSE README.md src module templates styles lang assets packs \
+            -x "packs/_source/*" "packs/*/LOCK" "packs/*/LOG" "packs/*/LOG.old"
+
+      - name: Kiadás létrehozása
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Betyársors ${{ github.ref_name }}
+          files: |
+            system.json
+            betyarsors.zip
+          generate_release_notes: true

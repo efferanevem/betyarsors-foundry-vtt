@@ -4,6 +4,40 @@ Game system skeleton for Foundry VTT v14. Technical structure follows
 [Vacuum of the Void](https://github.com/efferanevem/vacuum-of-the-void-foundry-vtt); rules are separate.
 Rule-dependent spots are marked `TODO(szabály)`.
 
+## Installation
+
+In Foundry: **Game Systems → Install System**, paste the manifest URL:
+
+```
+https://github.com/efferanevem/betyarsors-foundry-vtt/releases/latest/download/system.json
+```
+
+## Releasing
+
+1. Set `version` in `system.json` (e.g. `1.0.1`) and point `download` to
+   `https://github.com/efferanevem/betyarsors-foundry-vtt/releases/download/v1.0.1/betyarsors.zip`.
+2. Commit, then push a matching tag: `git tag v1.0.1 && git push origin v1.0.1`.
+3. `.github/workflows/release.yml` zips the system and publishes `system.json` + `betyarsors.zip` as a GitHub Release.
+
+## Compendiums
+
+Sources are JSON files in `packs/_source/<pack>/`; `npm run packs` compiles them into the LevelDB packs
+(`packs/<pack>/`) that Foundry reads. Stop Foundry (or return to Setup) first, it locks the databases.
+`npm run packs:unpack` writes edits made inside Foundry back to the JSON sources.
+
+| Pack | Content |
+| --- | --- |
+| `fortelyok` | All Fortélyok: Származás, Hivatás (one folder per Hivatás), Általános |
+| `felszerelesek` | Weapons, clothing and equipment, folders by the rulebook's categories |
+| `allatok` | Horse types, dogs, birds of prey, other animals (Tárgy with gear dice) |
+| `puszta-nepe` | NPCs and animals of the bestiary (Npc actors with their gear and abilities) |
+
+## Character creation
+
+The Karakter sheet has a small button in the header corner: it resets the sheet and opens
+`module/apps/character-creator.mjs`, a step-by-step level 1 character builder. Origin and profession data
+(skills, starting gear by compendium name, fortélyok, money) live in `module/data/character-creation.mjs`.
+
 ## Layout
 
 | Path | Purpose |

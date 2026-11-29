@@ -2,7 +2,7 @@
   "id": "betyarsors",
   "title": "Betyársors",
   "description": "Betyársors szerepjátékrendszer Foundry VTT-hez.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "compatibility": {
     "minimum": 14,
     "verified": 14
@@ -66,9 +66,76 @@
       }
     }
   },
+  "packs": [
+    {
+      "name": "fortelyok",
+      "label": "Fortélyok",
+      "type": "Item",
+      "system": "betyarsors",
+      "path": "packs/fortelyok",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "felszerelesek",
+      "label": "Felszerelések",
+      "type": "Item",
+      "system": "betyarsors",
+      "path": "packs/felszerelesek",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "allatok",
+      "label": "Állatok",
+      "type": "Item",
+      "system": "betyarsors",
+      "path": "packs/allatok",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "puszta-nepe",
+      "label": "A puszta népe és vadjai",
+      "type": "Actor",
+      "system": "betyarsors",
+      "path": "packs/puszta-nepe",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Betyársors",
+      "sorting": "m",
+      "color": null,
+      "packs": [
+        "fortelyok",
+        "felszerelesek",
+        "allatok",
+        "puszta-nepe"
+      ],
+      "folders": []
+    }
+  ],
   "grid": {
     "distance": 1.5,
     "units": "m"
   },
-  "socket": true
+  "socket": true,
+  "url": "https://github.com/efferanevem/betyarsors-foundry-vtt",
+  "manifest": "https://github.com/efferanevem/betyarsors-foundry-vtt/releases/latest/download/system.json",
+  "download": "https://github.com/efferanevem/betyarsors-foundry-vtt/releases/download/v1.0.0/betyarsors.zip"
 }
