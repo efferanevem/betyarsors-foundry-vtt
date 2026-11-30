@@ -36,7 +36,7 @@
     </div>
   </div>
 
-  {{!-- Sebek: a Lélek és az Ész oszlopa alatt. Dobozok: kattintás = annyi seb, jobb klikk = -1.
+  {{!-- Sebek: a Lélek és az Ész oszlopa alatt. Dobozok: kattintás = annyi seb, jobb klikk = -1, karikás X = a sor törlése.
        Toll: a helyek száma típusonként átírható. --}}
   <div class="card wounds {{#if woundEdit}}editing{{/if}}">
     <header class="card-title with-aside">
@@ -52,6 +52,8 @@
         <span class="wound-name">{{label}}</span>
         <span class="wound-boxes" data-path="{{path}}" data-value="{{value}}">
           {{#each boxes}}<a class="wound-box {{#if filled}}filled{{/if}}" data-action="setWound" data-n="{{n}}"></a>{{/each}}
+          {{#if @root.editable}}<a class="wound-clear {{#unless value}}disabled{{/unless}}" data-action="clearWound"
+             data-tooltip="BETYARSORS.Label.WoundClear"><i class="fa-regular fa-circle-xmark"></i></a>{{/if}}
         </span>
         {{#if @root.woundEdit}}
         <span class="wound-max" data-tooltip="BETYARSORS.Label.WoundMax">

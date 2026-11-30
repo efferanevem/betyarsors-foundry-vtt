@@ -1,8 +1,11 @@
+import { linkedHorses } from "./horse.mjs";
+
 /**
  * Felszereléskockát adó tárgyak egy jártasságpróbához (Kockák és Dobások → annyi d6, amennyi bónuszt a használt
  * felszerelések biztosítanak; próbánként legfeljebb 3d6 – CONFIG.BETYARSORS.gearDiceMax).
  *
  * A fegyverek a saját Harci Jártasságukhoz, a tárgyak és ruhák a beállított jártasságokhoz adnak kockát.
+ * A hozzákapcsolt lovak (system.horses) a tárgyakhoz hasonlóan a beállított jártasságokhoz – a tárgyak után.
  *
  * @param {Actor} actor
  * @param {string|null} skillKey
@@ -10,6 +13,13 @@
  */
 export function gearItemsFor(actor, skillKey) {
   if (!actor || !skillKey) return [];
+  const horses = linkedHorses(actor)
+    .filter(({ horse }) => horse && Number(horse.system.skillGearDice?.[skillKey]) > 0)
+    .map(({ horse }) => ({ id: horse.id, name: horse.name, img: horse.img, dice: Number(horse.system.skillGearDice[skillKey]) }));
+  return [...gearFromItems(actor, skillKey), ...horses];
+}
+
+function gearFromItems(actor, skillKey) {
   return actor.items.reduce((items, item) => {
     const { id, name, img, sort, type, system } = item;
     let dice = 0;

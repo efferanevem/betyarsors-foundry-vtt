@@ -38,7 +38,7 @@
         <span class="stat-value">
           <input type="number" name="system.morale.value" value="{{system.morale.value}}" min="0" />
           <span class="stat-max">/ {{system.morale.max}}</span>
-          {{> "betyarsors.stepper" path="system.morale.value" max=system.morale.max}}
+          {{> "betyarsors.stepper" path="system.morale.value" max=system.morale.max softMax=true}}
         </span>
       </div>
     </div>
@@ -115,36 +115,8 @@
     </div>
   </section>
 
-  {{!-- ============ LÓ ============ --}}
-  <section class="card horse">
-    <h3 class="card-title"><i class="fa-solid fa-horse-head" aria-hidden="true"></i> {{localize "BETYARSORS.Label.Horse"}}</h3>
-    <div class="horse-fields">
-      <label class="field">
-        <span>{{localize "BETYARSORS.Label.HorseName"}}</span>
-        <input type="text" name="system.horse.name" value="{{system.horse.name}}" />
-      </label>
-      <label class="field">
-        <span>{{localize "BETYARSORS.Label.HorseBreed"}}</span>
-        <input type="text" name="system.horse.breed" value="{{system.horse.breed}}" />
-      </label>
-      <label class="field wide">
-        <span>{{localize "BETYARSORS.Label.HorseBonuses"}}</span>
-        {{#if multilineHorseBonuses}}
-        <textarea name="system.horse.bonuses" rows="1">{{system.horse.bonuses}}</textarea>
-        {{else}}
-        <input type="text" name="system.horse.bonuses" value="{{system.horse.bonuses}}" />
-        {{/if}}
-      </label>
-    </div>
-    <div class="horse-state">
-      <h4>{{localize "BETYARSORS.Label.HorseHealth"}}</h4>
-      {{> "betyarsors.segmented" name="system.horse.health" options=horseHealth}}
-    </div>
-    <div class="horse-state">
-      <h4>{{localize "BETYARSORS.Label.HorseExhaustion"}}</h4>
-      {{> "betyarsors.segmented" name="system.horse.exhaustion" options=horseExhaustion}}
-    </div>
-  </section>
+  {{!-- ============ LÓ (hozzákapcsolt Ló szereplők; ráhúzással) ============ --}}
+  {{> "betyarsors.horses"}}
 
   {{> "betyarsors.notes"}}
 </section>

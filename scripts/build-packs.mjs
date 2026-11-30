@@ -7,7 +7,7 @@ import { join, resolve } from "node:path";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const SOURCE = join(ROOT, "packs", "_source");
-const PACKS = ["fortelyok", "felszerelesek", "allatok", "puszta-nepe"];
+const PACKS = ["fortelyok", "felszerelesek", "allatok", "lovak", "puszta-nepe"];
 const unpack = process.argv.includes("--unpack");
 
 let locked = 0;

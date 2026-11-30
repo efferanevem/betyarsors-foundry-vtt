@@ -1,7 +1,7 @@
 import { BETYARSORS } from "../config.mjs";
 import { BaseActorDataModel } from "./base-actor.mjs";
 
-const { NumberField, SchemaField, BooleanField } = foundry.data.fields;
+const { ArrayField, NumberField, SchemaField, StringField, BooleanField } = foundry.data.fields;
 
 export const int = (opts = {}) => new NumberField({ required: true, nullable: false, integer: true, initial: 0, ...opts });
 
@@ -64,7 +64,10 @@ export class CreatureDataModel extends BaseActorDataModel {
       money: new SchemaField({
         ft: int({ min: 0 }),
         kr: int({ min: 0 })
-      })
+      }),
+
+      /** Hozzákapcsolt lovak (Ló szereplők UUID-jai) – a lapra húzva kerülnek ide (util/horse.mjs). */
+      horses: new ArrayField(new StringField({ required: true, blank: false }), { initial: [] })
     };
   }
 

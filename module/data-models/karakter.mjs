@@ -6,7 +6,7 @@ const { ArrayField, BooleanField, SchemaField, StringField } = foundry.data.fiel
 const text = (options = {}) => new StringField({ required: false, blank: true, initial: "", ...options });
 
 /**
- * Karakter (játékoskarakter) – a közös lény séma + Sorspont, hírnév, sérülések, ló.
+ * Karakter (játékoskarakter) – a közös lény séma + Sorspont, hírnév, sérülések.
  * Morál maximum: a Lélek Sorskockájából. Automatikus FP szintlépés: _preUpdate.
  */
 export class KarakterDataModel extends CreatureDataModel {
@@ -40,6 +40,10 @@ export class KarakterDataModel extends CreatureDataModel {
         { initial: [] }
       ),
 
+      /**
+       * RÉGI ló adatok (a Ló szereplő előtti változat). Csak az átállításhoz maradt meg: a Mesélő betöltéskor
+       * ebből Ló szereplőt készít és hozzákapcsolja, majd kiüríti (util/horse.mjs → migrateLegacyHorses).
+       */
       horse: new SchemaField({
         name: text(),
         breed: text(),

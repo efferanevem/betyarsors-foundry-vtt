@@ -1,13 +1,17 @@
 {
   "_id": "DJ3S8xbsnplZ6snp",
-  "_key": "!items!DJ3S8xbsnplZ6snp",
+  "_key": "!actors!DJ3S8xbsnplZ6snp",
   "name": "Kiöregedett vagy gyenge ló",
-  "type": "Targy",
+  "type": "Lo",
   "img": "icons/svg/pawprint.svg",
   "system": {
-    "description": "<p>Megterhelő lovas üldözésnél és veszélyes lovas manővernél Hátrány.</p><p>Könnyű munkára és nyugodt utazásra még használható.</p>",
-    "visibility": "",
-    "quantity": 1,
+    "notes": {
+      "biography": "<p>Könnyű munkára és nyugodt utazásra még használható.</p>"
+    },
+    "breed": "Kiöregedett vagy gyenge ló",
+    "bonuses": "Megterhelő lovas üldözésnél és veszélyes lovas manővernél Hátrány.",
+    "health": 0,
+    "exhaustion": 0,
     "skillGearDice": {
       "dulakodas": 0,
       "taborveres": 0,
@@ -37,9 +41,18 @@
       "ostorharc": 0
     }
   },
+  "prototypeToken": {
+    "name": "Kiöregedett vagy gyenge ló",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": true,
+    "disposition": 1
+  },
+  "items": [],
+  "effects": [],
   "folder": "EQ1QCqKH0l7Va8hP",
   "sort": 100000,
-  "effects": [],
   "flags": {},
   "ownership": {
     "default": 0

@@ -15,7 +15,7 @@
         <span class="stat-value">
           <input type="number" name="system.morale.value" value="{{system.morale.value}}" min="0" />
           <span class="stat-max">/ {{system.morale.max}}</span>
-          {{> "betyarsors.stepper" path="system.morale.value" max=system.morale.max}}
+          {{> "betyarsors.stepper" path="system.morale.value" max=system.morale.max softMax=true}}
         </span>
         <select class="morale-type" name="system.morale.max" data-tooltip="BETYARSORS.Label.NpcMoraleType">
           {{#each moraleOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
@@ -39,6 +39,9 @@
     {{> "betyarsors.equipment"}}
     {{> "betyarsors.fortelyok"}}
   </div>
+
+  {{!-- Ló: csak ha van hozzákapcsolt (ráhúzással) --}}
+  {{#if horses.length}}{{> "betyarsors.horses"}}{{/if}}
 
   {{> "betyarsors.notes"}}
 </section>

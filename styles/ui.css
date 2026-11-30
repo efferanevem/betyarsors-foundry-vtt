@@ -189,6 +189,10 @@ body.betyarsors-ui .application.themed.theme-light button:not(.ui-control):not(.
   --button-hover-border-color: var(--bui-gold);
   --button-hover-text-color: var(--color-light-1);
   --button-focus-outline-color: var(--bui-gold);
+}
+/* Betűtípus csak szöveges gombokra: a core sok gombja maga az ikon (class="icon fa-solid fa-…"),
+   azoknál a Font Awesome betűtípusát nem szabad felülírni. */
+body.betyarsors-ui .application.themed.theme-light button:not(.ui-control):not(.header-control):not(.plain):not(.icon):not([class*="fa-"]) {
   font-family: var(--font-sans);
 }
 /* Fő (submit) gomb: sötét bőr, arany kerettel */

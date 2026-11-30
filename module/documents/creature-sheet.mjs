@@ -1,6 +1,7 @@
 import { SYSTEM_PATH, BETYARSORS, applySkillFp } from "../config.mjs";
 import { BetyarsorsActorSheet } from "./base-sheets.mjs";
 import { statusEffectsForAttribute } from "../util/roll-circumstances.mjs";
+import { horseCardContext, linkHorse, resolveHorses, unlinkHorse, updateHorsesFromForm, HORSE_TYPE } from "../util/horse.mjs";
 
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
 const L = (key) => game.i18n.localize(key);
@@ -21,6 +22,10 @@ export const CREATURE_PARTIALS = {
   "betyarsors.fortelyok": `${PARTS_DIR}/fortelyok.hbs`,
   "betyarsors.reputation": `${PARTS_DIR}/reputation.hbs`,
   "betyarsors.notes": `${PARTS_DIR}/notes.hbs`,
+  "betyarsors.horses": `${PARTS_DIR}/horses.hbs`,
+  "betyarsors.horse-card": `${PARTS_DIR}/horse-card.hbs`,
+  "betyarsors.gear-dice": `${PARTS_DIR}/gear-dice.hbs`,
+  "betyarsors.gear-picker": `${PARTS_DIR}/gear-picker.hbs`,
   // Karakterkészítő (module/apps/character-creator.mjs)
   "betyarsors.cc-skills": `${SYSTEM_PATH}/templates/app/parts/cc-skills.hbs`,
   "betyarsors.cc-gear": `${SYSTEM_PATH}/templates/app/parts/cc-gear.hbs`
@@ -53,7 +58,10 @@ export class BetyarsorsCreatureSheet extends BetyarsorsActorSheet {
       fpStep: BetyarsorsCreatureSheet.#onFpStep,
       toggleSkillEdit: BetyarsorsCreatureSheet.#onToggleSkillEdit,
       setWound: BetyarsorsCreatureSheet.#onSetWound,
-      toggleWoundEdit: BetyarsorsCreatureSheet.#onToggleWoundEdit
+      clearWound: BetyarsorsCreatureSheet.#onClearWound,
+      toggleWoundEdit: BetyarsorsCreatureSheet.#onToggleWoundEdit,
+      horseOpen: BetyarsorsCreatureSheet.#onHorseOpen,
+      horseUnlink: BetyarsorsCreatureSheet.#onHorseUnlink
     }
   };
 
@@ -143,6 +151,10 @@ export class BetyarsorsCreatureSheet extends BetyarsorsActorSheet {
     if (sys.honor !== undefined) context.honorScale = scale(cfg.reputationMin, cfg.reputationMax, sys.honor);
     if (sys.fear !== undefined) context.fearScale = scale(cfg.reputationMin, cfg.reputationMax, sys.fear);
 
+    // Hozzákapcsolt lovak (a kártyán átírt mezők a ló szereplőre mennek: _processFormData)
+    context.horses = (await resolveHorses(actor)).map(({ uuid, horse }, index) =>
+      horse ? horseCardContext(horse, { prefix: `horses.${index}.`, linked: true }) : { uuid, missing: true });
+
     // Itemek típus szerint, rendezve (sort).
     const byType = (type) => actor.items.filter((i) => i.type === type).sort((a, b) => (a.sort || 0) - (b.sort || 0));
     // Fegyverek: a tulajdonságok címkékként (teljes szélességű sor), a leírás kinyitható (mint a Fortélyoknál).
@@ -202,9 +214,10 @@ export class BetyarsorsCreatureSheet extends BetyarsorsActorSheet {
   _onRender(context, options) {
     super._onRender(context, options);
     // Jobb klikk → -1: jártasság pöttyök (csak szerkesztésben) és sebdobozok.
-    // A lap gyökéreleme újrarenderelésnél megmarad, ezért egyszer kötjük.
-    if (this._contextBound) return;
-    this._contextBound = true;
+    // A lap gyökéreleme újrarenderelésnél megmarad, ezért elemenként egyszer kötjük.
+    // Bezárás + újranyitás után viszont új elem jön létre – arra újra kell kötni.
+    if (this._boundElement === this.element) return;
+    this._boundElement = this.element;
     this.element.addEventListener("click", (event) => {
       if (event.target.closest("summary [data-action]")) event.preventDefault(); // csak az akció fusson, ne a nyitás
     });
@@ -216,6 +229,33 @@ export class BetyarsorsCreatureSheet extends BetyarsorsActorSheet {
       const current = Number(target.dataset.value) || 0;
       if (current > 0) this.document.update({ [target.dataset.path]: current - 1 });
     });
+  }
+
+  /** A ló kártyák mezői ("horses.<i>.…") nem a lovas adatai: a hozzákapcsolt ló szereplőt frissítik. */
+  _processFormData(event, form, formData) {
+    const data = super._processFormData(event, form, formData);
+    if (data.horses) {
+      updateHorsesFromForm(this.document, data.horses);
+      delete data.horses;
+    }
+    return data;
+  }
+
+  /** Ló szereplő ráhúzása: hozzákapcsolás (compendiumból előbb a világba kerül). Más szereplő: alapértelmezés. */
+  async _onDropDocument(event, document) {
+    if (document?.documentName !== "Actor" || document.type !== HORSE_TYPE) return super._onDropDocument(event, document);
+    if (!this.isEditable) return null;
+    return linkHorse(this.document, document);
+  }
+
+  static async #onHorseOpen(_event, target) {
+    const horse = await fromUuid(target.dataset.uuid);
+    horse?.sheet.render({ force: true });
+  }
+
+  static async #onHorseUnlink(_event, target) {
+    if (!this.isEditable) return;
+    await unlinkHorse(this.document, target.dataset.uuid);
   }
 
   /** Pöttyre kattintás (szerkesztés módban): az érték annyi lesz; az aktuális legfelsőre kattintva -1. */
@@ -246,13 +286,21 @@ export class BetyarsorsCreatureSheet extends BetyarsorsActorSheet {
     this.render();
   }
 
-  /** Sebdobozra kattintás: annyi seb lesz; az aktuális utolsóra kattintva -1. */
+  /** Sebdobozra kattintás: pontosan annyi seb lesz (csökkenteni jobb klikkel vagy a radírral lehet). */
   static async #onSetWound(_event, target) {
     if (!this.isEditable) return;
     const boxes = target.closest(".wound-boxes");
     const clicked = Number(target.dataset.n) || 0;
-    const current = Number(boxes?.dataset.value) || 0;
-    await this.document.update({ [boxes.dataset.path]: Math.max(0, clicked === current ? clicked - 1 : clicked) });
+    if (clicked === (Number(boxes?.dataset.value) || 0)) return;
+    await this.document.update({ [boxes.dataset.path]: clicked });
+  }
+
+  /** Karikás X: az adott sebtípus nullázása. */
+  static async #onClearWound(_event, target) {
+    if (!this.isEditable) return;
+    const boxes = target.closest(".wound-boxes");
+    if (!(Number(boxes?.dataset.value) > 0)) return;
+    await this.document.update({ [boxes.dataset.path]: 0 });
   }
 
   static #onToggleWoundEdit() {

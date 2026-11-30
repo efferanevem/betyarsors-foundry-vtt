@@ -1,0 +1,25 @@
+{{!-- Jártasságonkénti Felszereléskocka: "+ Kocka" gomb és a beállított kockák címkéi (Tárgy/Ruha lap, Ló lap).
+     Adatok: module/util/gear-dice-editor.mjs → gearDiceEditorContext (a sablon gyökerében). --}}
+{{#if @root.editable}}
+{{#if @root.availableGearSkills.length}}
+<button type="button" class="item-gear-add" popovertarget="{{@root.gearAddId}}" aria-haspopup="dialog"
+        aria-label="{{localize 'BETYARSORS.Label.AddGearDice'}}" data-tooltip="BETYARSORS.Label.AddGearDice">
+  <i class="fa-solid fa-plus" aria-hidden="true"></i> {{localize "BETYARSORS.Label.Die"}}
+</button>
+{{> "betyarsors.gear-picker" pickerId=@root.gearAddId options=@root.addGearDiceOptions}}
+{{/if}}
+{{/if}}
+{{#if @root.gearSkillRows.length}}
+<div class="item-gear" role="group" aria-label="{{localize 'BETYARSORS.Roll.GearDice'}}">
+  {{#each @root.gearSkillRows}}
+  {{#if @root.editable}}
+  <button type="button" class="gear-tag" popovertarget="{{pickerId}}" aria-haspopup="dialog" data-tooltip="BETYARSORS.Label.Edit">
+    {{label}} <strong>+{{dice}}d6</strong>
+  </button>
+  {{> "betyarsors.gear-picker" this}}
+  {{else}}
+  <span class="gear-tag">{{label}} <strong>+{{dice}}d6</strong></span>
+  {{/if}}
+  {{/each}}
+</div>
+{{/if}}

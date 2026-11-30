@@ -1,5 +1,6 @@
 import { SYSTEM_ID, SYSTEM_PATH, BETYARSORS } from "../config.mjs";
 import { ATTRIBUTE_DICE, COMBAT_POINTS, ORIGINS, PROFESSIONS, STARTING_HORSE } from "../data/character-creation.mjs";
+import { linkHorse } from "../util/horse.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api;
 const L = (key) => game.i18n.localize(key);
@@ -65,7 +66,8 @@ export class BetyarsorsCharacterCreator extends HandlebarsApplicationMixin(Appli
     if (this.catalog) return;
     const load = async (name) => (await game.packs.get(`${SYSTEM_ID}.${name}`)?.getDocuments()) ?? [];
     this.catalog = new Map();
-    for (const doc of [...(await load("felszerelesek")), ...(await load("allatok"))]) this.catalog.set(doc.name, doc);
+    // A Lovak compendium Ló szereplőket tartalmaz (a kezdőló): ezekből nem tárgy, hanem hozzákapcsolt ló lesz.
+    for (const doc of [...(await load("felszerelesek")), ...(await load("allatok")), ...(await load("lovak"))]) this.catalog.set(doc.name, doc);
     this.fortelyok = new Map((await load("fortelyok")).map((doc) => [doc.name, doc]));
   }
 
@@ -175,7 +177,7 @@ export class BetyarsorsCharacterCreator extends HandlebarsApplicationMixin(Appli
       name: label,
       qty: qty > 1 ? qty : null,
       img: doc?.img ?? "icons/svg/item-bag.svg",
-      tooltip: esc(stripHTML(doc?.system?.description)),
+      tooltip: esc(stripHTML(doc?.system?.description ?? doc?.system?.bonuses)), // Ló: a Bónuszok
       dice: dice.join(", "),
       missing: !doc
     };
@@ -371,6 +373,7 @@ export class BetyarsorsCharacterCreator extends HandlebarsApplicationMixin(Appli
     for (const [key, value] of Object.entries(s.combat)) system.combatSkills[key].value = value;
     system.morale.value = cfg.moraleByDie[s.attributes.lelek] ?? 0;
     system.money.ft = origin.money;
+    system.horses = actor.system.horses; // a hozzákapcsolt lovak (külön szereplők) megmaradnak
     await actor.update({ name: s.name.trim(), system }, { recursive: false, diff: false });
 
     // 3) Fortélyok és kezdőfelszerelés a compendiumokból
@@ -389,11 +392,15 @@ export class BetyarsorsCharacterCreator extends HandlebarsApplicationMixin(Appli
       const doc = this.fortelyok.get(name);
       doc ? items.push(toItem(doc)) : missing.push(name);
     }
+    const horses = [];
     for (const { name, qty, label } of this.#allGear()) {
       const doc = this.catalog.get(name);
-      doc ? items.push(toItem(doc, qty, label)) : missing.push(label);
+      if (!doc) missing.push(label);
+      else if (doc.documentName === "Actor") horses.push(doc);
+      else items.push(toItem(doc, qty, label));
     }
     if (items.length) await actor.createEmbeddedDocuments("Item", items);
+    for (const horse of horses) await linkHorse(actor, horse);
     if (missing.length) ui.notifications.warn(game.i18n.format("BETYARSORS.CharCreate.Missing", { items: missing.join(", ") }));
   }
 }

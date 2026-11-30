@@ -23,7 +23,13 @@
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(214, 163, 75, 0.18);
   color: var(--doom-parchment);
   font-family: "Alegreya", "Palatino Linotype", Georgia, serif;
+
+  /* Mint a core felület elemei: alapból áttetsző, rámutatásra teljes. */
+  opacity: 0.5;
+  transition: opacity 0.25s ease;
 }
+#betyarsors-doom:hover,
+#betyarsors-doom:focus-within { opacity: 1; }
 
 #betyarsors-doom .doom-label {
   font-family: "Alegreya SC", "Alegreya", Georgia, serif;

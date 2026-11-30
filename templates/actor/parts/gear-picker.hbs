@@ -1,0 +1,28 @@
+<div id="{{pickerId}}" class="item-gear-picker" popover="auto" role="dialog" aria-labelledby="{{pickerId}}-title" data-skill="{{key}}">
+  <div class="gear-picker-head">
+    {{#if key}}
+    <strong id="{{pickerId}}-title">{{label}}</strong>
+    {{else}}
+    <label id="{{pickerId}}-title" for="{{pickerId}}-skill">{{localize "BETYARSORS.Roll.SkillDice"}}</label>
+    {{/if}}
+    <button type="button" class="gear-picker-close" popovertarget="{{pickerId}}" popovertargetaction="hide"
+            aria-label="{{localize 'BETYARSORS.Label.Close'}}"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+  </div>
+  {{#unless key}}
+  <select id="{{pickerId}}-skill" data-gear-skill-picker autofocus>
+    <option value="" selected disabled>{{localize "BETYARSORS.Label.ChooseSkill"}}</option>
+    {{#each @root.availableGearSkills}}<option value="{{value}}">{{label}}</option>{{/each}}
+  </select>
+  {{/unless}}
+  <fieldset class="gear-dice-choices" aria-label="{{localize 'BETYARSORS.Roll.GearDice'}}" {{#unless key}}disabled{{/unless}}>
+    {{#each options}}
+    <button type="button" data-action="setGearDice" data-dice="{{value}}"
+            {{#if ../key}}aria-pressed="{{selected}}" {{#if selected}}autofocus{{/if}}{{/if}}>{{label}}</button>
+    {{/each}}
+  </fieldset>
+  {{#if key}}
+  <button type="button" class="gear-remove" data-action="setGearDice" data-dice="0">
+    <i class="fa-solid fa-trash" aria-hidden="true"></i> {{localize "BETYARSORS.Label.Remove"}}
+  </button>
+  {{/if}}
+</div>

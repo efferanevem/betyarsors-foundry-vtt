@@ -1,13 +1,17 @@
 {
-  "_id": "5IMmrsW71u7s7TsS",
-  "_key": "!items!5IMmrsW71u7s7TsS",
-  "name": "Málhásló",
-  "type": "Targy",
+  "_id": "vu7lwJjnQH8o3P9b",
+  "_key": "!actors!vu7lwJjnQH8o3P9b",
+  "name": "Átlagos hátasló",
+  "type": "Lo",
   "img": "icons/svg/pawprint.svg",
   "system": {
-    "description": "<p>+1d6 vezetéséhez nehéz terepen, ha megfelelően rögzített málhát szállít.</p>",
-    "visibility": "",
-    "quantity": 1,
+    "notes": {
+      "biography": ""
+    },
+    "breed": "Átlagos hátasló",
+    "bonuses": "Nincs külön bónusza vagy hátránya; mindennapi utazásra és lovaglásra alkalmas.",
+    "health": 0,
+    "exhaustion": 0,
     "skillGearDice": {
       "dulakodas": 0,
       "taborveres": 0,
@@ -22,7 +26,7 @@
       "lovaglas": 0,
       "kitartas": 0,
       "emberismeret": 0,
-      "allatkezeles": 1,
+      "allatkezeles": 0,
       "imadsag": 0,
       "tajekozodas": 0,
       "pusztaismeret": 0,
@@ -37,9 +41,18 @@
       "ostorharc": 0
     }
   },
-  "folder": "EQ1QCqKH0l7Va8hP",
-  "sort": 400000,
+  "prototypeToken": {
+    "name": "Átlagos hátasló",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": true,
+    "disposition": 1
+  },
+  "items": [],
   "effects": [],
+  "folder": "EQ1QCqKH0l7Va8hP",
+  "sort": 200000,
   "flags": {},
   "ownership": {
     "default": 0

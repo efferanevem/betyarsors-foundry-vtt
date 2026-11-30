@@ -1,0 +1,24 @@
+{{!-- Lovas lapjának ló részlege: a hozzákapcsolt lovak kártyái (ráhúzással kerülnek ide, akár több is).
+     Karakternél mindig látszik ("Nincs lova"), NJK-nál csak ha van hozzákapcsolt ló. --}}
+<div class="horses" data-horse-drop>
+  {{#each horses}}
+  {{#if missing}}
+  <section class="card horse horse-missing">
+    <header class="card-title with-aside">
+      <h3><i class="fa-solid fa-horse-head" aria-hidden="true"></i> {{localize "BETYARSORS.Label.Horse"}}</h3>
+      {{#if @root.editable}}
+      <a data-action="horseUnlink" data-uuid="{{uuid}}" data-tooltip="BETYARSORS.Horse.Unlink"><i class="fa-solid fa-link-slash"></i></a>
+      {{/if}}
+    </header>
+    <p class="empty">{{localize "BETYARSORS.Horse.Missing"}}</p>
+  </section>
+  {{else}}
+  {{> "betyarsors.horse-card" this}}
+  {{/if}}
+  {{else}}
+  <section class="card horse horse-empty">
+    <h3 class="card-title"><i class="fa-solid fa-horse-head" aria-hidden="true"></i> {{localize "BETYARSORS.Label.Horse"}}</h3>
+    <p class="empty">{{localize "BETYARSORS.Horse.None"}}</p>
+  </section>
+  {{/each}}
+</div>

@@ -234,6 +234,21 @@
 .betyarsors .creature-sheet .wound-box.filled { background: var(--b-red); border-color: var(--b-red); }
 .betyarsors .creature-sheet .wound-box.filled::after { content: "✕"; color: #fff; font-size: 12px; font-weight: 700; line-height: 1; }
 
+/* Karikás X: a sor sebeinek törlése (a dobozok után) */
+.betyarsors .creature-sheet .wound-clear {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  margin-left: 0.15rem;
+  font-size: 0.95rem;
+  line-height: 1;
+  color: var(--b-ink-faint);
+  cursor: pointer;
+}
+.betyarsors .creature-sheet .wound-clear:hover { color: var(--b-red); }
+.betyarsors .creature-sheet .wound-clear.disabled { opacity: 0.3; pointer-events: none; }
+
 /* Toll: sebhelyek számának átírása */
 .betyarsors .creature-sheet .wound-edit-toggle {
   font-size: 0.8rem;
@@ -305,6 +320,17 @@
 .betyarsors .horse-fields textarea { height: var(--input-height); min-height: var(--input-height); resize: vertical; font: inherit; }
 .betyarsors .horse-state .segmented { display: flex; }
 .betyarsors .horse-state .segment { display: grid; flex: 1 1 auto; }
+
+/* Hozzákapcsolt lovak (Ló szereplők) – több is lehet egymás alatt */
+.betyarsors .creature-sheet .horses { display: flex; flex-direction: column; gap: 0.75rem; }
+.betyarsors .creature-sheet .horse-controls { display: flex; gap: 0.5rem; font-size: 0.85rem; color: var(--b-ink-faint); }
+.betyarsors .creature-sheet :is(.horse-empty, .horse-missing) { display: block; }
+.betyarsors .creature-sheet .horse-gear { display: flex; flex-direction: column; gap: 0.1rem; margin-bottom: 0.45rem; }
+.betyarsors .creature-sheet .horse-gear .item-gear,
+.betyarsors .creature-sheet .horse-gear-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
+.betyarsors .creature-sheet .horse-gear-row .item-gear-add { margin: 0; }
+.betyarsors .creature-sheet .horse-gear-row .item-gear { display: contents; } /* a címkék a gomb mellett folytatódnak */
+.betyarsors .segment:has(input:disabled) { cursor: default; opacity: 0.75; }
 
 /* ---------- Jegyzetek ---------- */
 .betyarsors .creature-sheet .notes prose-mirror { min-height: 140px; }

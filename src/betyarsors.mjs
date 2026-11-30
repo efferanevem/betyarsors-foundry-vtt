@@ -6,6 +6,7 @@ import { SYSTEM_ID, BETYARSORS } from "../module/config.mjs";
 import {
   KarakterDataModel,
   NpcDataModel,
+  LoDataModel,
   TargyDataModel,
   FortelyDataModel,
   FegyverDataModel,
@@ -14,6 +15,7 @@ import {
 import {
   BetyarsorsKarakterSheet,
   BetyarsorsNpcSheet,
+  BetyarsorsLoSheet,
   BetyarsorsItemSheet,
   openRollSheet,
   registerCreaturePartials
@@ -24,6 +26,7 @@ import { registerDoomSetting, initDoomTracker, getDoom, setDoom } from "../modul
 import { registerUiTheme } from "../module/apps/ui-theme.mjs";
 import { registerTekintet, getTekintet, setTekintet } from "../module/combat/tekintet.mjs";
 import { registerTokenLinking, linkExistingCharacters } from "../module/documents/token-link.mjs";
+import { registerHorses, migrateLegacyHorses } from "../module/util/horse.mjs";
 
 Hooks.once("init", () => {
   console.log("Betyársors | Initializing system");
@@ -49,6 +52,7 @@ Hooks.once("init", () => {
   // Adatmodellek – a kulcsok egyezzenek a system.json → documentTypes kulcsaival.
   CONFIG.Actor.dataModels.Karakter = KarakterDataModel;
   CONFIG.Actor.dataModels.Npc = NpcDataModel;
+  CONFIG.Actor.dataModels.Lo = LoDataModel;
   CONFIG.Item.dataModels.Fortely = FortelyDataModel;
   CONFIG.Item.dataModels.Fegyver = FegyverDataModel;
   CONFIG.Item.dataModels.Ruha = RuhaDataModel;
@@ -57,7 +61,8 @@ Hooks.once("init", () => {
   // Token sávok: Sorspont, Morál.
   CONFIG.Actor.trackableAttributes = {
     Karakter: { bar: ["morale"], value: ["fatePoints", "honor", "fear", "wanted"] },
-    Npc: { bar: ["morale"], value: ["honor", "fear", "wanted"] }
+    Npc: { bar: ["morale"], value: ["honor", "fear", "wanted"] },
+    Lo: { bar: [], value: ["health", "exhaustion"] }
   };
 
   // Állapotok: a core lista helyett a Betyársors állapotai (a v14 CONFIG.statusEffects egy azonosító szerint is
@@ -71,6 +76,9 @@ Hooks.once("init", () => {
   // Karakter token = összekötve a lappal; NJK token = saját példány
   registerTokenLinking();
 
+  // Lovak: Ló szereplők a lovas lapjára húzva (module/util/horse.mjs)
+  registerHorses();
+
   // Lapok
   const { Actors, Items } = foundry.documents.collections;
   Actors.registerSheet(SYSTEM_ID, BetyarsorsKarakterSheet, {
@@ -82,6 +90,11 @@ Hooks.once("init", () => {
     types: ["Npc"],
     makeDefault: true,
     label: "BETYARSORS.Sheet.Npc"
+  });
+  Actors.registerSheet(SYSTEM_ID, BetyarsorsLoSheet, {
+    types: ["Lo"],
+    makeDefault: true,
+    label: "BETYARSORS.Sheet.Lo"
   });
   Items.registerSheet(SYSTEM_ID, BetyarsorsItemSheet, {
     types: ["Fortely", "Fegyver", "Ruha", "Targy"],
@@ -96,5 +109,6 @@ Hooks.once("init", () => {
 Hooks.once("ready", () => {
   initDoomTracker();
   linkExistingCharacters();
+  migrateLegacyHorses();
   console.log("Betyársors | Ready");
 });

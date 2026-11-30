@@ -1,5 +1,6 @@
 import { SYSTEM_ID, SYSTEM_PATH } from "../config.mjs";
 import { openRollSheet } from "./roll-sheet.mjs";
+import { bindGearDicePicker, gearDiceEditorContext, setGearDice } from "../util/gear-dice-editor.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2, ItemSheetV2 } = foundry.applications.sheets;
@@ -60,17 +61,52 @@ export class BetyarsorsActorSheet extends HandlebarsApplicationMixin(ActorSheetV
 
   /**
    * Számérték léptetése fel/le nyíllal:
-   *   data-action="adjust" data-path="system.fatePoints" data-delta="1" [data-min="0"] [data-max="5"]
+   *   data-action="adjust" data-path="system.fatePoints" data-delta="1" [data-min="0"] [data-max="5"] [data-soft-max]
+   * data-soft-max: a maximum átléphető (átlépéskor megerősítést kér), fölötte egyesével lép le (pl. Morál).
    */
   static async #onAdjust(_event, target) {
     if (!this.isEditable) return;
-    const { path, delta, min, max } = target.dataset;
+    const { path, delta, min, max, softMax } = target.dataset;
     if (!path) return;
     const current = Number(foundry.utils.getProperty(this.document, path)) || 0;
     let next = current + (Number(delta) || 0);
     if (min !== undefined && min !== "") next = Math.max(Number(min), next);
-    if (max !== undefined && max !== "") next = Math.min(Number(max), next);
+    if (max !== undefined && max !== "") {
+      if (!softMax) next = Math.min(Number(max), next);
+      else if (current <= Number(max) && next > Number(max) && !(await this._confirmAboveMax(path, next, Number(max)))) return;
+    }
     if (next !== current) await this.document.update({ [path]: next });
+  }
+
+  /** Mezők, amelyek a maximumuk fölé is mehetnek, de csak megerősítés után: útvonal → maximum útvonala. */
+  static SOFT_MAX_FIELDS = { "system.morale.value": "system.morale.max" };
+
+  /** Megerősítő ablak: biztosan a maximum fölé emeli az értéket? */
+  async _confirmAboveMax(path, next, max) {
+    const label = path === "system.morale.value" ? game.i18n.localize("BETYARSORS.Label.Morale") : path;
+    return foundry.applications.api.DialogV2.confirm({
+      window: { title: "BETYARSORS.AboveMax.Title", icon: "fa-solid fa-triangle-exclamation" },
+      content: `<p>${game.i18n.format("BETYARSORS.AboveMax.Content", { label, value: next, max })}</p>`,
+      rejectClose: false,
+      modal: true
+    });
+  }
+
+  /** Beírt érték átlépi a maximumot (pl. Morál): megerősítés; ha nem, az érték nem változik. */
+  async _processSubmitData(event, form, submitData, options) {
+    for (const [path, maxPath] of Object.entries(BetyarsorsActorSheet.SOFT_MAX_FIELDS)) {
+      const raw = foundry.utils.getProperty(submitData, path);
+      if (raw === undefined) continue;
+      const next = Number(raw);
+      const current = Number(foundry.utils.getProperty(this.document, path)) || 0;
+      const max = Number(foundry.utils.getProperty(this.document, maxPath)) || 0;
+      if (current <= max && next > max && !(await this._confirmAboveMax(path, next, max))) {
+        foundry.utils.setProperty(submitData, path, current);
+        const input = form.querySelector(`[name="${path}"]`);
+        if (input) input.value = current;
+      }
+    }
+    return super._processSubmitData(event, form, submitData, options);
   }
 
   static async #onItemCreate(_event, target) {
@@ -142,40 +178,11 @@ export class BetyarsorsItemSheet extends HandlebarsApplicationMixin(ItemSheetV2)
 
   _onRender(context, options) {
     super._onRender(context, options);
-    const select = this.element.querySelector("[data-gear-skill-picker]");
-    if (!select) return;
-    const picker = select.closest(".item-gear-picker");
-    const choices = picker.querySelector("fieldset");
-    picker.onbeforetoggle = (event) => {
-      if (event.newState === "open") {
-        select.value = "";
-        choices.disabled = true;
-      }
-    };
-    select.onchange = (event) => {
-      // A jártasság kiválasztása még ne küldje be a lap űrlapját.
-      event.stopPropagation();
-      choices.disabled = !select.value;
-    };
+    bindGearDicePicker(this.element);
   }
 
-  static async #onSetGearDice(_event, target) {
-    const diceBySkill = this.document.system.skillGearDice;
-    if (!this.isEditable || !diceBySkill) return;
-    const picker = target.closest(".item-gear-picker");
-    if (!picker?.matches(":popover-open") || picker.inert) return;
-    const editing = !!picker.dataset.skill;
-    const skill = picker.dataset.skill || picker.querySelector("select")?.value;
-    const dice = Number(target.dataset.dice);
-    if (!Object.hasOwn(diceBySkill, skill) || editing !== (diceBySkill[skill] > 0)) return;
-    if (!Number.isInteger(dice) || dice < (editing ? 0 : 1) || dice > CONFIG.BETYARSORS.gearDiceMax) return;
-    picker.inert = true;
-    try {
-      if (dice !== diceBySkill[skill]) await this.document.update({ [`system.skillGearDice.${skill}`]: dice });
-      if (picker.matches(":popover-open")) picker.hidePopover();
-    } finally {
-      picker.inert = false;
-    }
+  static #onSetGearDice(_event, target) {
+    return setGearDice(this, target);
   }
 
   static PARTS = {
@@ -199,9 +206,6 @@ export class BetyarsorsItemSheet extends HandlebarsApplicationMixin(ItemSheetV2)
         selected: value === selected
       }));
     const hasVisibility = Object.hasOwn(item.system.schema.fields, "visibility");
-    const diceBySkill = item.system.skillGearDice;
-    const gearSkills = diceBySkill ? localizeMap({ ...cfg.skills, ...cfg.combatSkills })
-      .sort((a, b) => a.label.localeCompare(b.label, "hu")) : [];
     return {
       ...context,
       item,
@@ -214,18 +218,7 @@ export class BetyarsorsItemSheet extends HandlebarsApplicationMixin(ItemSheetV2)
       hasVisibility,
       hasProperties: hasVisibility || item.type === "Fortely",
       editable: this.isEditable,
-      hasSkillGearDice: !!diceBySkill,
-      gearAddId: `${this.id}-gear-add`,
-      availableGearSkills: gearSkills.filter(({ value }) => !diceBySkill[value]),
-      addGearDiceOptions: diceBySkill ? gearDiceOptions().slice(1) : [],
-      gearSkillRows: gearSkills.filter(({ value }) => diceBySkill[value] > 0)
-        .map(({ value, label }) => ({
-          key: value,
-          label,
-          dice: diceBySkill[value],
-          pickerId: `${this.id}-gear-${value}`,
-          options: gearDiceOptions(diceBySkill[value]).slice(1)
-        })),
+      ...gearDiceEditorContext(this, item.system.skillGearDice),
       combatSkillOptions: item.type === "Fegyver" ? localizeMap(cfg.weaponSkills, item.system.skill) : [],
       isNaturalAttack: item.type === "Fegyver" && item.system.skill === "sajat",
       weaponHandsOptions: item.type === "Fegyver" ? localizeMap(cfg.weaponHands, item.system.hands) : [],

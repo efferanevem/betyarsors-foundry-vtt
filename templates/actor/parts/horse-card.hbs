@@ -1,0 +1,54 @@
+{{!-- Ló kártya – a Ló saját lapja és a lovas (Karakter/NJK) lapjának ló részlege is ezt használja.
+     Adatok: module/util/horse.mjs → horseCardContext. prefix: a mezőnevek előtagja ("" a ló lapján,
+     "horses.<i>." a lovas lapján – ott a lap a változást a ló szereplőre írja). gearEditor: a Ló lapján
+     szerkeszthető Felszereléskocka (máshol csak a címkék látszanak). --}}
+<section class="card horse" {{#if linked}}data-horse-uuid="{{uuid}}"{{/if}}>
+  <header class="card-title with-aside">
+    <h3><i class="fa-solid fa-horse-head" aria-hidden="true"></i> {{localize "BETYARSORS.Label.Horse"}}</h3>
+    {{#if linked}}
+    <span class="horse-controls">
+      <a data-action="horseOpen" data-uuid="{{uuid}}" data-tooltip="BETYARSORS.Horse.Open"><i class="fa-solid fa-up-right-from-square"></i></a>
+      {{#if @root.editable}}<a data-action="horseUnlink" data-uuid="{{uuid}}" data-tooltip="BETYARSORS.Horse.Unlink"><i class="fa-solid fa-link-slash"></i></a>{{/if}}
+    </span>
+    {{/if}}
+  </header>
+  <div class="horse-fields">
+    <label class="field">
+      <span>{{localize "BETYARSORS.Label.HorseName"}}</span>
+      <input type="text" name="{{prefix}}name" value="{{name}}" {{disabled disabled}} />
+    </label>
+    <label class="field">
+      <span>{{localize "BETYARSORS.Label.HorseBreed"}}</span>
+      <input type="text" name="{{prefix}}system.breed" value="{{system.breed}}" {{disabled disabled}} />
+    </label>
+    <label class="field wide">
+      <span>{{localize "BETYARSORS.Label.HorseBonuses"}}</span>
+      {{#if multilineBonuses}}
+      <textarea name="{{prefix}}system.bonuses" rows="1" {{disabled disabled}}>{{system.bonuses}}</textarea>
+      {{else}}
+      <input type="text" name="{{prefix}}system.bonuses" value="{{system.bonuses}}" {{disabled disabled}} />
+      {{/if}}
+    </label>
+    {{#if gearEditor}}
+    <div class="field wide horse-gear">
+      <span>{{localize "BETYARSORS.Roll.GearDice"}}</span>
+      <div class="horse-gear-row">{{> "betyarsors.gear-dice"}}</div>
+    </div>
+    {{else if gearTags.length}}
+    <div class="field wide horse-gear">
+      <span>{{localize "BETYARSORS.Roll.GearDice"}}</span>
+      <div class="item-gear">
+        {{#each gearTags}}<span class="gear-tag">{{label}} <strong>+{{dice}}d6</strong></span>{{/each}}
+      </div>
+    </div>
+    {{/if}}
+  </div>
+  <div class="horse-state">
+    <h4>{{localize "BETYARSORS.Label.HorseHealth"}}</h4>
+    {{> "betyarsors.segmented" name=(concat prefix "system.health") options=health disabled=disabled}}
+  </div>
+  <div class="horse-state">
+    <h4>{{localize "BETYARSORS.Label.HorseExhaustion"}}</h4>
+    {{> "betyarsors.segmented" name=(concat prefix "system.exhaustion") options=exhaustion disabled=disabled}}
+  </div>
+</section>

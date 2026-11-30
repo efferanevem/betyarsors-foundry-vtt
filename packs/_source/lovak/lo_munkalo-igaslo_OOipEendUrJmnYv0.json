@@ -1,13 +1,17 @@
 {
-  "_id": "vu7lwJjnQH8o3P9b",
-  "_key": "!items!vu7lwJjnQH8o3P9b",
-  "name": "Átlagos hátasló",
-  "type": "Targy",
+  "_id": "OOipEendUrJmnYv0",
+  "_key": "!actors!OOipEendUrJmnYv0",
+  "name": "Munkaló, igásló",
+  "type": "Lo",
   "img": "icons/svg/pawprint.svg",
   "system": {
-    "description": "<p>Nincs külön bónusza vagy hátránya; mindennapi utazásra és lovaglásra alkalmas.</p>",
-    "visibility": "",
-    "quantity": 1,
+    "notes": {
+      "biography": ""
+    },
+    "breed": "Munkaló, igásló",
+    "bonuses": "+2d6 az erejére építő vontatási próbához.\nLovas üldözésnél Hátrány.",
+    "health": 0,
+    "exhaustion": 0,
     "skillGearDice": {
       "dulakodas": 0,
       "taborveres": 0,
@@ -37,9 +41,18 @@
       "ostorharc": 0
     }
   },
-  "folder": "EQ1QCqKH0l7Va8hP",
-  "sort": 200000,
+  "prototypeToken": {
+    "name": "Munkaló, igásló",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": true,
+    "disposition": 1
+  },
+  "items": [],
   "effects": [],
+  "folder": "EQ1QCqKH0l7Va8hP",
+  "sort": 300000,
   "flags": {},
   "ownership": {
     "default": 0

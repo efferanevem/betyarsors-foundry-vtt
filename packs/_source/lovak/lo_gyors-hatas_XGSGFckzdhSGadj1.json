@@ -1,13 +1,17 @@
 {
-  "_id": "OOipEendUrJmnYv0",
-  "_key": "!items!OOipEendUrJmnYv0",
-  "name": "Munkaló, igásló",
-  "type": "Targy",
+  "_id": "XGSGFckzdhSGadj1",
+  "_key": "!actors!XGSGFckzdhSGadj1",
+  "name": "Gyors hátas",
+  "type": "Lo",
   "img": "icons/svg/pawprint.svg",
   "system": {
-    "description": "<p>+2d6 az erejére építő vontatási próbához.</p><p>Lovas üldözésnél Hátrány.</p>",
-    "visibility": "",
-    "quantity": 1,
+    "notes": {
+      "biography": ""
+    },
+    "breed": "Gyors hátas",
+    "bonuses": "+1d6 lovas üldözéshez, amikor a sebesség dönt.",
+    "health": 0,
+    "exhaustion": 0,
     "skillGearDice": {
       "dulakodas": 0,
       "taborveres": 0,
@@ -19,7 +23,7 @@
       "hazugsag": 0,
       "rejtesKereses": 0,
       "irasOlvasas": 0,
-      "lovaglas": 0,
+      "lovaglas": 1,
       "kitartas": 0,
       "emberismeret": 0,
       "allatkezeles": 0,
@@ -37,9 +41,18 @@
       "ostorharc": 0
     }
   },
-  "folder": "EQ1QCqKH0l7Va8hP",
-  "sort": 300000,
+  "prototypeToken": {
+    "name": "Gyors hátas",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": true,
+    "disposition": 1
+  },
+  "items": [],
   "effects": [],
+  "folder": "EQ1QCqKH0l7Va8hP",
+  "sort": 600000,
   "flags": {},
   "ownership": {
     "default": 0

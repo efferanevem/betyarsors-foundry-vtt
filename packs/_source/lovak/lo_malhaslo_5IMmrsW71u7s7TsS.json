@@ -1,13 +1,17 @@
 {
-  "_id": "35cAVoIpHZGkjjkD",
-  "_key": "!items!35cAVoIpHZGkjjkD",
-  "name": "Biztos járású hátas",
-  "type": "Targy",
+  "_id": "5IMmrsW71u7s7TsS",
+  "_key": "!actors!5IMmrsW71u7s7TsS",
+  "name": "Málhásló",
+  "type": "Lo",
   "img": "icons/svg/pawprint.svg",
   "system": {
-    "description": "<p>+1d6 rossz talajon, meredek ösvényen vagy akadályok között végzett lovas manőverhez.</p>",
-    "visibility": "",
-    "quantity": 1,
+    "notes": {
+      "biography": ""
+    },
+    "breed": "Málhásló",
+    "bonuses": "+1d6 vezetéséhez nehéz terepen, ha megfelelően rögzített málhát szállít.",
+    "health": 0,
+    "exhaustion": 0,
     "skillGearDice": {
       "dulakodas": 0,
       "taborveres": 0,
@@ -19,10 +23,10 @@
       "hazugsag": 0,
       "rejtesKereses": 0,
       "irasOlvasas": 0,
-      "lovaglas": 1,
+      "lovaglas": 0,
       "kitartas": 0,
       "emberismeret": 0,
-      "allatkezeles": 0,
+      "allatkezeles": 1,
       "imadsag": 0,
       "tajekozodas": 0,
       "pusztaismeret": 0,
@@ -37,9 +41,18 @@
       "ostorharc": 0
     }
   },
-  "folder": "EQ1QCqKH0l7Va8hP",
-  "sort": 500000,
+  "prototypeToken": {
+    "name": "Málhásló",
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "actorLink": true,
+    "disposition": 1
+  },
+  "items": [],
   "effects": [],
+  "folder": "EQ1QCqKH0l7Va8hP",
+  "sort": 400000,
   "flags": {},
   "ownership": {
     "default": 0

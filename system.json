@@ -2,7 +2,7 @@
   "id": "betyarsors",
   "title": "Betyársors",
   "description": "Betyársors szerepjátékrendszer Foundry VTT-hez.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": 14,
     "verified": 14
@@ -38,6 +38,11 @@
         ]
       },
       "Npc": {
+        "htmlFields": [
+          "notes.biography"
+        ]
+      },
+      "Lo": {
         "htmlFields": [
           "notes.biography"
         ]
@@ -104,6 +109,18 @@
       "flags": {}
     },
     {
+      "name": "lovak",
+      "label": "Lovak",
+      "type": "Actor",
+      "system": "betyarsors",
+      "path": "packs/lovak",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
       "name": "puszta-nepe",
       "label": "A puszta népe és vadjai",
       "type": "Actor",
@@ -125,6 +142,7 @@
         "fortelyok",
         "felszerelesek",
         "allatok",
+        "lovak",
         "puszta-nepe"
       ],
       "folders": []
@@ -137,5 +155,5 @@
   "socket": true,
   "url": "https://github.com/efferanevem/betyarsors-foundry-vtt",
   "manifest": "https://github.com/efferanevem/betyarsors-foundry-vtt/releases/latest/download/system.json",
-  "download": "https://github.com/efferanevem/betyarsors-foundry-vtt/releases/download/v1.0.0/betyarsors.zip"
+  "download": "https://github.com/efferanevem/betyarsors-foundry-vtt/releases/download/v1.1.0/betyarsors.zip"
 }

@@ -29,7 +29,8 @@ Sources are JSON files in `packs/_source/<pack>/`; `npm run packs` compiles them
 | --- | --- |
 | `fortelyok` | All Fortélyok: Származás, Hivatás (one folder per Hivatás), Általános |
 | `felszerelesek` | Weapons, clothing and equipment, folders by the rulebook's categories |
-| `allatok` | Horse types, dogs, birds of prey, other animals (Tárgy with gear dice) |
+| `allatok` | Dogs, birds of prey, other animals (Tárgy with gear dice) |
+| `lovak` | Horse types (Ló actors with gear dice); drag one onto a Karakter/NJK sheet to link it |
 | `puszta-nepe` | NPCs and animals of the bestiary (Npc actors with their gear and abilities) |
 
 ## Character creation
